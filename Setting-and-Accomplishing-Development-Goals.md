@@ -2,7 +2,7 @@ _[← Back to Wiki Home](./Home)_
 
 # Setting and Accomplishing Development Goals
 
-A practical framework for planning your own development, rather than letting it happen by accident. This is the "LBIT" framework referenced from [Technical Career Stages](./Technical-Career-Stages) — the same four dimensions apply whether you're comparing a Central Engineering assignment to a Manufacturing one, or just deciding what to work on this year.
+A practical framework for planning your own development, rather than letting it happen by accident. This is the "LBIT" framework referenced from [Technical Career Stages](./Technical‐Career‐Stages) — the same four dimensions apply whether you're comparing a Central Engineering assignment to a Manufacturing one, or just deciding what to work on this year.
 
 ## The Four Development Dimensions
 
