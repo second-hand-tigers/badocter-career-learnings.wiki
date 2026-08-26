@@ -46,10 +46,14 @@ The four development dimensions behind these comparisons — **L**eadership, **B
 
 Rather than picking one track, consider taking assignments in both over a career: it broadens your general understanding, helps you connect emerging technology to real business needs, and — not a small thing — both sides end up claiming you as one of their own.
 
-## Beyond the Fourth Stage
+## Stage 3 and 4, Applied as a Volunteer
 
-The model above tops out at Sponsor. My own path didn't stop there — after reaching Principal Process Control Engineer (the Sponsor-equivalent on the technical ladder), the next chapter has been founding **Second Hand Tigers** and engineering education outreach at **Lamar University**. That's not a fifth stage the model defines, but it's proof the framework isn't a ceiling — Expert and Sponsor skills (mentoring, strategic vision, technology advocacy) transfer directly into building something new outside the original organization. See [Who is Dr. Docter?](./Who-is-Dr-Docter) for how that transition is framed on the bio page, and [Career Timeline](./Career-Timeline) *(to be created)* for the full year-by-year path that led here.
+Second Hand Tigers is volunteer initiative I started, not an employment relationship — but the stage model doesn't require a paycheck to apply, and this initiative is a live blend of Stage 3 and Stage 4 at once.
 
----
+Developing soft-skill and career-development material for university students and early-career engineers is Stage 3 Expert-level work — mentoring, scaled to a classroom instead of a direct-report team, and only credible because it draws on the same broad technical and business expertise built up across the roles before it.
 
-_Related: [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) *(to be created)* · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) *(to be created)* · [Career Timeline](./Career-Timeline) *(to be created)*_
+The Stage 4 half is really about reach beyond a single location and a single discipline. The plan is to pilot the material at Lamar first, if there's enough buy-in to make that happen, but the actual goal is promoting it to many universities and colleges globally — the same regional-to-global expansion Stage 4 describes inside a company, just applied to an education network instead. That "beyond your own discipline" piece shows up in unplanned ways, too: walking back to the car from class, I passed the Department of Leadership Studies recruiting table, struck up a conversation about what I'm building, found real interest, and traded contact information. That kind of opportunistic, cross-discipline networking — outside process control, outside engineering entirely — is exactly the Stage 4 behavior the model describes, just happening on a college campus instead of across ExxonMobil sites.
+
+It is possible to be effective in stage 4 even if not the expert in stage 3.  In those cases it is required to collaborate with others who are stage 3 to capture the whole scope.  The Stage 4 in that case is the face of the organization. 
+
+See [Who is Dr. Docter?](./Who-is-Dr-Docter) for background on the expertise this work draws on, and [Career Timeline](./Career-Timeline) *(to be created)* for the full year-by-year path that led here.
