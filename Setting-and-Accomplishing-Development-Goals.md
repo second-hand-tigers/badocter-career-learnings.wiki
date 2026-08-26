@@ -13,7 +13,7 @@ A practical framework for planning your own development, rather than letting it 
 | **Interpersonal** | Working in teams; networking; communicating to stakeholders |
 | **Technical** | Domain expertise in your field |
 
-Here's the trap most undergrad engineers fall into: Technical is the dimension the curriculum already develops the most, and it's the one that feels the most obviously "engineering." That makes it tempting to treat it as the whole job and let the other three develop passively, if at all. Technical skill is still important — but it needs to be balanced against the other three, not substituted for them. This is the same idea behind [Technical Career Stages](./Technical-Career-Stages)' point that the jump from Colleague to Expert is where non-technical responsibilities start to dominate; the earlier you start building the other three dimensions deliberately, the less of a shock that jump is.
+Here's the trap most undergrad engineers fall into: Technical is the dimension the curriculum already develops the most, and it's the one that feels the most obviously "engineering." That makes it tempting to treat it as the whole job and let the other three develop passively, if at all. Technical skill is still important — but it needs to be balanced against the other three, not substituted for them. This is the same idea behind [Technical Career Stages](./Technical‐Career‐Stages)' point that the jump from Colleague to Expert is where non-technical responsibilities start to dominate; the earlier you start building the other three dimensions deliberately, the less of a shock that jump is.
 
 ## I Learned This One the Hard Way
 
