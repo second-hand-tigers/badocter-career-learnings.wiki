@@ -60,6 +60,18 @@ that staying technical doesn't mean topping out below management.
 - Ongoing technical/professional development mentoring and Individual
   Development Plan coaching across nearly every assignment from 2017 on
 
+Not every leadership-heavy assignment carried a title that said so. Several
+roles — including the RTO Site Lead assignments and my final role as
+Upstream RTO Project Lead — had a substantial leadership component built
+into the actual initiatives and responsibilities, even though management
+had no separate named position mapping to that work. Before my final role,
+my supervisor asked directly whether I'd have an issue with the position
+not carrying a formal leadership title, since some senior engineers get
+hung up on that. I've always found titles useful information — they make
+it easier to size up where someone sits in an organization at a glance —
+but I never needed one myself as a measure of self-worth. The work and the
+impact were the same either way.
+
 ### Contributions I Am Most Proud Of (and these were all as part of teams, not by myself)
 
 - Patent on Hydrocarbon Processing Economic Analysis
