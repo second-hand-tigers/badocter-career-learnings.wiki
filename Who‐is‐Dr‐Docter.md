@@ -1,0 +1,83 @@
+# Who is Dr. Docter?
+
+## Personal Profile
+
+**Bill Docter** — Founder, Second Hand Tigers. Formerly Senior Real Time Optimization (RTO) Expert and Principal Process Control Engineer at ExxonMobil. RTO work sits at the intersection of Process Control, Flowsheet Modeling, Economics, and Automation.
+
+Currently active in engineering education outreach at Lamar University and building Second Hand Tigers — the next chapter of the same career journey, not a departure from it.
+
+### Education
+
+- Ph.D. Chemical Engineering, Lehigh University, 1998
+  — Chemical Process Modeling & Control Research Center
+  — Research focus: Model Order Reduction / Subspace Identification
+- B.S. Chemical Engineering, University of Cincinnati, 1993
+
+### Work Experience
+
+27 years at ExxonMobil (1998–2026), roughly 75% in RTO roles:
+
+| Years | Assignment |
+|---|---|
+| 2025–2026 | Upstream RTO Project Lead |
+| 16 years | Beaumont Refinery/Chemicals |
+| 2 years | Fawley (UK) Refinery |
+| 3 years | Antwerp (BE) Refinery |
+| 6 years | Research & Engineering |
+
+Prior to ExxonMobil: 3 years of internship experience at Quantum Chemical
+Allen Research Center (1989–93) — polyethylene catalysis, and pneumatic
+controls to Programable Logic Controller(PLC) migration project.
+
+### Contributions I Am Most Proud (and these were all as part of teams, not by myself)
+
+- Patent on Hydrocarbon Processing Economic Analysis
+- Process Control Risk Assessment/Analysis contributions to Process Safety
+- Operationalizing Fawley's diesel transition from 50ppm to 10ppm sulfur
+- Driving sustained RTO & DMC fleet value capture of greater than $100MM/yr 
+- Advocacy of STEM mentoring, both in-company and external
+- Redefining Applications Engineering technical leadership roles &
+  responsibilities with a focus on succession planning
+
+## Personality & Working Style
+
+**Words to live by:**
+- Know thyself and those around you
+- Challenge your preconceptions, or they will challenge you
+
+**MBTI/KTI type:** INTx (the Judging/Perceiving dimension splits depending
+on context)
+
+**Core Strengths Profile:**
+
+| | |
+|---|---|
+| Motive | Process |
+| G-B-R Conflict Profile | Analyze - Accommodate - Assert |
+| Strengths | Analytical, Adaptable, Cautious |
+
+*(Core Strengths is a full assessment framework in its own right — several
+hours of material if you want to go deeper. Worth looking up directly if
+this is new to you.)*
+
+**Suggested reading:** Keirsey, David. *Please Understand Me II*.
+Prometheus Nemesis Book Co., 1998. A detailed treatment of the KTI
+(similar to MBTI) — knowing your type, your strengths and weaknesses, and
+how to approach the style preferences of others. If your university or
+employer offers a similar assessment tool, it's worth becoming familiar
+with it as part of your own interpersonal development.
+
+## Outside of Work
+
+**Hobbies:** Video games, woodworking, STEM outreach, Star Trek/Star Wars
+
+**Family:** Married 27 years, 2 adult children
+
+**Former roles:** Youth basketball coach, drama club carpenter, Sunday
+school teacher, assistant Tae Kwon Do instructor (black belt)
+
+---
+
+*See [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) for how
+some of these interests — Star Trek in particular — connect back to a
+career philosophy.*
