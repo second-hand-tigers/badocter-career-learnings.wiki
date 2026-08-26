@@ -36,7 +36,7 @@ Good news: you don't need a job to start developing any of these. A lot of what'
 | **Interpersonal** | Mentoring or tutoring; group projects; team or group extracurricular activities; outreach volunteering |
 | **Technical** | Mentoring or tutoring; technical electives — though the base curriculum already covers this dimension heavily, so it needs the least deliberate extra effort |
 
-Notice mentoring/tutoring shows up in three of the four rows — many activities develop more than one dimension at once. In fact, mentoring is part of the business dimension too: every corporation is multi-generational, and keeping the business running smoothly across generations depends heavily on effectively mentoring the next generation before the current experts and sponsors retire. You don't need four separate activities to hit four dimensions; look for the ones that double up, and look at the activities you're already in that could touch more of them with a small adjustment in how you approach them.
+Notice mentoring/tutoring shows up in three of the four rows — many activities develop more than one dimension at once. In fact, mentoring is part of the business dimension too: every corporation is multi-generational, and keeping the business running smoothly across generations depends heavily on institutionalizing knowledge and effectively mentoring the next generation before the current experts and sponsors retire. You don't need four separate activities to hit four dimensions; look for the ones that double up, and look at the activities you're already in that could touch more of them with a small adjustment in how you approach them.
 
 ## Crafting a Balanced Development Plan
 
