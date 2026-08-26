@@ -2,9 +2,14 @@
 
 ## Personal Profile
 
-**Bill Docter** — Founder, Second Hand Tigers. Formerly Senior Real Time Optimization (RTO) Expert and Principal Process Control Engineer at ExxonMobil. RTO work sits at the intersection of Process Control, Flowsheet Modeling, Economics, and Automation.
+**Bill Docter** — Founder, Second Hand Tigers. Formerly Senior Real Time
+Optimization (RTO) Expert and Principal Process Control Engineer at
+ExxonMobil. RTO work sits at the intersection of Process Control,
+Flowsheet Modeling, Economics, and Automation.
 
-Currently active in engineering education outreach at Lamar University and building Second Hand Tigers — the next chapter of the same career journey, not a departure from it.
+Currently active in engineering education outreach at Lamar University
+and building Second Hand Tigers — the next chapter of the same career
+journey, not a departure from it.
 
 ### Education
 
@@ -15,7 +20,7 @@ Currently active in engineering education outreach at Lamar University and build
 
 ### Work Experience
 
-27 years at ExxonMobil (1998–2026), roughly 75% in RTO roles
+27 years at ExxonMobil (1998–2026), roughly 75% in RTO roles:
 
 | Years | Assignment |
 |---|---|
@@ -27,14 +32,37 @@ Currently active in engineering education outreach at Lamar University and build
 
 Prior to ExxonMobil: 3 years of internship experience at Quantum Chemical
 Allen Research Center (1989–93) — polyethylene catalysis, and pneumatic
-controls to Programable Logic Controller(PLC) migration project.
+controls to Programmable Logic Controller (PLC) migration project.
 
-### Contributions I Am Most Proud (and these were all as part of teams, not by myself)
+*A full year-by-year breakdown of roles and responsibilities is on the
+[Career Timeline](./Career-Timeline) page.*
+
+### Leadership & Supervisory Roles
+
+Beyond individual RTO project work, several roles carried direct people-
+management or governance responsibility:
+
+- **Principal Process Control Engineer Beaumont Area** (2023-2025)
+  - Beaumont Complex RTO/DMC fleet value capture and improvement lead
+  - Optimization technology and work process innovation and implementation
+  - Mentoring, people development, succession planning
+  - Strategic and tactical asset support & resourcing
+- **Process Control Engineer Group Lead** (2017–2020)
+  - first-line supervisory role for the Beaumont Process Control group, including
+  Individual Development Planning lead for the group and Utilities
+  Engineering lead
+  - **Process Control Management of Change Reviewer/Approver** — governance
+  role independent of any single project, exercised across the Beaumont
+  site
+- Ongoing technical/professional development mentoring and Individual
+  Development Plan coaching across nearly every assignment from 2017 on
+
+### Contributions I Am Most Proud Of (and these were all as part of teams, not by myself)
 
 - Patent on Hydrocarbon Processing Economic Analysis
 - Process Control Risk Assessment/Analysis contributions to Process Safety
 - Operationalizing Fawley's diesel transition from 50ppm to 10ppm sulfur
-- Driving sustained RTO & DMC fleet value capture of greater than $100MM/yr 
+- Driving sustained RTO & DMC fleet value capture of greater than $100MM/yr
 - Advocacy of STEM mentoring, both in-company and external
 - Redefining Applications Engineering technical leadership roles &
   responsibilities with a focus on succession planning
