@@ -38,6 +38,7 @@ A few rules of thumb for turning this into an actual plan rather than a list of 
   - For individual develop ment plans that are jointly developed by the individual, their supervisor, and the group experts/mentors. This translates to something in the work group's tactical plan that both the supervisor and the employee are accountable to deliver.
 - **Connect development accomplishments to value delivered when it's time for performance discussions.** The two are related, but the connection to value isn't always recognized unless you state it
 - **Find a mentor who's strong in each competency you're developing.** You can't teach yourself something you don't know you don't know — this is exactly the blind-spot problem raised in [Technical Career Stages](./Technical-Career-Stages).
+  - for early career, the mentor may be assigned by management to onboard and train you.  As you transition into the later stages, you must be proactive to learn who knows their stuff and take the initiative to reach out to them
 - **Discuss your plan with your mentor and supervisor regularly**, not just once at the start of the cycle. Their outside view is what surfaces the blind spots your own self-assessment will miss.
 
 See [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) *(to be created)* for more on finding and working with mentors as your own stage in a career progresses.
