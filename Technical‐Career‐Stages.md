@@ -1,0 +1,55 @@
+_[← Back to Wiki Home](./Home)_
+
+# Technical Career Stages
+
+A shared vocabulary for talking about where you are in a technical career — and a warning that the later stages are less about technical skill than most engineers expect.
+
+## The Four-Stage Model
+
+| Stage | Typical Tenure | Focus | Work Scope |
+|---|---|---|---|
+| **1. Apprentice** | 1-2 yrs | Learning the Business | Training in tools, skills, work processes, and job-specific theory. Tasks within a project, under the direction of a Stage 2-3 colleague. |
+| **2. Colleague** | 5-10+ yrs | Implementing | Competent at standard application and troubleshooting in your own discipline. Leading and contributing to standard, predefined-scope projects. Onboarding and training Stage 1. |
+| **3. Expert** | 10+ yrs | Leadership / Mentoring | Defining projects and initiatives (scope, benefit, cost, time). Advanced application and troubleshooting. Leading new-technology pilots and commercialization. Mentoring Stage 1-2 through coaching, 1-on-1s, and shadowing/delegating. Owning Individual Development Plans of others. |
+| **4. Sponsor** | — | Strategic Vision, Regional/Global Influence | Developing and promoting the 1- and 5-year strategic plan. Driving emerging technologies to commercialization. Promoting regional/global development programs and discipline health. |
+
+The jump from Colleague to Expert is where the role's responsibilities with a significant non-technical component start to dominate — and where a lot of very technically strong engineers get stuck without realizing it (see below).
+
+## Being a Successful Expert Isn't All About the Technical Skill
+
+Reaching Stage 3 on technical merit alone is not the same as succeeding at Stage 3. It's possible to be highly experienced and technically proficient while still failing at the actual job of an Expert: not caring about the team, not owning mentoring or succession planning — or actively blocking it — not advocating for the technology, and blaming others for not understanding the work. Every senior engineer has a responsibility to be ethical, develop the next generation, and be an ambassador for the technology, not just a repository of it.
+
+There's a well-known fictional illustration of exactly this failure mode — see [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) for the full breakdown.
+
+## Blind Spots and Plateaus
+
+"What you see is all there is" is a real risk once you've reached a comfortable level of competence. You will plateau in every assignment eventually — you'll have learned what that assignment requires and practiced it enough that it becomes routine. That does *not* mean you've learned what's required for any assignment. A plateau should trigger a change in course, but plateaus and the need for a course change are often invisible to the person actually on the plateau. This is why external input — a mentor, a supervisor, an honest peer — matters more as you advance, not less.
+
+## Relocations as a Plateau-Breaker
+
+Changing location is one of the more effective ways to break out of a plateau: it resets other people's first impressions of you, grows your network, and tags you as someone with regional/global reach rather than a single-site reputation. There's a fictional character who illustrates the "resetting first impressions" effect particularly well — again, see [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons).
+
+## Central Engineering vs. Manufacturing Assignments
+
+Both environments develop you, but along different lines:
+
+| Central Engineering | Manufacturing Sites |
+|---|---|
+| Emerging technology more visible | Business challenges more visible |
+| More access to technology-area experts; network growth toward technical peers | More access to operations experts; network growth toward site peers |
+| Selling technology | Buying technology |
+| More business travel (life-balance trade-off) | Less business travel (life-balance trade-off) |
+| Mid-level expert gets regional/global line of sight, can leverage knowledge across multiple sites earlier in career | Mid-level expert can be a big fish in a small pond, leading local site initiatives earlier in career |
+| — | More access to "the car" (i.e., closer to the plant, closer to operations reality) |
+
+The four development dimensions behind these comparisons — **L**eadership, **B**usiness, **I**nterpersonal, **T**echnical — are the same four used to plan development goals; see [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) *(to be created)* for how to actually plan around them.
+
+Rather than picking one track, consider taking assignments in both over a career: it broadens your general understanding, helps you connect emerging technology to real business needs, and — not a small thing — both sides end up claiming you as one of their own.
+
+## Beyond the Fourth Stage
+
+The model above tops out at Sponsor. My own path didn't stop there — after reaching Principal Process Control Engineer (the Sponsor-equivalent on the technical ladder), the next chapter has been founding **Second Hand Tigers** and engineering education outreach at **Lamar University**. That's not a fifth stage the model defines, but it's proof the framework isn't a ceiling — Expert and Sponsor skills (mentoring, strategic vision, technology advocacy) transfer directly into building something new outside the original organization. See [Who is Dr. Docter?](./Who-is-Dr-Docter) for how that transition is framed on the bio page, and [Career Timeline](./Career-Timeline) *(to be created)* for the full year-by-year path that led here.
+
+---
+
+_Related: [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) *(to be created)* · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) *(to be created)* · [Career Timeline](./Career-Timeline) *(to be created)*_
