@@ -9,7 +9,7 @@ fits into the second-hand-tigers contributor network.
 | Page | Description |
 |---|---|
 | [Who is Dr. Docter?](./Who‐is‐Dr‐Docter) | Background, career path, personality/strengths profile (MBTI/KTI) |
-| [Technical Career Stages](./Technical-Career-Stages) | The Apprentice -> Colleague -> Expert -> Sponsor model |
+| [Technical Career Stages](./Technical‐Career‐Stages) | The Apprentice -> Colleague -> Expert -> Sponsor model |
 | [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) | Balancing Leadership, Business, Interpersonal, and Technical development |
 | [Communication & Marketing](./Communication-and-Marketing) | Building your brand and network, framing your work, giving credit |
 | [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) | How mentoring evolves across a career, including the "Sliced Bread" case study |
