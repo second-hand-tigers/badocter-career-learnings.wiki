@@ -15,7 +15,7 @@ Currently active in engineering education outreach at Lamar University and build
 
 ### Work Experience
 
-27 years at ExxonMobil (1998–2026), roughly 75% in RTO roles:
+27 years at ExxonMobil (1998–2026), roughly 75% in RTO roles
 
 | Years | Assignment |
 |---|---|
