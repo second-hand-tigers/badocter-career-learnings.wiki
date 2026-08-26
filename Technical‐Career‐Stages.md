@@ -57,3 +57,7 @@ The Stage 4 half is really about reach beyond a single location and a single dis
 It's also worth being explicit about something the four-stage table doesn't say directly: Stage 4 effectiveness doesn't require Stage 3-level expertise in every area a Sponsor touches. The Leadership Studies conversation is a good example — I'm not the domain expert there, and I don't need to be. Where a Stage 4 effort spans ground outside your own expertise, the job is to collaborate with whoever *is* the Stage 3 expert in that piece and bring the organizing and leadership skill set — recruiting collaborators, carrying the vision, driving toward global reach — rather than personally covering the technical depth everywhere the effort goes.
 
 See [Who is Dr. Docter?](./Who-is-Dr-Docter) for background on the expertise this work draws on, and [Career Timeline](./Career-Timeline) *(to be created)* for the full year-by-year path that led here.
+
+---
+
+_Related: [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) *(to be created)* · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) *(to be created)* · [Career Timeline](./Career-Timeline) *(to be created)*_
