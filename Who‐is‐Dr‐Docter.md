@@ -42,18 +42,26 @@ controls to Programmable Logic Controller (PLC) migration project.
 Beyond individual RTO project work, several roles carried direct people-
 management or governance responsibility:
 
-- **Principal Process Control Engineer Beaumont Area** (2023-2025)
+### Leadership & Supervisory Roles
+
+Beyond individual RTO project work, several roles carried direct people-
+management or governance responsibility. ExxonMobil runs two parallel
+career ladders: a management path (Group Lead -> Second Line Supervisor ->
+Department Head) and a technical path that runs alongside it. Principal
+Engineer is the technical path's equivalent of Department Head — proof
+that staying technical doesn't mean topping out below management.
+
+- **Principal Process Control Engineer, Beaumont Area** (2023–2025) —
+  technical-path equivalent of a Department Head
   - Beaumont Complex RTO/DMC fleet value capture and improvement lead
   - Optimization technology and work process innovation and implementation
   - Mentoring, people development, succession planning
   - Strategic and tactical asset support & resourcing
-- **Process Control Engineer Group Lead** (2017–2020)
-  - first-line supervisory role for the Beaumont Process Control group, including
-  Individual Development Planning lead for the group and Utilities
-  Engineering lead
-  - **Process Control Management of Change Reviewer/Approver** — governance
-  role independent of any single project, exercised across the Beaumont
-  site
+- **Process Control Engineer Group Lead** (2017–2020) — first-line
+  supervisory (FLS) role for the Beaumont Process Control group
+  - Individual Development Planning lead for the group
+  - Utilities Engineering lead
+  - Process Control Management of Change reviewer/approver
 - Ongoing technical/professional development mentoring and Individual
   Development Plan coaching across nearly every assignment from 2017 on
 
