@@ -40,11 +40,6 @@ controls to Programmable Logic Controller (PLC) migration project.
 ### Leadership & Supervisory Roles
 
 Beyond individual RTO project work, several roles carried direct people-
-management or governance responsibility:
-
-### Leadership & Supervisory Roles
-
-Beyond individual RTO project work, several roles carried direct people-
 management or governance responsibility. ExxonMobil runs two parallel
 career ladders: a management path (Group Lead -> Second Line Supervisor ->
 Department Head) and a technical path that runs alongside it. Principal
