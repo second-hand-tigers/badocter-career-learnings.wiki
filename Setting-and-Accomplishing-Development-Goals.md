@@ -56,4 +56,4 @@ See [Mentoring Integration with Stage Development](./Mentoring-Integration-with-
 
 ---
 
-_Related: [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) *(to be created)* · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
+_Related: [Technical Career Stages](./Technical‐Career‐Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) *(to be created)* · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
