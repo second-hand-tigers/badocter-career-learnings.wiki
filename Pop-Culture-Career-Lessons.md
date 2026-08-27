@@ -1,3 +1,7 @@
 
-- Star Trek
-[Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-(IDIC))
+
+| | |
+|:---|:---|
+|Star Trek | [Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-(IDIC)) |
+|Blade Runner | [Like Tears in Rain](https://github.com/second-hand-tigers/badocter-career-learnings/wiki/Like-Tears-in-Rain) |
+
