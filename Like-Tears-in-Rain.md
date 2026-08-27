@@ -1,0 +1,24 @@
+_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
+
+## Like Tears in Rain
+
+Blade Runner
+
+In the world of Blade runners, androids called replicants are used to do many of the menial functions in society.  They are sentient and have been constructed to deactivate after 4 years.  The antagonist, Roy Batty (Rutget Hauer) is an android soldier who wants more time,  and has sought out the head of the corporation who invented and constructs the replicants.  At the end of movie as his time is running out, he chooses to save Decker (Harrison Ford), the bounty hunter who was pursuing him.  Roy's final words humanize the character, and his death is a real tear-jerker.
+
+> **Roy Batty:** I've seen things you people wouldn't believe. Attack ships on fire off the shoulder of [Orion](https://en.wikipedia.org/wiki/Orion_(constellation)). I watched C-beams glitter in the dark near the Tannhäuser Gate. All those moments will be lost in time, **like tears in rain**. Time to die.
+
+### How it relates to my approach to life and career
+
+We live with knowledge that our lives are finite, and that reality becomes harder to ignore as we get older.  
+For some, it is a source of fear and anxiety.  For some, it is a reminder to savor the present.  For yet others, like myself, it is a case for action to create a legacy that will "outlive" us.
+
+In the last 4 years I authored ~4000 GitHub issue and wiki entries at ExxonMobil to get as much knowledge that was siloed in my head to a place others could benefit from it.  It is possible the last RTO project I did will go down as the most documented flow sheet model build in history.  In my last month before retirement, I gave 3 different lectures to 3 times each to reach as many practitioners as I could in all time zones across the world.  During the global rollout of MS Copilot a few years ago, I volunteered to lead training for my site and ended up training an audience of over 800 participants from all over the world.
+
+That case for action carries now into retirement as the motivating drive behind my volunteerism with Lamar University Engineering and the development of this very site.  No one ever reaches the end of their life wishing they had watched more television.  Make your moments count.
+
+
+### References
+
+- [https://en.wikipedia.org/wiki/Tears_in_rain_monologue](https://en.wikipedia.org/wiki/Tears_in_rain_monologue)
+- [https://www.youtube.com/watch?v=iEj53DpNKE4](https://www.youtube.com/watch?v=iEj53DpNKE4)
