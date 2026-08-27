@@ -1,4 +1,4 @@
-_[← Pop Culture Career Lessons](./badocter-career-learnings)_
+_[← Wiki Home](./Home)_
 
 | | Links to Pop Culture Career/Life Lessons |
 |:---|:---|
