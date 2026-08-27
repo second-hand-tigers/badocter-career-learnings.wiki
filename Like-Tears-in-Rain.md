@@ -2,7 +2,7 @@ _[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
 ## Like Tears in Rain
 
-Blade Runner
+**Blade Runner**
 
 In the world of Blade runners, androids called replicants are used to do many of the menial functions in society.  They are sentient and have been constructed to deactivate after 4 years.  The antagonist, Roy Batty (Rutget Hauer) is an android soldier who wants more time,  and has sought out the head of the corporation who invented and constructs the replicants.  At the end of movie as his time is running out, he chooses to save Decker (Harrison Ford), the bounty hunter who was pursuing him.  Roy's final words humanize the character, and his death is a real tear-jerker.
 
