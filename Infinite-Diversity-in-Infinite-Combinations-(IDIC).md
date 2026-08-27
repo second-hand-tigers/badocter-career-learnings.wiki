@@ -1,4 +1,4 @@
-_([Pop Culture Career Lessons](./Pop-Culture-Career-Lessons))_
+_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
 ## Infinite Diversity in Infinite Combinations (IDIC)
 Star Trek: TOS: "Is There in Truth No Beauty?" and many other episodes across several series
