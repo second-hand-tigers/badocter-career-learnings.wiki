@@ -2,7 +2,7 @@ _[← Back to Wiki Home](./Home)_
 
 # Setting and Accomplishing Development Goals
 
-A practical framework for planning your own development, rather than letting it happen by accident. This is the "LBIT" framework referenced from [Technical Career Stages](./Technical‐Career‐Stages) — the same four dimensions apply whether you're comparing a Central Engineering assignment to a Manufacturing one, or just deciding what to work on this year.
+A practical framework for planning your own development, rather than letting it happen by accident. This is the "LBIT" framework referenced from [Technical Career Stages](./Technical-Career-Stages) — the same four dimensions apply whether you're comparing a Central Engineering assignment to a Manufacturing one, or just deciding what to work on this year.
 
 ## The Four Development Dimensions
 
@@ -13,7 +13,7 @@ A practical framework for planning your own development, rather than letting it 
 | **Interpersonal** | Working in teams; networking; communicating to stakeholders |
 | **Technical** | Domain expertise in your field |
 
-Here's the trap most undergrad engineers fall into: Technical is the dimension the curriculum already develops the most, and it's the one that feels the most obviously "engineering." That makes it tempting to treat it as the whole job and let the other three develop passively, if at all. Technical skill is still important — but it needs to be balanced against the other three, not substituted for them. This is the same idea behind [Technical Career Stages](./Technical‐Career‐Stages)' point that the jump from Colleague to Expert is where non-technical responsibilities start to dominate; the earlier you start building the other three dimensions deliberately, the less of a shock that jump is.
+Here's the trap most undergrad engineers fall into: Technical is the dimension the curriculum already develops the most, and it's the one that feels the most obviously "engineering." That makes it tempting to treat it as the whole job and let the other three develop passively, if at all. Technical skill is still important — but it needs to be balanced against the other three, not substituted for them. This is the same idea behind [Technical Career Stages](./Technical-Career-Stages)' point that the jump from Colleague to Expert is where non-technical responsibilities start to dominate; the earlier you start building the other three dimensions deliberately, the less of a shock that jump is.
 
 ## I Learned This One the Hard Way
 
@@ -47,7 +47,7 @@ A few rules of thumb for turning this into an actual plan rather than a list of 
 - **Tie every objective to a tangible deliverable that actually requires the competency.** Training doesn't stick, and doesn't demonstrate value, without something concrete built on top of it.
   - In practice, this often means an Individual Development Plan jointly built by you, your supervisor, and group experts/mentors — with the deliverable showing up in the work group's tactical plan, so both you and your supervisor are accountable for it landing.
 - **Connect development accomplishments to value delivered when it's time for performance discussions.** The two are related, but the connection to value isn't always recognized unless you state it.
-- **Find a mentor who's strong in each competency you're developing.** You can't teach yourself something you don't know you don't know — this is exactly the blind-spot problem raised in [Technical Career Stages](./Technical‐Career‐Stages).
+- **Find a mentor who's strong in each competency you're developing.** You can't teach yourself something you don't know you don't know — this is exactly the blind-spot problem raised in [Technical Career Stages](./Technical-Career-Stages).
   - Early in your career, that mentor may be assigned by management to onboard and train you. As you move into later stages, it's on you to be proactive — learn who actually knows their stuff and take the initiative to reach out to them.
 - **Discuss your plan with your mentor and supervisor regularly**, not just once at the start of the cycle. Their outside view is what surfaces the blind spots your own self-assessment will miss.
   - If the tactical plan changes due to change in business priorities, revisit the development plan with them to close any gaps the dropped tactical plan item was contingent on.  The fix could be a replacement task the addresses the same development need, or there may be a shift to developing a different need on that LBIT dimension
@@ -56,4 +56,4 @@ See [Mentoring Integration with Stage Development](./Mentoring-Integration-with-
 
 ---
 
-_Related: [Technical Career Stages](./Technical‐Career‐Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) *(to be created)* · [Who is Dr. Docter?](./Who‐is‐Dr‐Docter)_
+_Related: [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) *(to be created)* · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
