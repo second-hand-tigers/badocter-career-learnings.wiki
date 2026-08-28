@@ -14,6 +14,7 @@ fits into the second-hand-tigers contributor network.
 | [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) | Balancing Leadership, Business, Interpersonal, and Technical development |
 | [Communication & Marketing](./Communication-and-Marketing) | Building your brand and network, framing your work, giving credit |
 | [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) | How mentoring evolves across a career, including the "Sliced Bread" case study |
+[From "Slided Bread" to Patent](./From-"Slided-Bread"-to-Patent) |
 | [Considerations for Grad School](./Considerations-for-Grad-School) | Funding, choosing a doctoral path, transferable skills |
 | [Stress Management & Resilience](./Stress-Management-and-Resilience) | Personal resilience story plus practical coping strategies |
 | [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) | Nedry, the Dread Pirate Roberts, and Spock as career-lesson vehicles |
