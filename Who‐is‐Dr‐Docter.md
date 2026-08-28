@@ -1,3 +1,5 @@
+_[← Back to Wiki Home](./Home)_
+
 # Who is Dr. Docter?
 
 ## Personal Profile
