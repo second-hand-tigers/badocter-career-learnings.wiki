@@ -74,7 +74,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 - Crude Unit and FCC RTO sustainment
 - Reforming RTO deployment
 - Margin improvement analysis and work process
-- Site representative to Regional Advanced Controls and Optimization Network
+- Site representative to Regional Advanced Control Application and Real Time Optimization (ACAP-RTO) Network
 - Global Network Action Team Lead — RTO Solution Analysis
 
 *Skills associated with this role: Catalytic Reforming, Business Networking.*
