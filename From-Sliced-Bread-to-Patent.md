@@ -1,6 +1,6 @@
 _[← Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_
 
-# From "Sliced Bread" to a Patent
+# From "Sliced Bread" to Patent
 
 The [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development#the-sliced-bread-story) page tells a condensed version of this story under the internal codename we used for years: "Sliced Bread." I don't need to protect that codename anymore. The technology matured far enough that it was eventually issued as a real U.S. patent under its actual name, with a dozen people's names on it — which means the fuller version of this story gets to end with all of them properly credited, not hidden behind initials. This is that fuller version.
 
