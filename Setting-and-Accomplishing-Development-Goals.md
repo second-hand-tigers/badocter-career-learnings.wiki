@@ -52,8 +52,8 @@ A few rules of thumb for turning this into an actual plan rather than a list of 
 - **Discuss your plan with your mentor and supervisor regularly**, not just once at the start of the cycle. Their outside view is what surfaces the blind spots your own self-assessment will miss.
   - If the tactical plan changes due to change in business priorities, revisit the development plan with them to close any gaps the dropped tactical plan item was contingent on.  The fix could be a replacement task the addresses the same development need, or there may be a shift to developing a different need on that LBIT dimension
 
-See [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) *(to be created)* for more on finding and working with mentors as your own stage in a career progresses.
+See [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) for more on finding and working with mentors as your own stage in a career progresses.
 
 ---
 
-_Related: [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) *(to be created)* · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
+_Related: [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
