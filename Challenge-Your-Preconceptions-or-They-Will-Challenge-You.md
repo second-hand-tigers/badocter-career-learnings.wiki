@@ -1,0 +1,36 @@
+_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
+
+## Challenge Your Preconceptions or They Will Challenge You
+
+### Star Trek: Enterprise, "Strange New World", television, 2001
+
+At the onset of the series, the chief engineer Trip Tucker, a human, and the Vulcan science officer, T'Pol, have a tense, openly and mutually disrespectful working relationship. ([ST:ENT: Broken Bow (pilot) excerpt](https://youtu.be/Vrw03N8LnNs?si=3uCywFbdlEeyHlat))
+
+A bit later in the season, their relationship has noticeably improved, behaving as professionals and already having earned a level of mutual trust. On an away team mission, all come under the influence of a hallucinogen in the environment that leads to paranoid and agitated behavior, during which Trip rants about his distrust of T'Pol and threatens to kill her. After the team is rescued and given the antidote, Trip apologizes to T'Pol:
+
+> TUCKER: Look, I know I kind of shot my mouth off last night.
+> <br>T'POL: You were under the influence of the pollen. We all were.
+> <br>TUCKER: Challenge your preconceptions or they'll challenge you.
+> <br>T'POL: Commander?
+> <br>TUCKER: That's something Mister Velik used to say. Tenth grade biology class. He was a Vulcan scientist who came to teach us about life on other worlds. I'd never seen a Vulcan before, not up close. He scared the hell out of me.
+> <br>T'POL: Perhaps it's not too late to follow his advice.
+
+Their relationship evolves over the show's 4 seasons into one of absolute trust, and by the end they talk to each other like a married couple. In "Terra Prime" — the next-to-last episode of the series — Trip and T'Pol sit together holding hands in private, having just lost their daughter, Elizabeth, to a genetic disorder. ([ST:ENT: "Terra Prime" ending](https://youtu.be/nnXXc8gRw7s?si=_b0rjHIMIZRukhq5&t=163))
+
+The beginning of the series portrays Humans, Vulcans, Andorians, and Tellarites all mutually prejudiced at nearly every interaction. The breaking down of their long-held preconceptions about each other is a major theme of the series, culminating in the four powers coming together to defeat a shared Romulan threat. The series' intended finale, "These Are the Voyages...," depicts the four founding worlds signing the charter of the United Federation of Planets — though it frames that history as a holodeck program run by Riker and Troi more than a century later, a choice most of the cast, including Jonathan Frakes, has publicly said they regret. The tie-in "Rise of the Federation" novels later did a better job of actually telling that story.
+
+### How it relates to my approach to life and career
+
+I grew up in the Greater Cincinnati area, and for some native Cincinnatians, that means Cincinnati is greater than every place else — there was Cincinnati, and then there was the third world, starting with Kentucky, Indiana, and Columbus.
+
+- When I moved to New Jersey to start work with Exxon, some of my relatives thought I was going to be living next to the Sopranos. The reality was I lived up in the hills and had to worry more about bears trying to raid my garbage, not some ganglands nonsense.
+- Then I moved to Northern Virginia, and the warning was to look out for the riots. The reality was there were multiple groups of protesters every day in DC, and it was peaceful — I never even saw them because I worked near the beltway.
+- Then I moved to Belgium, and some relatives warned me about Europeans hating all Americans. I never saw that.
+- By the time I moved to the UK, everyone was on the same page: that people are basically good everywhere, and that we are greater when we get past the stereotypes and face society's challenges together.
+
+### References
+
+- [https://memory-alpha.fandom.com/wiki/Strange_New_World_(episode)](https://memory-alpha.fandom.com/wiki/Strange_New_World_(episode))
+- [https://memory-alpha.fandom.com/wiki/Terra_Prime_(episode)](https://memory-alpha.fandom.com/wiki/Terra_Prime_(episode))
+- [https://memory-alpha.fandom.com/wiki/These_Are_The_Voyages..._(episode)](https://memory-alpha.fandom.com/wiki/These_Are_The_Voyages..._(episode))
+- [https://www.slashfilm.com/1352881/jonathan-frakes-regrets-infamous-star-trek-enterprise-finale/](https://www.slashfilm.com/1352881/jonathan-frakes-regrets-infamous-star-trek-enterprise-finale/)
