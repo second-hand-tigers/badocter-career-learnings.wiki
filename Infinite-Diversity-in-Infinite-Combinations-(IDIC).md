@@ -8,7 +8,7 @@ IDIC is a Vulcan motto introduced in the original series episode "Is There in Tr
 > Miranda: "The glory of creation is in its infinite diversity."
 > Spock: "And the ways our differences combine to create meaning and beauty."
 
-The motto is a founding principle of United Federation of Planets (UFP) for which Vulcan, Earth, Tellar, and Andoria were the first member worlds after coming together to defeat a Romulan invasion.  The diversity of the UFP is the key to it technologically and culturally outpacing the competing galactic empires often dominated by a single authoritarian planet.
+The motto is a founding principle of United Federation of Planets (UFP) for which Vulcan, Earth, Tellar, and Andoria were the first member worlds after coming together to address a shared Romulan threat.  The diversity of the UFP is presented as the key to it technologically and culturally outpacing the competing galactic empires often dominated by a single authoritarian planet.
 
 ### How it relates to my approach to life and career
 
