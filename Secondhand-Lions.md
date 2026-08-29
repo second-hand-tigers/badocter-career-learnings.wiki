@@ -11,8 +11,8 @@ Later in the movie, [HUB gives a part of that speech to Walter](https://www.yout
 > **WALTER:** Around my mom, all I hear is lies.  I don't know what to believe in.  
 > **HUB:** If you wanna believe in something, then believe in it. Just because something isn't true, that's no reason you can't believe in it.
 > <Br>**HUB:** All right. There's a long speech I give to young  men... ...sounds like you need to hear a piece of it. Just a piece.
-> Sometimes the things that may or may not be true... ...are the things that a man needs to believe in the most.  That people are basically good.  That honor... ...courage and virtue mean everything.  That power and money, money and power mean nothing.  That good always triumphs over evil. And I want you to remember this, that love... True love never dies.  You remember that, boy. You remember that.  Doesn't matter if it's true or not.  You see... ...a man should believe in those things, because... ...those are the things worth believing in. Got that?
+> <Br>Sometimes the things that may or may not be true... ...are the things that a man needs to believe in the most.  That people are basically good.  That honor... ...courage and virtue mean everything.  That power and money, money and power mean nothing.  That good always triumphs over evil. And I want you to remember this, that love... True love never dies.  You remember that, boy. You remember that.  Doesn't matter if it's true or not.  You see... ...a man should believe in those things, because... ...those are the things worth believing in. Got that?
 > <Br>**WALTER:** That was a good speech.
 > <Br>**HUB:** Think so? Thanks.
 > <Br>**WALTER:** Yeah... When are you gonna give me the rest of the speech?
-> **HUB:** When you're almost a man.
+> <Br>**HUB:** When you're almost a man.
