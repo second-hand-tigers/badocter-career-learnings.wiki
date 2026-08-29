@@ -78,4 +78,4 @@ As the closing slide of the source lecture puts it: *communication and networkin
 
 ---
 
-_Related: [Technical Career Stages](./Technical-Career-Stages) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) *(to be created)* · [Career Timeline](./Career-Timeline)_
+_Related: [Technical Career Stages](./Technical-Career-Stages) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Career Timeline](./Career-Timeline)_
