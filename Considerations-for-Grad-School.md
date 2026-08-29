@@ -1,0 +1,39 @@
+_[← Back to Wiki Home](./Home)_
+
+# Considerations for Grad School
+
+This page is short on purpose — grad school is a big enough decision that it deserves its own research, not a lecture slide's worth of advice standing in for it. What follows are the practical points I actually give students weighing it, plus pointers to the parts of my own story elsewhere on this wiki that prove them out rather than just asserting them.
+
+## Commit to a Doctoral Program From the Start
+
+If you're considering a doctorate at all, it's easier to get funded for one from the outset than it is to get a master's funded — and the reason comes down to straightforward return on investment. Funding a graduate student means paying for a tuition waiver plus a teaching or research assistantship stipend. What the funder gets back for that money is research output and published papers.
+
+A master's student's time in the program is weighted much more heavily toward coursework than research — there just isn't much time left over for a thesis once the class load is accounted for. A doctoral student, by contrast, front-loads most of their coursework into the first year to year and a half, then spends the remaining three to four years full-time on research — getting measurably better at it the longer they're in the role. Funded years for years, a doctoral student simply returns far more research and publication output per dollar invested than a master's student does, which is exactly why faculty find doctoral funding more attractive. I saw this play out directly with master's students who did get funded during my own time in grad school: their advisors would practically be begging them to stay on for the PhD by the end of their MS work, because the funding math only really pays off once they commit past the master's.
+
+This isn't theoretical for me on the other side of it, either. My own advisor at Lehigh, CG, had funding for **ten** PhD students at a time when most of his peers could only fund one or two (see [Communication & Marketing](./Communication-and-Marketing#start-building-your-network-now) for the full story) — and that funding model is exactly what "commit to a doctoral program from the start" looks like from the inside.
+
+## Know Who Funds Your Professor's Research
+
+Whoever is funding your advisor's work is one of the most likely sources of your first job after graduation. Talk and present to them every chance you get — a funded research relationship is a standing, recurring opportunity to build your network before you've even started your career, not just a line on a grant budget.
+
+Again, this is the actual [network-building story](./Communication-and-Marketing#start-building-your-network-now) already told on this wiki: my Lehigh research was jointly funded by Exxon, Air Products, Praxair, and BOC, with progress presented to that group every six months. One of the Exxon representatives in that room later interviewed me for the job I landed, and became one of my closest mentors for the next ten years.
+
+## Recognize the Universal Skills Graduate Work Develops
+
+Regardless of how narrow your actual research topic is, a graduate program builds skills that transfer far beyond it:
+
+- **Innovation** — you're generating genuinely new work, not just executing a known method.
+- **Communication skills** — "publish or perish" and "present or perish" are really just marketing by another name, and grad school forces you to practice it constantly, whether or not anyone calls it that. See [No Idea Sells Itself](./Communication-and-Marketing#no-idea-sells-itself) for why that skill doesn't stop mattering once you have a job.
+- **Analytical skills** — the rigor a doctoral program demands generalizes well past the specific problem you were hired to solve it on.
+
+These map cleanly onto the [LBIT framework](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) used everywhere else on this wiki — grad school is, among other things, a multi-year development plan you're living through in real time, whether or not anyone frames it that way for you.
+
+## It's a Myth That a Doctoral Degree Pigeon-Holes Your Career
+
+Demand for data-analytic skills is increasing at every level of research and manufacturing, and PhDs are showing up at manufacturing sites in increasing numbers — not just in research centers, which is where the "pigeon-holed" stereotype assumes they stay.
+
+My own [Career Timeline](./Career-Timeline) is the counter-example: a PhD in a genuinely narrow academic subfield — reduced-order dynamic modeling and subspace identification for separation processes — turned into a 27-year career spanning global manufacturing sites (Beaumont, Fawley, Antwerp) at least as much as research environments. The degree didn't lock me into one lab studying one class of problem forever. It was the foundation the rest of the career got built on top of.
+
+---
+
+_Related: [Communication & Marketing](./Communication-and-Marketing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Career Timeline](./Career-Timeline) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
