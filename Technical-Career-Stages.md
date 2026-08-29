@@ -60,4 +60,4 @@ See [Who is Dr. Docter?](./Who-is-Dr-Docter) for background on the expertise thi
 
 ---
 
-_Related: [Who is Dr. Docter?](./Who-Is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) *(to be created)* · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) *(to be created)* · [Career Timeline](./Career-Timeline) *(to be created)*_
+_Related: [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) *(to be created)* · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) *(to be created)* · [Career Timeline](./Career-Timeline) *(to be created)*_
