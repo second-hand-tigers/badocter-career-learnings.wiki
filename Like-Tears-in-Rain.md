@@ -11,7 +11,7 @@ In the world of Blade runner, androids called replicants are used to do many of 
 ### How it relates to my approach to life and career
 
 We live with knowledge that our lives are finite, and that reality becomes harder to ignore as we get older.  
-For some, it is a source of fear and anxiety.  For some, it is a reminder to savor the present.  For yet others, like myself, it is a case for action to create a legacy that will "outlive" us.
+For some, it is a source of fear and anxiety.  For some, it is a reminder to savor the present.  For yet others, it is a case for action to create a legacy that will "outlive" us.
 
 In the last 4 years I authored ~4000 GitHub issue and wiki entries at ExxonMobil to get as much knowledge that was siloed in my head to a place others could benefit from it.  It is possible the last RTO project I did will go down as the most documented flow sheet model build in history.  In my last month before retirement, I gave 3 different lectures to 3 times each to reach as many practitioners as I could in all time zones across the world.  During the global rollout of MS Copilot a few years ago, I volunteered to lead training for my site and ended up training an audience of over 800 participants from all over the world.
 
