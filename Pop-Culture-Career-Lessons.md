@@ -6,5 +6,5 @@ _[← Wiki Home](./Home)_
 | Star Trek | [Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-(IDIC)) |
 | Blade Runner | [Like Tears in Rain](./Like-Tears-in-Rain) |
 | Jurassic Park | [The Failed Expert](./The-Failed-Expert) |
-| The Princess Bride | [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) *(content coming soon)* |
+| The Princess Bride | [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) |
 
