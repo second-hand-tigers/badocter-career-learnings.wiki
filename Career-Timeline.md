@@ -108,6 +108,15 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 
 *Concurrent with the Ph.D. — see [Education](./Who-is-Dr-Docter#education) on the bio page for the research focus.*
 
+### Chemical Engineering Intern — Air Products
+**Summer 1995 (~3 months)** | Air Products and Chemicals, Inc., Trexlertown, Pennsylvania
+
+- Assigned to the Research Engineering Services group within Management Information Systems
+- Applied the reduced-order modeling approach from my Ph.D. thesis work to one of Air Products' cryogenic air separation unit simulations
+- Set up by Air Products as one of the companies funding my Lehigh research (see [Communication & Marketing](./Communication-and-Marketing#start-building-your-network-now)) — the intent was to strengthen my grounding in the real industrial application, since the models we worked with at the university were unrealistically simplified next to the real thing
+
+*This is the internship already discussed on [Communication & Marketing](./Communication-and-Marketing#start-building-your-network-now) and [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals#i-learned-this-one-the-hard-way) — solid technical work, but I stayed heads-down and didn't build a single relationship worth keeping. It's the one stop on this whole timeline I still flag with an "X" for exactly that reason. I left it off my LinkedIn profile for years, mostly so I wouldn't have to explain it in an interview if I ever needed one again. That's no longer a concern, so I'd rather it do some good as a cautionary tale than stay hidden.*
+
 ### Chemical Engineering Intern
 **Sep 1989 – Jun 1993 · 2 years 10 months** | Quantum Chemical Corp, Allen Research Center, Cincinnati, Ohio
 
