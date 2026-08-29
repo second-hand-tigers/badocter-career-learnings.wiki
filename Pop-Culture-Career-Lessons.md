@@ -6,6 +6,7 @@ _[← Wiki Home](./Home)_
 | Star Trek: Enterprise | [Challenge Your Preconceptions or They Will Challenge You](./Challenge-Your-Preconceptions-or-They-Will-Challenge-You) | Who is Dr. Docter?, Technical Career Stages |
 | Star Trek: TOS | [Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-(IDIC)) | Mentoring Integration with Stage Development, Technical Career Stages |
 | Star Wars: A New Hope, 1977 | [Han Shot First!](./Han-Shot-First) | Setting and Accomplishing Development Goals |
+| Star Wars: The Empire Strikes Back| [Only What You Take With You](./Only What You Take With You) ||
 | Blade Runner | [Like Tears in Rain](./Like-Tears-in-Rain) | Technical Career Stages, Mentoring Integration with Stage Development |
 | Jurassic Park | [The Failed Expert](./The-Failed-Expert) | Technical Career Stages, Stress Management & Resilience, Mentoring Integration with Stage Development |
 | The Princess Bride | [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) | Technical Career Stages, Who is Dr. Docter?, Mentoring Integration with Stage Development |
