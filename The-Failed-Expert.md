@@ -1,0 +1,22 @@
+_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
+
+## The Failed Expert
+
+### Jurassic Park
+
+Dennis Nedry is Jurassic Park's chief systems engineer — he single-handedly wrote the park's entire control software, from dinosaur containment to security to the phone system, and he understands the whole system better than anyone else because nobody else was ever brought in to learn it alongside him. By any purely technical measure, he's genuinely good at his job.
+
+He's also the film's clearest illustration of what happens when technical skill isn't paired with anything else. Rather than raising his frustration about pay and staffing as a legitimate business problem, he takes a bribe from a rival company to steal embryos, and sabotages the park's own security and power systems to cover his escape.
+
+The systems failure that follows — fences down, animals loose, people in danger — traces directly back to the one person who was the only one who fully understood how any of it worked, using that position for personal gain instead of institutional benefit.
+
+### How it relates to my approach to life and career
+
+Every one of Nedry's failures maps directly onto the checklist on [Technical Career Stages](./Technical-Career-Stages#being-a-successful-expert-isnt-all-about-the-technical-skill): not caring about the team, not owning mentoring or succession planning — worse, actively adding barriers to it by being the only person who understands his own code — not advocating for the technology, and blaming everyone else for not appreciating what he does. None of that requires being a bad engineer. Nedry is, by every technical measure in the film, a genuinely skilled one. That's the actual warning: technical skill and being a good Expert in the holistic sense are not the same test, and passing the first one tells you nothing about whether you'd pass the second.
+
+I've watched a milder, non-criminal version of this pattern play out more than once in real careers: someone becomes the only person who can run a critical system, gets comfortable being indispensable, and never quite gets around to documenting the system or training a backup — sometimes because they're genuinely too busy, sometimes because being irreplaceable feels safer than it should. [Stress Management & Resilience](./Stress-Management-and-Resilience#downtime) already makes the point from the other direction: if nobody can cover your role while you're on vacation, that's a succession-plan vulnerability, not a compliment. Nedry is what that vulnerability looks like when someone actually decides to exploit it, rather than just neglects to fix it. The everyday version doesn't involve theft or sabotage — it just involves a team that quietly can't function the day the one person who understood the system leaves, retires, or moves on, which is exactly the outcome mentoring and succession planning exist to prevent (see [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)).
+
+### References
+
+- [https://en.wikipedia.org/wiki/Jurassic_Park_(film)](https://en.wikipedia.org/wiki/Jurassic_Park_(film))
+_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
