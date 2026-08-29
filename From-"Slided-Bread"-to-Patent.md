@@ -67,7 +67,7 @@ This one story ends up touching almost every idea already on this wiki, which is
 - **[Relocations break plateaus](./Technical-Career-Stages#relocations-as-a-plateau-breaker)** — the Antwerp move is the plateau-breaker in this story, not a coincidence alongside it.
 - **[Where Programs of Change Fail](./Communication-and-Marketing#where-programs-of-change-fail)** — the deployment only spread company-wide after a genuine sense of urgency (two business teams, demanding answers I couldn't give fast enough) existed to justify it. Kotter's point about urgency preceding the plan shows up here in the wild, not just as a citation.
 - **[Mentoring runs both directions](./Mentoring-Integration-with-Stage-Development#mentoring-runs-both-directions-the-whole-way-through)** — JD had the technical depth and years of context; I had the site-level visibility and urgency he couldn't see from Central Engineering. Neither of us gets to the patent alone.
-- **[Credit other contributors](./Communication-and-Marketing#credit-other-contributors)** — twelve names on the patent, not one.
+- **[Credit other contributors](./Communication-and-Marketing#credit-other-contributors)** — twelve names on the patent, not one.  In project closeout decks, put an Acknowledgements slide in it that lists everyone who contributed to the teams success, regardless of how large or small they played.  It is appreciated and goes a long way toward building trust and interest in working with you in the future. 
 
 ---
 
