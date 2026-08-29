@@ -30,7 +30,7 @@ Getting an analysis report within an hour of every online case — sometimes wit
 
 ## From One Site to a Company-Wide Push
 
-JD and I presented these findings to ExxonMobil's annual internal Advanced Control and Optimization Network. The response was unanimous: deploy this as fast as possible, everywhere it applied.
+JD and I presented these findings to ExxonMobil's annual in-company Advanced Control Application and Real Time Optimization (ACAP-RTO). The response was unanimous: deploy this as fast as possible, everywhere it applied.
 
 ## Fawley: The Peer Assist That Became a Plant Assignment
 
