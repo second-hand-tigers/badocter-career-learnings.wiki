@@ -1,7 +1,7 @@
 _[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
 ## Infinite Diversity in Infinite Combinations (IDIC)
-###Star Trek: TOS: "Is There in Truth No Beauty?", television, 1968 (and many other episodes across several series)
+### Star Trek: TOS: "Is There in Truth No Beauty?", television, 1968 (and many other episodes across several series)
 
 IDIC is a Vulcan motto introduced in the original series episode "Is There in Truth No Beauty?"
 
