@@ -1,1 +1,23 @@
-TBD
+_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
+
+## Dread Pirate Roberts Succession Plan
+
+### The Princess Bride
+
+In *The Princess Bride*, "the Dread Pirate Roberts" isn't one person — it's a role. The original Roberts built a reputation so fearsome that ships surrendered the moment they heard the name, sparing everyone a fight neither side needed. When he was ready to retire, rather than let that reputation die with him, he handed the name, the ship, and the legend to his most trusted crewmember, who kept the fear alive under the same name for years — well enough that no target ever suspected the man behind the name had changed. Westley, the film's hero, spends years working his way up under that latest Roberts before inheriting the identity himself.
+
+> [Revealing the truth to Buttercup](https://youtu.be/aHZGqBVBCRw?si=OeDwY8IkhLQb02TK&t=19), Westley explains that the actual, original Dread Pirate Roberts has been retired for years, "living like a king in Patagonia" — the name has simply outlived him.
+
+Every ship that surrendered to "Roberts" over those years surrendered to the reputation, not to any specific individual behind it — and that reputation only survived because someone deliberately planned for it to.  
+
+### How it relates to my approach to life and career
+
+This is the story [Technical Career Stages](./Technical-Career-Stages#relocations-as-a-plateau-breaker) points to when it talks about relocation resetting first impressions. Westley doesn't get to shed his "farm boy" reputation by staying put and hoping people eventually notice he's changed — he gets an entirely new identity in an entirely new context, and the fearsome reputation that comes with it is real from the first ship that surrenders. That's the individual side of it: sometimes the fastest way to change how people see you is to change where you're standing when they see you.
+
+But this page is titled Succession Plan, not Relocation, because the more interesting part of the story is what the reputation itself required to survive: someone had to decide, on purpose, that the value built up over years shouldn't disappear just because one person's tenure ended. The original Roberts groomed a successor before stepping away, rather than letting the role — and everything ships had learned to respect or fear about it — evaporate the day he retired. That's succession planning in its purest form: not a name on an org chart, but a deliberate transfer of earned trust and reputation from one person to the next, timed so the handoff is invisible to everyone on the outside.
+
+That's the piece of my own career I'm proudest of by this measure: redefining Applications Engineering's technical leadership roles and responsibilities specifically around succession planning (see [Who is Dr. Docter?](./Who-is-Dr-Docter#contributions-i-am-most-proud-of)) — making sure the expertise and credibility a role carried didn't just live inside one person's head, the way it very nearly did for whoever trained Westley's predecessor's predecessor. [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) is the fuller version of how that actually gets done in practice: grooming a successor isn't a going-away gift you hand someone in your last few months — it's years of deliberate mentoring before anyone needs to inherit anything.
+
+### References
+
+- [https://en.wikipedia.org/wiki/The_Princess_Bride_(film)](https://en.wikipedia.org/wiki/The_Princess_Bride_(film))
