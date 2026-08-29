@@ -1,0 +1,61 @@
+_[← Back to Wiki Home](./Home)_
+
+# Stress Management & Resilience
+
+Resilience doesn't get talked about as a career skill nearly as often as it should, given how much it actually determines whether someone makes it through the stages described in [Technical Career Stages](./Technical-Career-Stages) at all. This is the one page on this wiki where I'm not teaching from a position of having always had it figured out — I learned this one the hard way, earlier and more literally than anything else here.
+
+## What I Was Like Before I Learned Resilience
+
+During my first co-op job in 1990 — the [Quantum Chemical assignment](./Career-Timeline) that shows up early on the Career Timeline — I collapsed at work from an anxiety attack. My boss told me, not gently, that I needed to calm down or I was going to have a heart attack before I turned 30.
+
+That got my attention, but it didn't fix anything by itself. It took real coaching and a lot of practice before I landed on coping strategies that actually worked for me. I haven't had a health issue related to it since I finished grad school in 1998. That doesn't mean the tendency went away — I still feel the pull toward the dark side of it sometimes. What changed is that I now have real discipline around actually using the strategies that keep it in balance, instead of white-knuckling through and hoping. (Somewhere in the source deck for this page there's a photo of a novelty bracelet that supposedly converts stress into electricity. I'll believe it works the day it charges my phone.)
+
+## Exercise and Meditation
+
+Both work the same underlying trick: they force you to let go of the day-to-day stress items stuck in short-term memory by pushing them out with non-stress items. Short-term memory can only juggle a handful of things at once — you're not failing at willpower when stress crowds everything else out, you're running into a real cognitive limit.
+
+Exercise has the added benefit of real physical health effects, but it isn't accessible every minute of the day. Meditation can be done anywhere and doesn't need to take long to help. Use both — they're not competing strategies.
+
+<p align="center">
+  <img width="500" alt="Bill Docter at the World Indoor Rowing Championships, seated on a Concept2 rowing ergometer mid-race in a long row of competitors" src="https://github.com/user-attachments/assets/ebd255ff-3edb-47f3-a59a-d7dda94be8f8" />
+</p>
+
+## Work Management and Prioritization
+
+- **Be realistic about what actually fits** in a tactical plan — know what's above the line and what's below it.
+- **Under-promise, over-deliver.**
+- **Knowing when to say "no" is a balance**, not a formula — courage of conviction on one side, sound business judgment on the other.
+- **Project manpower-days do not equal calendar days.** Build in a reasonable day-to-day break-in rate rather than assuming a clean, linear timeline.
+- **Mature technologies come with real rules of thumb for base sustainment** — something like 0.2 FTE per DMC, 0.25 FTE per RTO application, and so on. Once that base load is honestly accounted for, whatever's left is what you actually have available for new initiatives, not before.
+
+Day-to-day happens. The plan is a plan, not a guarantee, and pretending otherwise is its own source of stress.
+
+<p align="center">
+  <img width="300" alt="A Matrix red-pill-blue-pill meme: one hand offers a red pill labeled 'Start New Project,' the other a blue pill labeled 'Work on Current Projects.' Neo hesitates, then Morpheus asks, 'Did you just take both pills?'" src="https://github.com/user-attachments/assets/bacb79fb-0091-4cae-acec-8c4b8dd16dea"/>
+</p>
+
+## Downtime
+
+Truly getting away from work is what actually lets you recharge. If you're still on call, still checking email, still dialing into meetings on vacation, it is not a vacation — it just looks like one on the calendar.
+
+<p align="center">
+  <img width="500" alt="A Kermit the Frog meme captioned 'Me waiting for my phone to stop ringing because I don't use it for that,' with Kermit staring at a ringing phone he has no intention of answering" src="https://github.com/user-attachments/assets/2b3c85ad-e07a-4314-bff3-5dc92b7c6cc9" />
+</p>
+
+From the corporate side, vacation is part of your compensation package specifically because it retains employees and reduces the performance drops that come from burnout. It's also worth seeing your own vacation as an opportunity for someone else to develop: your time away is when a backfill gets to stretch into your role. If there's genuinely nobody capable of covering for you, that's not a compliment to how essential you are — it's a succession-plan vulnerability, and it's on line management to fix it (see the mentoring-and-succession theme running through [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)).
+
+Work-life balance — real time with friends and family, actual hobbies, not just fewer work hours — is what keeps you recharged enough to hit the next day running. It's not the opposite of career performance. It's a component of it. Recharging doesn't always mean getting away from the people you work with, either — celebrating a win over lunch with the team is its own kind of recreation, not a diluted version of real downtime:
+
+<p align="center">
+  <img width="500" alt="Bill Docter and eight coworkers crowded around a restaurant table for a team lunch celebration" src="https://github.com/user-attachments/assets/6695f38b-de52-40e4-9f00-5f10fd8c34c6" />
+</p>
+
+And the family and hobbies side of it is just as literal as it sounds:
+
+<p align="center">
+  <img width="500" alt="Bill Docter smiling at the camera in the foreground during family game night at dining room table" src="https://github.com/user-attachments/assets/5db8ec8a-2870-4e01-bc71-c3f87783ca78" />
+</p>
+
+---
+
+_Related: [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Communication & Marketing](./Communication-and-Marketing) · [Career Timeline](./Career-Timeline)_
