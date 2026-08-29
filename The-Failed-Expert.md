@@ -2,7 +2,7 @@ _[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
 ## The Failed Expert
 
-### Jurassic Park
+### Jurassic Park, film, 1993
 
 Dennis Nedry is Jurassic Park's chief systems engineer — he single-handedly wrote the park's entire control software, from dinosaur containment to security to the phone system, and he understands the whole system better than anyone else because nobody else was ever brought in to learn it alongside him. By any purely technical measure, he's genuinely good at his job.
 
