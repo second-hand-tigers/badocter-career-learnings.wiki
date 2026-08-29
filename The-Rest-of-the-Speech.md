@@ -3,12 +3,12 @@ _[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 ## Secondhand Lions, film, 2003
 _The inspiration behind the name of the Second-Hand-Tigers Organization_
 
-Secondhand Lions is a film about two aging veterans (Hub and Garth) who adopt and raise their abandoned nephew(Walter).  Midway through the film a group of four punks harass the trio in a diner, and a [fight ensues](https://www.youtube.com/watch?v=gkccqolaVGg)
+Secondhand Lions is a film about two aging veterans (Hub and Garth) who adopt and raise their abandoned nephew (Walter).  Midway through the film a group of four punks harass the trio in a diner, and a [fight ensues](https://www.youtube.com/watch?v=gkccqolaVGg).
 
-After the fight scene ends with Hub the clear victor, the film cuts to a scene of Hub, Garth, & Walter pulling up to their house followed by a car with the young men Hub fought.  They all get out and it would appear that they made up, albeit noticeably bruised, and after a brief exchange with visiting relative, Garth is asks the young men if they want to stay for dinner.  A short while Garth and Walter are talking in the foreground Hub is seen in the background talking to the young men
+After the fight scene ends with Hub the clear victor, the film cuts to a scene of Hub, Garth, & Walter pulling up to their house followed by a car with the young men Hub fought.  They all get out and it would appear that they made up, albeit noticeably bruised, and after a brief exchange with visiting relative, Garth asks the young men if they want to stay for dinner.  A short while later Garth and Walter are talking in the foreground Hub is seen in the background talking to the young men
 
 > **WALTER:** What's he saying to them?
-> <Br>**GARTH:** He's giving them his... ..."What every boy needs to know about being a man" speech. A lot of  men have heard that speech over the years. A lot of men.
+> <Br>**GARTH:** He's giving them his... ..."What every boy needs to know about being a man" speech. A lot of men have heard that speech over the years. A lot of men.
 > <Br>**WALTER:** Will he give that speech to me?
 > <Br>**GARTH:** Oh, I guarantee it. Assuming he's still around, of course.
 
@@ -24,8 +24,8 @@ Later in the movie, [HUB gives a part of that speech to Walter](https://www.yout
 
 ## How it relates to my approach to life and career
 
-The entirety of this film is about mentoring, and the need to step up and give mentoring when it is needed.  To step forward and be the youth sports coach when no one else will. To position the next generation to be ready to take the reins when it is their time and to trust that they can do it.  What it looks like when its done badly is what we see right now in American government, with aging "leaders" that don't mentor, and don't trust the next ups to lead even from their death beds while on life support.  
+The entirety of this film is about mentoring, and the need to step up and give mentoring when it is needed.  To step forward and be the youth sports coach when no one else will. To position the next generation to be ready to take the reins when it is their time and to trust that they can do it.  
 
-It is a mentors moral responsibility to prepare the next generation to lead, and encourage them to practice leadership that they are capable of and will stretch them.  The training guidance given to adult leaders in Girl Scouts was to tie a string around one thumb if they did something one or more of the girls was capable of doing or leading.  If you did it again, you tied a string on the other thumb.  And if you did it yet again, you were to tie the strings together.
+It is a mentors moral responsibility to prepare the next generation to lead, and encourage them to practice leadership that they are capable of and will stretch them.  The training guidance given to adult leaders in Girl Scouts was to tie a string around one thumb if they did something one or more of the girls were capable of doing or leading.  If you did it again, you tied a string on the other thumb.  And if you did it yet again, you were to tie the strings together.
 
 If what you are doing is not a learning opportunity for you anymore, but is a learning opportunity for someone else, don't rob them of that opportunity.
