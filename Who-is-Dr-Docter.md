@@ -81,7 +81,7 @@ impact were the same either way.
 
 ### Contributions I Am Most Proud Of 
 And these were all as part of teams, not by myself:
-- Patent on Hydrocarbon Processing Economic Analysis
+- Patent on Hydrocarbon Processing Analysis
 - Process Control Risk Assessment/Analysis contributions to Process Safety
 - Operationalizing Fawley's diesel transition from 50ppm to 10ppm sulfur
 - Driving sustained RTO & DMC fleet value capture of greater than $100MM/yr
