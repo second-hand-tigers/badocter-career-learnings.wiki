@@ -42,7 +42,7 @@ Both environments develop you, but along different lines:
 | Mid-level expert gets regional/global line of sight, can leverage knowledge across multiple sites earlier in career | Mid-level expert can be a big fish in a small pond, leading local site initiatives earlier in career |
 | — | More access to "the car" (i.e., closer to the plant, closer to operations reality) |
 
-The four development dimensions behind these comparisons — **L**eadership, **B**usiness, **I**nterpersonal, **T**echnical — are the same four used to plan development goals; see [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) *(to be created)* for how to actually plan around them.
+The four development dimensions behind these comparisons — **L**eadership, **B**usiness, **I**nterpersonal, **T**echnical — are the same four used to plan development goals; see [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) for how to actually plan around them.
 
 Rather than picking one track, consider taking assignments in both over a career: it broadens your general understanding, helps you connect emerging technology to real business needs, and — not a small thing — both sides end up claiming you as one of their own.
 
@@ -56,8 +56,8 @@ The Stage 4 half is really about reach beyond a single location and a single dis
 
 It's also worth being explicit about something the four-stage table doesn't say directly: Stage 4 effectiveness doesn't require Stage 3-level expertise in every area a Sponsor touches. The Leadership Studies conversation is a good example — I'm not the domain expert there, and I don't need to be. Where a Stage 4 effort spans ground outside your own expertise, the job is to collaborate with whoever *is* the Stage 3 expert in that piece and bring the organizing and leadership skill set — recruiting collaborators, carrying the vision, driving toward global reach — rather than personally covering the technical depth everywhere the effort goes.
 
-See [Who is Dr. Docter?](./Who-is-Dr-Docter) for background on the expertise this work draws on, and [Career Timeline](./Career-Timeline) *(to be created)* for the full year-by-year path that led here.
+See [Who is Dr. Docter?](./Who-is-Dr-Docter) for background on the expertise this work draws on, and [Career Timeline](./Career-Timeline) for the full year-by-year path that led here.
 
 ---
 
-_Related: [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) *(to be created)* · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) *(to be created)* · [Career Timeline](./Career-Timeline) *(to be created)*_
+_Related: [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Career Timeline](./Career-Timeline)_
