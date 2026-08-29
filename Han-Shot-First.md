@@ -1,6 +1,6 @@
 _[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
-## Han Shot First
+## Han Shot First!
 
 ### Star Wars: A New Hope, film, 1977
 
