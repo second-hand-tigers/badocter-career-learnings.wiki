@@ -110,7 +110,8 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 
 ### Chemical Engineering Intern
 **Sep 1989 – Jun 1993 · 2 years 10 months** | Quantum Chemical Corp, Allen Research Center, Cincinnati, Ohio
-(alternating quarters for classes and work sections for 3 years, and working as an independent contractor part time during senior year (outside of formal internship program)
+
+Alternating quarters for classes and work sections for 3 years, and working as an independent contractor part time during senior year (outside of formal internship program.
 - Polyethylene catalyst synthesis and laboratory testing/analysis
 - Process control applications programming (Allen-Bradley PLC-5 ladder logic) for a bench-scale reactor control replacement project (pneumatic control migrated to PLC)
 - Bench-scale catalyst activator automation project — design, sequence logic programming, and GUI development
