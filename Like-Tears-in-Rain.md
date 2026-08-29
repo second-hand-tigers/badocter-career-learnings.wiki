@@ -6,7 +6,7 @@ _[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
 In the world of Blade runner, androids called replicants are used to do many of the menial functions in society.  They are sentient and have been constructed to deactivate after just 4 years.  The antagonist, Roy Batty (Rutger Hauer), is an android soldier who wants more time, and has sought out the head of the corporation who invented and constructs the replicants to fix him, leaving murders in his wake as his request is denied.  At the end of movie as his time is running out, he chooses to save Decker (Harrison Ford), the bounty hunter who was pursuing him.  Roy's final words humanize the character, and his death is a real tear-jerker.
 
-> **Roy Batty:** I've seen things you people wouldn't believe. Attack ships on fire off the shoulder of [Orion](https://en.wikipedia.org/wiki/Orion_(constellation)). I watched C-beams glitter in the dark near the Tannhäuser Gate. All those moments will be lost in time, **like tears in rain**. Time to die.
+> **Roy Batty:** I've seen things you people wouldn't believe. Attack ships on fire off the shoulder of [Orion](https://en.wikipedia.org/wiki/Orion_(constellation)). I watched C-beams glitter in the dark near the Tannhäuser Gate. All those moments will be lost in time, **like tears in rain**. Time to die.  [-->Youtube Excerpt](https://www.youtube.com/watch?v=iEj53DpNKE4)
 
 ### How it relates to my approach to life and career
 
@@ -21,4 +21,3 @@ That case for action carries now into retirement as the motivating drive behind 
 ### References
 
 - [https://en.wikipedia.org/wiki/Tears_in_rain_monologue](https://en.wikipedia.org/wiki/Tears_in_rain_monologue)
-- [https://www.youtube.com/watch?v=iEj53DpNKE4](https://www.youtube.com/watch?v=iEj53DpNKE4)
