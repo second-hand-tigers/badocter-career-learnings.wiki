@@ -2,7 +2,7 @@ _[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
 ## Dread Pirate Roberts Succession Plan
 
-### The Princess Bride
+### The Princess Bride, film, 1987
 
 In *The Princess Bride*, "the Dread Pirate Roberts" isn't one person — it's a role. The original Roberts built a reputation so fearsome that ships surrendered the moment they heard the name, sparing everyone a fight neither side needed. When he was ready to retire, rather than let that reputation die with him, he handed the name, the ship, and the legend to his most trusted crewmember, who kept the fear alive under the same name for years — well enough that no target ever suspected the man behind the name had changed. Westley, the film's hero, spends years working his way up under that latest Roberts before inheriting the identity himself.
 
