@@ -31,7 +31,7 @@ Exercise has the added benefit of real physical health effects, but it isn't acc
 Day-to-day happens. The plan is a plan, not a guarantee, and pretending otherwise is its own source of stress.
 
 <p align="center">
-  <img width="300" alt="A Matrix red-pill-blue-pill meme: one hand offers a red pill labeled 'Start New Project,' the other a blue pill labeled 'Work on Current Projects.' Neo hesitates, then Morpheus asks, 'Did you just take both pills?'" src="https://github.com/user-attachments/assets/bacb79fb-0091-4cae-acec-8c4b8dd16dea"/>
+  <img width="1000" alt="A Matrix red-pill-blue-pill meme: one hand offers a red pill labeled 'Start New Project,' the other a blue pill labeled 'Work on Current Projects.' Neo hesitates, then Morpheus asks, 'Did you just take both pills?'" src="https://github.com/user-attachments/assets/3f27b011-ce08-472a-9bf5-456faaffb9fc"/>
 </p>
 
 ## Downtime
