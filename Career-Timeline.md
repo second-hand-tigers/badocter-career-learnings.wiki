@@ -63,7 +63,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 - Crude Unit/Diesel Hydrotreating Complex RTO deployment and closed-loop commissioning (Lead)
 - Diesel Hydrotreating APC plant testing, modeling, commissioning (2nd)
 - Margin improvement analysis and work process
-- Fundamentals of Control Engineering course instructor
+- Basic Controls Engineer Training course instructor
 
 *This assignment covered the diesel desulfurization work (50ppm → 10ppm sulfur) listed among the contributions I'm most proud of on [Who is Dr. Docter?](./Who-is-Dr-Docter)*
 
