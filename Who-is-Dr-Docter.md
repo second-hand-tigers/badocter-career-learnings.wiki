@@ -4,8 +4,8 @@ _[← Back to Wiki Home](./Home)_
 
 ## Personal Profile
 
-**Bill Docter** — Founder, Second Hand Tigers. Formerly Senior Real Time
-Optimization (RTO) Expert and Principal Process Control Engineer at
+**Bill Docter** — Founder, Second Hand Tigers. Formerly Real Time
+Optimization (RTO) Engineer and Principal Process Control Engineer at
 ExxonMobil. RTO work sits at the intersection of Process Control,
 Flowsheet Modeling, Economics, and Automation.
 
