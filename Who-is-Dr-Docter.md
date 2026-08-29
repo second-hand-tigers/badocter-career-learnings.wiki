@@ -79,8 +79,8 @@ it easier to size up where someone sits in an organization at a glance —
 but I never needed one myself as a measure of self-worth. The work and the
 impact were the same either way.
 
-### Contributions I Am Most Proud Of (and these were all as part of teams, not by myself)
-
+### Contributions I Am Most Proud Of 
+And these were all as part of teams, not by myself:
 - Patent on Hydrocarbon Processing Economic Analysis
 - Process Control Risk Assessment/Analysis contributions to Process Safety
 - Operationalizing Fawley's diesel transition from 50ppm to 10ppm sulfur
