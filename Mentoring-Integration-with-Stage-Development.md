@@ -43,7 +43,7 @@ JD and I kept collaborating for years after that: mentoring the rest of the glob
 
 The mentoring relationship didn't end when the pilot succeeded, and it didn't run one direction. JD brought the technical depth and years of context; I brought the manufacturing-side visibility JD didn't have access to from Central Engineering. Mentoring relationships benefit the mentor as much as the mentee — this is the clearest example from my own career of why that's true, not just a nice sentiment.
 
-*The version above is the mentoring angle, condensed. The fuller story — including the crisis that actually created the urgency, and how the technology eventually became a named, issued patent — is its own page: [From "Sliced Bread" to a Patent](./From-Sliced-Bread-to-a-Patent).*
+*The version above is the mentoring angle, condensed. The fuller story — including the crisis that actually created the urgency, and how the technology eventually became a named, issued patent — is its own page: [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-a-Patent).*
 
 ## Building Your Own Mentor Network
 
