@@ -59,7 +59,7 @@ that staying technical doesn't mean topping out below management.
   - Optimization technology and work process innovation and implementation
   - Mentoring, people development, succession planning
   - Strategic and tactical asset support & resourcing
-- **Process Control Engineer Group Lead** (2017–2020) — first-line
+- **Process Control Application Engineering Group Lead** (2017–2020) — first-line
   supervisory (FLS) role for the Beaumont Process Control group
   - Individual Development Planning lead for the group
   - Utilities Engineering lead
