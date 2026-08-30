@@ -34,3 +34,8 @@ The instinct when something goes wrong is to go looking for the enemy — the ma
 * Sun Tzu, The Art of War — "If you know the enemy and know yourself, you need not fear the result of a hundred battles." 
 * Shakespeare, Hamlet Act 1, Scene 3 (Polonius to Laertes) — "This above all: to thine own self be true, and it must follow, as the night the day, thou canst not then be false to any man." Self-knowledge as the foundation for honest dealing with others.
 * Stephen Covey, The 7 Habits of Highly Effective People — Habit 5, "Seek first to understand, then to be understood," built on self-awareness as one of the four human endowments Covey treats as foundational to the whole framework.
+
+### Resources
+- Keirsey, David. *Please Understand Me II: Temperament, Character, Intelligence*. Prometheus Nemesis Book Company, 1998.
+- Kahneman, Daniel. *Thinking, Fast and Slow*. Farrar, Straus and Giroux, 2011.
+- Myers, Isabel Briggs; McCaulley, Mary H.; Quenk, Naomi L.; Hammer, Allen L. *MBTI Manual: A Guide to the Development and Use of the Myers-Briggs Type Indicator*, 3rd ed. Consulting Psychologists Press, 1998.
