@@ -14,6 +14,7 @@ A bit later in the season, their relationship has noticeably improved, behaving 
 > <br>**T'POL:** Perhaps it's not too late to follow his advice.
 
 Their relationship evolves over the show's 4 seasons into one of absolute trust, and by the end they talk to each other like a married couple. In "Terra Prime" — the next-to-last episode of the series — Trip and T'Pol sit together holding hands in private, having just lost their daughter, Elizabeth, to a genetic disorder. ([ST:ENT: "Terra Prime" ending](https://youtu.be/nnXXc8gRw7s?si=_b0rjHIMIZRukhq5&t=163))
+
 The beginning of the series portrays Humans, Vulcans, Andorians, and Tellarites all mutually prejudiced at nearly every interaction. The breaking down of their long-held preconceptions about each other is a major theme of the series, culminating in the four powers coming together to defeat a shared Romulan threat. The series' intended finale, "These Are the Voyages...," culminates in Archer heading into the ceremony to help found the United Federation of Planets.
 
 ### How it relates to my approach to life and career
