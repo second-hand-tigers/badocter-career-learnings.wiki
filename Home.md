@@ -1,4 +1,4 @@
-_[← badocter-career-learnings](../)_
+_[← badocter-career-learnings](../) · [Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_
 
 # Home
 
