@@ -1,4 +1,6 @@
-_[← Wiki Home](./Home) · [Repo](../) · [Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_
+_[← Wiki Home](./Home)_<br>
+_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
+_[← badocter-career-learnings repo](../)_
 
 # Considerations for Grad School
 
