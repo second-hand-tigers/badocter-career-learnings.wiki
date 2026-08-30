@@ -1,4 +1,4 @@
-_[← Back to Wiki Home](./Home)_
+_[← Wiki Home](./Home) · [Repo](../) · [Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_
 
 # Setting and Accomplishing Development Goals
 
