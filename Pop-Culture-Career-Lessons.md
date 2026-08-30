@@ -1,4 +1,4 @@
-_[← Wiki Home](./Home)_
+_[← Wiki Home](./Home) · [Repo](../) · [Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_
 
 | | Links to Pop Culture Career/Life Lessons | Connects To |
 |:---|:---|:---|
