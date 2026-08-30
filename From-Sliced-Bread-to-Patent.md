@@ -1,4 +1,4 @@
-_[← Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_
+_[← Wiki Home](./Home) · [Repo](../) · [Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_
 
 # From "Sliced Bread" to Patent
 
