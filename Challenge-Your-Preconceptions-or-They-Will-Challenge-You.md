@@ -17,7 +17,7 @@ A bit later in the season, their relationship has noticeably improved, behaving 
 
 Their relationship evolves over the show's 4 seasons into one of absolute trust, and by the end they talk to each other like a married couple. In "Terra Prime" — the next-to-last episode of the series — Trip and T'Pol sit together holding hands in private, having just lost their daughter, Elizabeth, to a genetic disorder. ([ST:ENT: "Terra Prime" ending](https://youtu.be/nnXXc8gRw7s?si=_b0rjHIMIZRukhq5&t=163))
 
-The beginning of the series portrays Humans, Vulcans, Andorians, and Tellarites all mutually prejudiced at nearly every interaction. The breaking down of their long-held preconceptions about each other is a major theme of the series, culminating in the four powers coming together to defeat a shared Romulan threat. The series' intended finale, "These Are the Voyages...," depicts the four founding worlds signing the charter of the United Federation of Planets — though it frames that history as a holodeck program run by Riker and Troi more than a century later, a choice most of the cast, including Jonathan Frakes, has publicly said they regret. The tie-in novels,  "The Good That Men Do" (2007, by Andy Mangels and Michael A. Martin), did a much better job of carrying the story arc forward, followed by many other novels: "Kobayashi Maru" (Mangels and Martin), Romulan War duology by Michael A. Martin — "Beneath the Raptor's Wing" and "To Brave the Storm", Christopher L. Bennett's Rise of the Federation series — "A Choice of Futures," "Tower of Babel," "Uncertain Logic," "Live by the Code," and "Patterns of Interference."  
+The beginning of the series portrays Humans, Vulcans, Andorians, and Tellarites all mutually prejudiced at nearly every interaction. The breaking down of their long-held preconceptions about each other is a major theme of the series, culminating in the four powers coming together to defeat a shared Romulan threat. The series' intended finale, "These Are the Voyages...," depicts the four founding worlds signing the charter of the United Federation of Planets. 
 
 ### How it relates to my approach to life and career
 
@@ -30,9 +30,13 @@ The same instinct applies outside of engineering too. I grew up in the Greater C
 - Then I moved to Belgium, and some relatives warned me about Europeans hating all Americans. I never saw that.
 - By the time I moved to the UK, everyone was on the same page: that people are basically good everywhere, and that we are greater when we get past the stereotypes and face society's challenges together.
 
+### Notes of a true fan:
+_"These Are the Voyages...," frames the founding of the federation history as a holodeck program run by Riker and Troi more than a century later, a choice most of the cast, including Jonathan Frakes, has publicly said they regret. The tie-in novel, "The Good That Men Do" (2007, by Andy Mangels and Michael A. Martin), did a much better job of carrying the story arc forward, followed by "Kobayashi Maru" (Mangels and Martin), Romulan War duology by Michael A. Martin — "Beneath the Raptor's Wing" followed with the federation charter being signed in "To Brave the Storm"_  
+
 ### References
 
 - [https://memory-alpha.fandom.com/wiki/Strange_New_World_(episode)](https://memory-alpha.fandom.com/wiki/Strange_New_World_(episode))
 - [https://memory-alpha.fandom.com/wiki/Terra_Prime_(episode)](https://memory-alpha.fandom.com/wiki/Terra_Prime_(episode))
 - [https://memory-alpha.fandom.com/wiki/These_Are_The_Voyages..._(episode)](https://memory-alpha.fandom.com/wiki/These_Are_The_Voyages..._(episode))
 - [https://www.slashfilm.com/1352881/jonathan-frakes-regrets-infamous-star-trek-enterprise-finale/](https://www.slashfilm.com/1352881/jonathan-frakes-regrets-infamous-star-trek-enterprise-finale/)
+
