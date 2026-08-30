@@ -23,7 +23,7 @@ In all of science and engineering, we often have to make simplifying assumptions
 
 The same instinct applies outside of engineering too. I grew up in the Greater Cincinnati area, and to many Cincinnati natives, that really means Cincinnati is greater than every place else — there was Cincinnati, and then there was the third world, starting with Kentucky, Indiana, and Cleveland, the latter being made famous by Bengal's Coach Same Wyche: [You Don't Live in Cleveland](https://youtu.be/SqrBFM3XKbQ?si=xfNP-6waBQSYJ5B4).
 - When I moved to New Jersey to start work with Exxon, some of my relatives thought I was going to be living next to the Sopranos. The reality was I lived up in the hills and had to worry more about bears trying to raid my garbage, not some ganglands nonsense.
-- Then I moved to Northern Virginia, and the warning was to look out for the riots. The reality was there were multiple groups of protesters every day in DC, and it was peaceful — I never even saw them because I worked near the beltway.
+- Then I moved to Northern Virginia, and the warning was to look out for the riots. The reality was there were multiple groups of protesters every day in DC, and it was peaceful — and I never even saw them because I worked near the beltway.
 - Then I moved to Belgium, and some relatives warned me about Europeans hating all Americans. I never saw that.
 - By the time I moved to the UK, everyone was on the same page: that people are basically good everywhere, and that we are greater when we get past the stereotypes and face society's challenges together.
 
