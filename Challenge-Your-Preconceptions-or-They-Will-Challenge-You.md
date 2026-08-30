@@ -1,4 +1,4 @@
-_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
+_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) · [Repo](../) · [Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_
 
 ## Challenge Your Preconceptions or They Will Challenge You
 
