@@ -25,10 +25,6 @@ It ties back to my failed internship at Air Products. For many years I didn't un
 
 The instinct when something goes wrong is to go looking for the enemy — the market, the interviewer, the timing, someone else's decision. That's the weapons belt: understandable to bring along, but not what actually gets used in the room that matters. What gets used is the willingness to walk in unarmed and take an honest look at what's actually inside, even when what's inside turns out to be you. When you feel that urge to blame something external, it's worth pausing to do the harder work of genuine self-reflection — honestly assessing whether the cause really was outside your control, or whether the root of it was a choice you made of your own volition. That's "Know thyself and those around you" and "Challenge your preconceptions, or they will challenge you" — my [words to live by](./Who-is-Dr-Docter) — pointed at the same target at once: the preconception being challenged is the one you hold about yourself.
 
-### References
-
-- [https://en.wikipedia.org/wiki/The_Empire_Strikes_Back](https://en.wikipedia.org/wiki/The_Empire_Strikes_Back)
-
 ### Related notable quotes from other sources
 * "Know thyself" (Γνῶθι σεαυτόν, Gnōthi seauton) — the Delphic maxim, inscribed at the Temple of Apollo, over 2,500 years old and traditionally credited to no single author.
 * Sun Tzu, The Art of War — "If you know the enemy and know yourself, you need not fear the result of a hundred battles." 
@@ -40,3 +36,7 @@ The instinct when something goes wrong is to go looking for the enemy — the ma
 - Kahneman, Daniel. *Thinking, Fast and Slow*. Farrar, Straus and Giroux, 2011.
 - Myers, Isabel Briggs; McCaulley, Mary H.; Quenk, Naomi L.; Hammer, Allen L. *MBTI Manual: A Guide to the Development and Use of the Myers-Briggs Type Indicator*, 3rd ed. Consulting Psychologists Press, 1998.
   - The MBTI Manual is a serious reference text — not a pop-psychology paperback.  420 pages covering the topic in depth; it's the official technical/psychometric manual behind the instrument
+
+### References
+
+- [https://en.wikipedia.org/wiki/The_Empire_Strikes_Back](https://en.wikipedia.org/wiki/The_Empire_Strikes_Back)
