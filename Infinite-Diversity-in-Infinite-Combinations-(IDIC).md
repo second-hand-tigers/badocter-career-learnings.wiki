@@ -1,4 +1,6 @@
-_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) · [Repo](../) · [Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_
+_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_<br>
+_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
+_[← badocter-career-learnings repo](../)_
 
 ## Infinite Diversity in Infinite Combinations (IDIC)
 ### Star Trek: The Original Series, "Is There in Truth No Beauty?", television, 1968 (and many other episodes across several series)
