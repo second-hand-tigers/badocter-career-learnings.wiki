@@ -1,4 +1,6 @@
-_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) · [Repo](../) · [Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_
+_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_<br>
+_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
+_[← badocter-career-learnings repo](../)_
 
 ## Dread Pirate Roberts Succession Plan
 
