@@ -1,0 +1,16 @@
+_[← Wiki Home](./Home)_
+
+# Job Hunt
+
+[Communication & Marketing](./Communication-and-Marketing#pro-tips-for-landing-an-offer) covers building the network that gets you an interview in the first place. Once that's happened, the job hunt splits into a few distinct skills — what belongs on your resume, and how the interview itself actually works. This page is the landing point for that material; each piece gets its own page rather than one long one, since they're genuinely different skills exercised at different moments.
+
+| Page | Description |
+|---|---|
+| [Resumes](./Resumes) | Writing resume bullets that already signal all four LBIT dimensions, not just Technical |
+| [Interview Prep](./Interview-Prep) | What your interviewer is actually doing with a script, and how to answer across LBIT live in the room |
+
+Offer negotiation isn't covered here on purpose. It's mostly an experienced-hire skill — most corporations aren't negotiating with a campus recruit, competing-offer situations aside — and it's not something I've personally had to do, so it's outside what this wiki can speak to firsthand. If a future second-hand-tigers contributor has that experience, this is exactly the kind of gap their own repo could fill.
+
+---
+
+_Related: [Communication & Marketing](./Communication-and-Marketing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Considerations for Grad School](./Considerations-for-Grad-School)_
