@@ -32,7 +32,7 @@ The instinct when something goes wrong is to go looking for the enemy — the ma
 * [Sun Tzu, The Art of War](https://archive.org/stream/TheArtOfWarBySunTzu/ArtOfWar_djvu.txt) — CHAPTER 4.18 ATTACK BY STRATAGEM 
 If you know the enemy and know yourself, you need not fear the result of a hundred battles. If you know yourself but not the 
 enemy, for every victory gained you will also suffer a defeat. 
-* Shakespeare, Hamlet Act 1, Scene 3 (Polonius to Laertes) — "This above all: to thine own self be true, and it must follow, as the night the day, thou canst not then be false to any man." Self-knowledge as the foundation for honest dealing with others.
+* [Shakespeare, Hamlet Act 1, Scene 3](https://shakespeare.mit.edu/hamlet/full.html) (Polonius to Laertes) — "This above all: to thine own self be true, and it must follow, as the night the day, thou canst not then be false to any man." Self-knowledge as the foundation for honest dealing with others.
 * Stephen Covey, The 7 Habits of Highly Effective People — Habit 5, "Seek first to understand, then to be understood," built on self-awareness as one of the four human endowments Covey treats as foundational to the whole framework.
 
 ### Resources
