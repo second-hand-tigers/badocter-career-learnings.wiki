@@ -1,4 +1,7 @@
-_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) · [← Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Repo](../) · [Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_
+_[← Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_<br>
+_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_<br>
+_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
+_[← badocter-career-learnings repo](../)_
 
 # From "Sliced Bread" to Patent
 
