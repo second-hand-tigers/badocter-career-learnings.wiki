@@ -16,6 +16,6 @@ Growing up watching "Star Trek" in the 1970's was one of motivating reasons for 
 
 Over the course of my career, when technology and work processes still needed to be developed to accomplish the highest global priorities, those cases for action were brought before global communities of practice and an action team would step forward to meet that challenge.  I never saw a team step forward where the members were all from one place, background, or experience level.  Having different skills and perspectives is key for ideation and the team to land on the approach that best accomplishes the mission, and having a mix of early-mid-late career participants ensures that next-up team leads have been mentored to take over when the current generation of team leads retire.
 
-###references
+### References
 
 [https://memory-alpha.fandom.com/wiki/IDIC](https://memory-alpha.fandom.com/wiki/IDIC)
