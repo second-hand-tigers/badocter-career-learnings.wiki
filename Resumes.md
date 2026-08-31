@@ -1,5 +1,3 @@
-### Wiki Draft
-
 _[← Job Hunt](./Job-Hunt)_
 
 # Resumes
