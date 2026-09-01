@@ -8,6 +8,7 @@ _[← Wiki Home](./Home)_
 |---|---|
 | [Resumes](./Resumes) | Writing resume bullets that already signal all four LBIT dimensions, not just Technical |
 | [Interview Prep](./Interview-Prep) | What your interviewer is actually doing with a script, and how to answer across LBIT live in the room |
+| [Mock Interview Practice](./Mock-Interview-Practice) | A game to actually rehearse LBIT probing with a partner before it counts |
 
 Offer negotiation isn't covered here on purpose. It's mostly an experienced-hire skill — most corporations aren't negotiating with a campus recruit, competing-offer situations aside — and it's not something I've personally had to do, so it's outside what this wiki can speak to firsthand. If a future second-hand-tigers contributor has that experience, this is exactly the kind of gap their own repo could fill.
 
