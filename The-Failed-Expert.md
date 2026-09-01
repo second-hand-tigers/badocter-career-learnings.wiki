@@ -18,6 +18,6 @@ Every one of Nedry's failures maps directly onto the checklist on [Technical Car
 
 I've watched a milder, non-criminal version of this pattern play out more than once in real careers: someone becomes the only person who can run a critical system, gets comfortable being indispensable, and never quite gets around to documenting the system or training a backup — sometimes because they're genuinely too busy, sometimes because being irreplaceable feels safer than it should. [Stress Management & Resilience](./Stress-Management-and-Resilience#downtime) already makes the point from the other direction: if nobody can cover your role while you're on vacation, that's a succession-plan vulnerability, not a compliment. Nedry is what that vulnerability looks like when someone actually decides to exploit it, rather than just neglects to fix it. The everyday version doesn't involve theft or sabotage — it just involves a team that quietly can't function the day the one person who understood the system leaves, retires, or moves on, which is exactly the outcome mentoring and succession planning exist to prevent (see [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)).
 
-  ### References
-  - https://en.wikipedia.org/wiki/Jurassic_Park_(film)
-  _[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
+### References
+
+- https://en.wikipedia.org/wiki/Jurassic_Park_(film)
