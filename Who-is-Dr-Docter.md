@@ -35,8 +35,8 @@ the next chapter of the same career journey, not a departure from it.
 |---|---|
 | 2025–2026 | Upstream RTO Project Lead |
 | 16 years | Beaumont Refinery/Chemicals |
-| 2 1/2 years | Fawley (UK) Refinery |
-| 2 1/2 years | Antwerp (BE) Refinery |
+| 2 years 8 months | Fawley (UK) Refinery |
+| 2 years 8 months| Antwerp (BE) Refinery |
 | 6 years | Research & Engineering |
 
 Prior to ExxonMobil: 3 years of internship experience at Quantum Chemical
