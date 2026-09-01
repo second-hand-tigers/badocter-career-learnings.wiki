@@ -16,6 +16,7 @@ fits into the second-hand-tigers contributor network.
 | [Technical Career Stages](./Technical-Career-Stages) | The Apprentice -> Colleague -> Expert -> Sponsor model |
 | [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) | Balancing Leadership, Business, Interpersonal, and Technical development |
 | [Communication & Marketing](./Communication-and-Marketing) | Building your brand and network, framing your work, giving credit |
+| [Presentations and Public Speaking](./Presentations-and-Public-Speaking) | Preparing to deliver, and structuring a deck around what each stakeholder type actually listens for |
 | [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) | How mentoring evolves across a career, including the "Sliced Bread" case study |
 | [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) | How the RTO analysis tool behind the "Sliced Bread" mentoring story became a 12-inventor, issued U.S. patent |
 | [Considerations for Grad School](./Considerations-for-Grad-School) | Funding, choosing a doctoral path, transferable skills |
