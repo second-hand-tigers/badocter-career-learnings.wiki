@@ -40,9 +40,9 @@ By that third answer, the interviewer may already have decided the Leadership di
 
 That's the strategy worth internalizing: when you're asked about a role, proactively describe it across all four LBIT dimensions yourself, rather than waiting to be walked through them one probing question at a time. If you cover all four unprompted, the interviewer may decide no further probing is needed on that role — or your answer may have generated enough interest that they want to hear more regardless.
 
-This isn't something you can reliably do cold in the actual interview. Practicing it in a mock interview with classmates is what makes it feel natural instead of scripted when it counts. They don't need any special training to run one for you — they just need to know the four LBIT dimensions, and keep asking probing questions until you've touched all four.
+This isn't something you can reliably do cold in the actual interview. Practicing it in a mock interview with classmates is what makes it feel natural instead of scripted when it counts. They don't need any special training to run one for you — they just need to know the four LBIT dimensions, and keep asking probing questions until you've touched all four. See [Mock Interview Practice](./Mock-Interview-Practice) for how to actually run one, framed as a game rather than a vague suggestion to "practice sometime."
 
-## The Script Gets Passed Down
+## The Script Gets Passed Down, Too
 
 The script from the first section above isn't just written once and handed out cold — teaching someone to actually run one is itself a mentored skill, and doing it well is a small, self-contained example of succession planning in action.
 
