@@ -16,6 +16,7 @@ That's worth sitting with for a second: a formatting convention is a technique i
 
 - **Practice out loud, in front of a mirror, a few times.** Running your lines in your head is not the same skill as saying them out loud, and it doesn't transfer as well as it feels like it should. You find the words that trip you up, the transitions that don't actually flow, and the timing problems only by actually hearing yourself say them.
 - **Get a peer review of the slides before you get in front of anyone with them.** This is the same principle already covered on [Communication & Marketing](./Communication-and-Marketing#reference-point-matters) for presentations generally — a second set of eyes catches framing problems you're too close to see. It applies just as much to the deck itself, before delivery, as it does to how you're framing the underlying result.
+- **Know your material — don't read the slide.** There's no substitute for actually knowing what you're presenting well enough to talk about it without a script. A slide is there to frame your discussion, not to be read aloud word for word. If you're reading it to the room, they're reading it faster than you can talk, and you've already lost them before you get to the point. Know the material well enough that the slide becomes something you talk around, not something you recite.
 
 ## Covering Every Stakeholder's Motivation
 
@@ -41,6 +42,8 @@ Your audience — whether it's a management committee, a room of operators, or a
 - **Technical/Operational** — how do you actually implement it (procedures)? The story of a team flawlessly executing the work in production.
 
 ### Structuring the Deck to Hit All Four
+
+There's an old military maxim behind this structure, and it holds up: tell them what you're going to tell them, tell them, then tell them what you told them. The BLUF slide up front is the first telling, the stakeholder sections are the second, and the closing summary slide — in the same BLUF format — is the third. That repetition isn't padding; it's what actually makes the message land and stick, rather than wash over the room once and disappear.
 
 - **Bottom Line Up Front (BLUF) slide.** A lead-in teaser slide that hooks all four groups from the very first slide. For example:
   - Project successful and delivered "X" MM$/yr *(Business/Results)*
