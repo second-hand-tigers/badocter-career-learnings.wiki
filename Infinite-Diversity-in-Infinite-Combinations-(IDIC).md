@@ -20,4 +20,4 @@ Over the course of my career, when technology and work processes still needed to
 
 ### References
 
-[https://memory-alpha.fandom.com/wiki/IDIC](https://memory-alpha.fandom.com/wiki/IDIC)
+- [https://memory-alpha.fandom.com/wiki/IDIC](https://memory-alpha.fandom.com/wiki/IDIC)
