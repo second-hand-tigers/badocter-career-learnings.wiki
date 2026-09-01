@@ -1,0 +1,66 @@
+_[← Back to Wiki Home](./Home)_
+
+# Presentations and Public Speaking
+
+By the time I retired I'd given the same underlying material to audiences ranging from a handful of engineers to 800+ people at once — three different lectures, three times each, in my last month alone, on top of training 800+ people company-wide during the Copilot rollout and years of guest lecturing at Lamar (see [Like Tears in Rain](./Like-Tears-in-Rain)). None of that made me a naturally gifted public speaker. It's a skill, built the same way any other one on this wiki gets built — deliberately, and mostly by doing it badly first.
+
+## Even a Bullet Point Was Once an Innovation
+
+It's easy to assume the tools you present with have always existed. They haven't. The bullet point — something so ordinary today that no one thinks twice about it — was itself an innovation once, and a fairly recent one at that.
+
+In 1956, A.F. "Korky" Kaulakis, Employee Relations Manager at Exxon Research & Engineering, is credited with the extensive use of the bullet ("Korky dots," people started calling them) to bring clarity to internal writing. When he moved into a role with broader reach in the organization, he formalized it into a new writing style manual and rolled it out company-wide. Bullet points are ubiquitous in presentations today — but they didn't get that way on their own.
+
+That's worth sitting with for a second: a formatting convention is a technique innovation, the same as any technical one, and it followed the same path any innovation on this wiki does. It solved a real interpersonal problem — bringing clarity to writing that was otherwise dense and hard to parse — and it only mattered because someone with reach turned it into a work process, institutionalized it, and rolled it out past their own desk. An idea that stays in one person's head, however good, doesn't sell itself and doesn't spread (see [No Idea Sells Itself](./Communication-and-Marketing#no-idea-sells-itself)). The specific techniques on this page — mirror practice, audience-motivation mapping, the BLUF structure below — are exactly that kind of thing: not laws of nature, just techniques that worked well enough that they're worth institutionalizing in your own habits, the way the bullet point got institutionalized in Exxon's.
+
+## Preparing to Deliver
+
+- **Practice out loud, in front of a mirror, a few times.** Running your lines in your head is not the same skill as saying them out loud, and it doesn't transfer as well as it feels like it should. You find the words that trip you up, the transitions that don't actually flow, and the timing problems only by actually hearing yourself say them.
+- **Get a peer review of the slides before you get in front of anyone with them.** This is the same principle already covered on [Communication & Marketing](./Communication-and-Marketing#reference-point-matters) for presentations generally — a second set of eyes catches framing problems you're too close to see. It applies just as much to the deck itself, before delivery, as it does to how you're framing the underlying result.
+
+## Covering Every Stakeholder's Motivation
+
+Any real audience is a mix of people who are listening for different things, whether or not they could name why. Two published personality/style frameworks are useful for understanding that mix, and both map cleanly onto the [LBIT framework](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) already used everywhere else on this wiki:
+
+- **Core Strengths (SDI)** describes people along Results, People, and Process dimensions.
+- **MBTI/Keirsey** groups people into four dominant-pair types: xNTx, xNFx, xSxJ, and xSxP.
+
+| LBIT Dimension | Core Strengths (SDI) | MBTI/Keirsey Types | What Drives Them |
+|---|---|---|---|
+| Business | Results | xSxJ (ISTJ, ISFJ, ESTJ, ESFJ) | Sensing + Judging — look at a situation and drive to closure; results-focused |
+| Interpersonal | People | xNFx (INFJ, INFP, ENFJ, ENFP) | Intuitive + Feeling — read the underlying structure of a situation through a relationships/socialization lens |
+| Technical (Analytical) | Process | xNTx (INTJ, INTP, ENTJ, ENTP) | Intuitive + Thinking — read the underlying structure of a situation through a logical/physical lens |
+| Technical (Operational) | Process | xSxP (ISTP, ISFP, ESTP, ESFP) | Sensing + Perceiving — want to do, experience, and stay in the moment; functional, operational, tools-focused |
+
+Leadership is the one LBIT dimension that doesn't map to either framework, and that's not an oversight — it isn't a style preference at all. It shows up as an attribute layered on top of whichever of the other three is someone's natural lean: whether they actually take ownership and drive initiative in their own area, Business, Interpersonal, or Technical alike.
+
+Your audience — whether it's a management committee, a room of operators, or a mixed technical/business review — will have all of these types represented, whichever framework you reach for. That means a presentation built to land with only one of them is, by construction, only landing with part of the room. Build the content so each group hears something aimed at them:
+
+- **Business/Results** — what was the bottom-line impact? The story of results achieved: financial, sustainability, risk reduced.
+- **Interpersonal/People** — how did you guide people through the change (training, coaching)? How is it institutionalized across generations, so it outlives the people who built it (work processes)? The story of a team working together to get the win.
+- **Technical/Analytical** — how did you arrive at the approach? The story of the innovation itself.
+- **Technical/Operational** — how do you actually implement it (procedures)? The story of a team flawlessly executing the work in production.
+
+### Structuring the Deck to Hit All Four
+
+- **Bottom Line Up Front (BLUF) slide.** A lead-in teaser slide that hooks all four groups from the very first slide. For example:
+  - Project successful and delivered "X" MM$/yr *(Business/Results)*
+  - Incorporates new approach "Y" for the first time in the company, extending our competitive edge *(Technical/Analytical and Results)*
+  - Factory Acceptance Test (FAT) completed and flawlessly commissioned *(Technical/Operational and Business/Results)*
+  - Learning "Z" shared with teams at other locations, and we've been asked to provide a peer assist at the next site to deploy it *(Interpersonal)*
+- **Sections touching each group of stakeholders**, in whatever order suits the material.
+- **A summary slide at the end**, following the same BLUF format — touch all four groups again on the way out, not just on the way in.
+- **An acknowledgements slide.** List everyone who contributed to the project, regardless of how large or small their contribution was — shrink the font as much as you need to; some efforts genuinely run 40-50 names, especially once you count four shifts of operations personnel who helped commission something. This slide actually touches all four dimensions at once, because the entire narrative of the deck lands here: those 40-50 people, together, are what made everything on the slides before it actually happen. It's the same point made from the patent side of the story on [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent#where-it-ended-up-a-patent), and the same instinct behind [Credit Other Contributors](./Communication-and-Marketing#credit-other-contributors) generally.
+
+## This Generalizes Well Beyond the Podium
+
+Targeting an audience by what actually motivates each type isn't just a presentation skill — it carries over to managing your boss, preparing for your own performance review, and plenty of other moments where you're trying to land a message with someone whose internal wiring isn't the same as yours. It's also the same reason the [LBIT probing technique on Interview Prep](./Interview-Prep#answering-across-the-four-lbit-dimensions-live) works: an interviewer with a Business lean is listening for something different than one with an Interpersonal or Technical lean, whether or not they'd describe it that way themselves.
+
+It's worth the time to learn one of the published personality-type frameworks well — Core Strengths, MBTI/Keirsey, or whichever one your organization or university makes available. It's less about the label you end up putting on yourself and more about what it gives you: a real way into how other people's minds actually work, and the empathy that comes from understanding that their motivations are genuinely different from yours, not just a less-informed version of them.
+
+---
+
+### References
+
+- [Esso, October 1982 — "Korky" Kaulakis and the origin of the bullet point](https://github.com/user-attachments/files/31668077/esso-1982-korky.pdf)
+
+_Related: [Communication & Marketing](./Communication-and-Marketing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) · [Interview Prep](./Interview-Prep)_
