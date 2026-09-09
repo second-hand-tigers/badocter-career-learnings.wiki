@@ -28,7 +28,7 @@ You don't need to force all four dimensions into every single bullet — that ge
 
 ## A Full Worked Example, From My Own Career
 
-I hadn't written a resume since 1998 — 27 years at one company will do that — so this page was easier to hand out as advice than to actually practice. My own career, run through this exact formula, is worked through in full on its own page — and it doubles as a useful demonstration of a problem a long career runs into that a student's resume mostly won't: deciding how much of nine different positions actually deserves a bullet, versus a single trimmed line. See [My Resume — A Worked Example](./My-Resume‐A-Worked-Example) for both the full version and the one-page version I'd actually hand someone.
+I hadn't written a resume since 1998 — 27 years at one company will do that — so this page was easier to hand out as advice than to actually practice. My own career, run through this exact formula, is worked through in full on its own page — and it doubles as a useful demonstration of a problem a long career runs into that a student's resume mostly won't: deciding how much of nine different positions actually deserves a bullet, versus a single trimmed line. See [My Resume — A Worked Example](./My-Resume-A-Worked-Example) for both the full version and the one-page version I'd actually hand someone.
 
 ## This Sets Up the Interview, It Doesn't Replace It
 
