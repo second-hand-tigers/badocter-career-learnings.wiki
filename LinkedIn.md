@@ -1,0 +1,69 @@
+_[← Job Hunt](./Job-Hunt)_
+
+# LinkedIn
+
+[Resumes](./Resumes) and [Interview Prep](./Interview-Prep) are both about documents and moments an interviewer sees once. Your LinkedIn profile is different — it's public, it's ongoing, and it's very likely the first thing anyone on an interview team looks at before they ever read your resume. That makes it worth treating with the same care, and it cuts both ways: I've been on the candidate side of this and, for a lot longer, on the interviewer side.
+
+## Setting Up Your Profile
+
+Every student should have a LinkedIn profile set up before they need one, not the week before a career fair.
+
+- **The same rule that applies to your resume applies here.** Every entry on your profile is a potential lead-in for the same [LBIT probing questions](./Resumes#write-bullets-that-hit-more-than-one-lbit-dimension) an interviewer would ask off your resume — be ready for it. As an interviewer, if I could find a candidate's LinkedIn profile, I always reviewed it. I'd print it out and go through it exactly like I did the resume, looking for items worth asking about from an LBIT perspective.
+- **Any skill you've listed is fair game for a probe.** If your profile says you know something, be ready to speak to it — don't list a skill you can't back up in the room.
+- **I never paid much attention to endorsements.** Generally I don't know who made them or on what basis, so a stack of one-click skill endorsements didn't carry much weight with me. If I wanted to actually test whether a listed skill was real, I did it the same way as everything else on the profile: an LBIT probe during the interview itself.
+
+## A Before-and-After Example, From My Own Profile
+
+Talk is easy; here's what the LBIT rule above actually looks like applied to a real entry, not a hypothetical one. This is one of my own ExxonMobil positions, exactly as it read on my profile before I did anything to it:
+
+> **Principal Process Control Engineer** | Jan 2023 – Aug 2025 | Beaumont, Texas
+> Beaumont Complex RTO/DMC fleet value capture and improvement lead
+> Optimization technology and work process innovation and implementation
+> Mentoring, people development, succession planning
+> Strategic and tactical asset support & resourcing
+
+That's a duty list — it tells a reader what I was responsible for, not what happened because of it. No outcomes, no numbers, and RTO/DMC means nothing to anyone outside the company. Here's the same role rewritten as LBIT-narrative bullets:
+
+> **Principal Process Control Engineer** | Jan 2023 – Aug 2025 | Beaumont, Texas
+> - Led fleet-wide value capture and improvement across the Beaumont Complex's real-time optimization (RTO) and Advanced Process Control (APC) portfolio, with the team contributing to a sustained fleet value capture exceeding $100MM/yr. *(Business, Leadership, Technical)*
+> - Directed the innovation and rollout of new optimization technology and work processes across the site, institutionalizing it as the site standard. *(Technical, Leadership)*
+> - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention across RTO projects and sustainment at Beaumont — the approach was adopted as the company standard for managing the global RTO fleet the following year. *(Technical, Leadership)*
+> - Established the succession pipeline for the next generation of Beaumont RTO/APC Principal Engineers, coaching engineers through Individual Development Plans — one of whom took over this role directly as I moved to my next assignment in central engineering. *(Interpersonal, Leadership)*
+> - Balanced strategic and tactical resourcing across the asset base, prioritizing across [X] concurrent units and projects. *(Business, Leadership)*
+
+Same role, same facts — the difference is entirely in whether the reader can tell what happened and why it mattered. The `$100MM/yr` figure there is real and already public on this wiki (see [Who is Dr. Docter?](./Who-is-Dr-Docter#contributions-i-am-most-proud-of)); the bracketed `[X]` is a placeholder for a number I'm not putting on a public page, standing in for wherever your own real figure would go. My full profile, rewritten this way across every role, is its own worked example: [My Resume — A Worked Example](./My-Resume-A-Worked-Example).
+
+## Connecting With Your Interview Team
+
+Once you know who's on your interview panel, treat their profiles as homework, not just curiosity.
+
+- **Connect with your interviewers as soon as you know who they are.** A connection request sent before the interview signals that you're proactively researching the people you're about to sit across from, not scrambling to figure out who they are on your way in.
+- **Once you're connected, look through their connections list for their team members and reach out to them too.** It's the same signal one level deeper — it shows you're researching the actual team and role, not just the individual names on your interview schedule.
+- **Identify at least one question specific to each interviewer** — something drawn from their actual background, not a generic question you'd ask anyone. If you can come up with two or three per person, even better: interviewers often cover some of that ground themselves when they introduce who they are, and you don't want your one prepared question to already be answered before you get to ask it.
+
+## Building Your Network Before You Need It
+
+- **Start connecting to professionals at companies and in the field you're interested in well before you're actively job hunting.** A network built the week you need it is a much thinner one than a network built over the years leading up to it — the same point [Communication & Marketing](./Communication-and-Marketing#start-building-your-network-now) makes about building relationships generally. If you wait until you land your first interview to start connecting, you're leaving a lot on the table in terms of what that professional community has already been posting.
+- **On the receiving end of that, here's how I've always handled it as an interviewer:** I generally accept connection requests from students whose field of study is the same as or related to mine — engineering, broadly. I read a blind request like that as a student doing due diligence, proactively researching potential employers in the field they're trying to break into, not as a stranger with no reason to be in touch.
+
+## Keep Posts Focused on Professional Topics
+
+LinkedIn isn't Facebook or X. It's your professional presence online, and it's worth treating it that way — don't post material there you wouldn't say at work.
+
+- **Off-topic posting signals you don't know what the platform is for.** It doesn't need to be offensive to be a problem; it just needs to read as a mismatch between the platform and what you put on it.
+- **Strongly political material carries a specific risk here.** Whatever your views, posting them has the potential to poison the opinion of roughly half the interviewer population who don't share them — before you've ever met any of them in person.
+- **As an interviewer, I kept my own social media research on candidates limited to LinkedIn**, since it's specifically built for professional presence. I never looked candidates up on Facebook or X, and considered doing so unprofessional. Not every interviewer draws that line the same place I do, though — so unflattering posts on other platforms aren't a risk-free bet just because one interviewer won't go looking.
+
+## Keep Your Own Profile Current — A Note to Future Interviewers
+
+This one goes the other direction, from the interviewer's chair rather than the candidate's, and it's a lesson I learned from a candidate, not the other way around.
+
+For years, my own LinkedIn profile was a single stub: "RTO Engineer, 24 years." That was it. One line covering nearly a quarter century of work. During an interview, a candidate asked me directly why my career path on LinkedIn showed only one entry when my own supervisor's profile had many separate assignments documented on his. It was a fair, pointed question, and I didn't have a good answer for it in the moment.
+
+I updated the profile that same evening, breaking the one stub out into the actual assignments behind it, and messaged the candidate to take another look and let me know if it was better. I went on to recommend hiring that person to the management committee. Asking me something that direct took real nerve, and I read it as a sign of exactly the kind of person worth having on a team: someone who will tell you what you need to hear, not just what you'd rather hear — the same instinct behind [not going looking for external blame when the problem is closer to home](./Only-What-You-Take-With-You).
+
+The practical version of the lesson: your own profile is read by exactly the same people you're coaching everyone else to keep an eye on theirs. If you're asking candidates to make their LBIT dimensions visible on a resume, an out-of-date or nearly-blank profile of your own is a poor advertisement for taking the same advice seriously — and the same rule applies to the substance, not just the existence, of what you write. The items in your own career history should cover the LBIT dimensions too, showing you're not just a toolbox of technical skills but someone who delivers business value and shows up as part of a larger team.
+
+---
+
+_Related: [Job Hunt](./Job-Hunt) · [Resumes](./Resumes) · [Interview Prep](./Interview-Prep) · [Communication & Marketing](./Communication-and-Marketing)_
