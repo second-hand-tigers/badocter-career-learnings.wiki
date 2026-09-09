@@ -26,10 +26,14 @@ Same underlying work, but now the bullet is doing Technical, Business, and Inter
 
 You don't need to force all four dimensions into every single bullet — that gets exhausting to read and starts to sound the same. But across your resume as a whole, make sure the reader isn't left with an all-Technical picture of you.
 
+## A Full Worked Example, From My Own Career
+
+I hadn't written a resume since 1998 — 27 years at one company will do that — so this page was easier to hand out as advice than to actually practice. My own career, run through this exact formula, is worked through in full on its own page — and it doubles as a useful demonstration of a problem a long career runs into that a student's resume mostly won't: deciding how much of nine different positions actually deserves a bullet, versus a single trimmed line. See [My Resume — A Worked Example](./My-Resume-Worked-Example) for both the full version and the one-page version I'd actually hand someone.
+
 ## This Sets Up the Interview, It Doesn't Replace It
 
 A resume that already signals all four dimensions doesn't mean you're done — if anything, it raises the odds an interviewer wants to hear more, not less. See [Interview Prep](./Interview-Prep) for what actually happens once those bullets turn into live probing questions across the table.
 
 ---
 
-_Related: [Job Hunt](./Job-Hunt) · [Interview Prep](./Interview-Prep) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals)_
+_Related: [Job Hunt](./Job-Hunt) · [Interview Prep](./Interview-Prep) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [My Resume — A Worked Example](./My-Resume-Worked-Example)_
