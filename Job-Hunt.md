@@ -7,6 +7,7 @@ _[← Wiki Home](./Home)_
 | Page | Description |
 |---|---|
 | [Resumes](./Resumes) | Writing resume bullets that already signal all four LBIT dimensions, not just Technical |
+| [LinkedIn](./LinkedIn) | Setting up your profile, connecting with your interview team and your network early, keeping posts professional, and keeping your own profile current once you're the one interviewing |
 | [Interview Prep](./Interview-Prep) | What your interviewer is actually doing with a script, and how to answer across LBIT live in the room |
 | [Mock Interview Practice](./Mock-Interview-Practice) | A game to actually rehearse LBIT probing with a partner before it counts |
 
