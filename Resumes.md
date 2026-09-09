@@ -36,4 +36,4 @@ A resume that already signals all four dimensions doesn't mean you're done — i
 
 ---
 
-_Related: [Job Hunt](./Job-Hunt) · [Interview Prep](./Interview-Prep) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [My Resume — A Worked Example](./My-Resume-Worked-Example)_
+_Related: [Job Hunt](./Job-Hunt) · [Interview Prep](./Interview-Prep) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [My Resume — A Worked Example](./My-Resume-A-Worked-Example)_
