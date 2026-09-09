@@ -1,14 +1,14 @@
-_[[← Resumes](https://claude.ai/cowork/Resumes)](./Resumes)_
+_[← Resumes](./Resumes)_
 
 # My Resume — A Worked Example
 
-I hadn't written a resume since 1998. Twenty-seven years at one company will do that — there was never a reason to. But telling students to write LBIT-narrative bullets while never having applied that formula to my own career felt like exactly the kind of gap worth closing before handing out more advice on it. So this page is that exercise: my own career, run through the same [[LBIT framework](https://claude.ai/cowork/Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) and the What/why-it-mattered/who-you-worked-with bullet formula from [[Resumes](https://claude.ai/cowork/Resumes#write-bullets-that-hit-more-than-one-lbit-dimension)](./Resumes#write-bullets-that-hit-more-than-one-lbit-dimension), the way I'd coach a student to write it.
+I hadn't written a resume since 1998. Twenty-seven years at one company will do that — there was never a reason to. But telling students to write LBIT-narrative bullets while never having applied that formula to my own career felt like exactly the kind of gap worth closing before handing out more advice on it. So this page is that exercise: my own career, run through the same [LBIT framework](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) and the What/why-it-mattered/who-you-worked-with bullet formula from [Resumes](./Resumes#write-bullets-that-hit-more-than-one-lbit-dimension), the way I'd coach a student to write it.
 
 A couple of housekeeping notes before you read these. First, the dollar figures and headcounts marked with an **X** below are placeholders, not real numbers — this is a public wiki, and my actual ExxonMobil financial specifics aren't going on it. Where a real, already-public figure exists (a patent, a sustained fleet-wide value-capture number, a documented achievement), that's the one used; the rest are structural placeholders showing exactly where a number belongs, which you'd fill in with your own. Second, the acronyms that would mean nothing to an outside reader (RTO, APC, DMC, MOC) are spelled out below — on the job there'd never have been a reason to; on a document meant for someone outside the company, that's part of the job.
 
 ## The Condensed Version — What I'd Actually Submit
 
-This is the version I'd coach a student to write, applied to my own career as the extreme test case: 27 years and nine positions compressed to one page. If the trimming principle from the [[LinkedIn length discussion](https://claude.ai/cowork/LinkedIn)](./LinkedIn) holds up at this scale — recent and relevant roles get the full narrative treatment, everything else earns exactly the line it deserves and no more — it should hold up for anyone with a shorter career too.
+This is the version I'd coach a student to write, applied to my own career as the extreme test case: 27 years and nine positions compressed to one page. If the trimming principle from the [LinkedIn length discussion](./LinkedIn) holds up at this scale — recent and relevant roles get the full narrative treatment, everything else earns exactly the line it deserves and no more — it should hold up for anyone with a shorter career too.
 
 ---
 
@@ -28,7 +28,7 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 
 *ExxonMobil — Principal Process Control Engineer, Beaumont Area* (2023–2025)
 - Led fleet-wide value capture and improvement across the Beaumont Complex's RTO and Advanced Process Control (APC) portfolio, with team contributing to a sustained RTO/APC fleet value capture exceeding $100MM/yr — a figure built and defended over multiple years.
-- Established the succession pipeline for the next generation of Beaumont RTO/APC Principal Engineers, coaching engineers through Individual Development Plans, one of whom took my position as I moved to my next assignment in central engineering — the same succession-planning framework [[Interview Prep](https://claude.ai/cowork/Interview-Prep#the-script-gets-passed-down-too)](./Interview-Prep#the-script-gets-passed-down-too) describes for training interviewers.
+- Established the succession pipeline for the next generation of Beaumont RTO/APC Principal Engineers, coaching engineers through Individual Development Plans, one of whom took my position as I moved to my next assignment in central engineering — the same succession-planning framework [Interview Prep](./Interview-Prep#the-script-gets-passed-down-too) describes for training interviewers.
 - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention in RTO projects and sustainment at Beaumont, with the GitHub approach being adopted as company standard for managing the global RTO fleet the following year.
 
 *ExxonMobil — Process Control Engineer Group Lead* (2017–2020)
@@ -37,7 +37,7 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 - Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing a practice that had previously depended on who happened to be mentoring whom.
 
 *ExxonMobil — Real Time Optimization Engineer* (2000–2017, three assignments: Fairfax VA, Antwerp Belgium, Fawley UK, Beaumont TX)
-- Site RTO Lead across four sites on two continents; led the deployment and closed-loop commissioning of new RTO projects at each. Extended a technology I'd helped test years earlier (with no visible use case at the time) into a working pilot at Antwerp, then a global rollout — the prototype that later became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2). Full story: [[From "Sliced Bread" to Patent](https://claude.ai/cowork/From-Sliced-Bread-to-Patent)](./From-Sliced-Bread-to-Patent).
+- Site RTO Lead across four sites on two continents; led the deployment and closed-loop commissioning of new RTO projects at each. Extended a technology I'd helped test years earlier (with no visible use case at the time) into a working pilot at Antwerp, then a global rollout — the prototype that later became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2). Full story: [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent).
 - Operationalized Fawley's diesel desulfurization transition from 50ppm to 10ppm sulfur — an environmental-compliance project with a hard regulatory deadline, delivered through the RTO/APC work underneath it.
 
 *ExxonMobil — Real Time Optimization Engineer, Florham Park NJ* (1998–2000)
@@ -82,7 +82,7 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 *ExxonMobil — Process Control Engineer Group Lead* | Apr 2017 – Aug 2020 | Beaumont Refinery, TX
 - First-line supervisory (management-ladder) role: led Individual Development Planning for the group and served as Process Control Management of Change reviewer/approver — process-safety-adjacent governance, reviewing whether proposed control changes were safe to implement before they went live.
 - Led the site's RTO/APC element (prioritization, resourcing, delivery, stewardship) and served as Utilities Engineering Lead.
-- Took the corporate interviewer-training course and shadowed a senior Principal Engineer before running interviews solo — see [[Interview Prep](https://claude.ai/cowork/Interview-Prep#the-script-gets-passed-down-too)](./Interview-Prep#the-script-gets-passed-down-too) for the fuller story of how that skill got handed down, and later handed forward.
+- Took the corporate interviewer-training course and shadowed a senior Principal Engineer before running interviews solo — see [Interview Prep](./Interview-Prep#the-script-gets-passed-down-too) for the fuller story of how that skill got handed down, and later handed forward.
 - Mentored the next generation of Group Leads in people development, risk management, recruiting, and leadership skill sets, as well as many others, through the same shadow-to-solo progression.
 - Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing a practice that had previously depended on who happened to be mentoring whom.
 
@@ -99,7 +99,7 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 
 *ExxonMobil — Real Time Optimization Engineer* | Jun 2004 – Jan 2007 | Antwerp Refinery, Flemish Region, Belgium
 - Served as Site RTO Lead; led Crude Unit and FCC RTO sustainment and Reforming RTO deployment.
-- Extended a technology I'd helped test years earlier at Fairfax — with no clear use case visible from that vantage point — into a working prototype once I could see the actual manufacturing-side need, becoming site champion for its pilot and presenting the results jointly with the technology's original developer. The pilot's success led to a global rollout the following year, and the technology later became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2). Full story: [[From "Sliced Bread" to Patent](https://claude.ai/cowork/From-Sliced-Bread-to-Patent)](./From-Sliced-Bread-to-Patent).
+- Extended a technology I'd helped test years earlier at Fairfax — with no clear use case visible from that vantage point — into a working prototype once I could see the actual manufacturing-side need, becoming site champion for its pilot and presenting the results jointly with the technology's original developer. The pilot's success led to a global rollout the following year, and the technology later became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2). Full story: [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent).
 - Served as site representative to the internal Advanced Control Application and RTO Network, and led a global network action team on RTO solution analysis.
 
 *ExxonMobil Research & Engineering — Real Time Optimization Engineer* | Sep 2000 – Jun 2004 | Fairfax, VA
@@ -130,8 +130,8 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 
 ## What This Comparison Is Really Testing
 
-The full version above is close to transcription — take what's already documented on [[Career Timeline](https://claude.ai/cowork/Career-Timeline)](./Career-Timeline) and turn duty statements into outcome statements, role by role. The condensed version is a different kind of test: it forces a judgment call on every remaining line — does this role still matter to the reader in front of me, or does it stay because it's part of the story I'd tell about my own career? Florham Park was two real years, and it's one sentence above. That's not those two years being undervalued — it's holding my own career to the same standard I've spent two decades applying to candidates' resumes: what does the *reader* need, not what do *I* want them to know.
+The full version above is close to transcription — take what's already documented on [Career Timeline](./Career-Timeline) and turn duty statements into outcome statements, role by role. The condensed version is a different kind of test: it forces a judgment call on every remaining line — does this role still matter to the reader in front of me, or does it stay because it's part of the story I'd tell about my own career? Florham Park was two real years, and it's one sentence above. That's not those two years being undervalued — it's holding my own career to the same standard I've spent two decades applying to candidates' resumes: what does the *reader* need, not what do *I* want them to know.
 
 ---
 
-_Related: [[Resumes](https://claude.ai/cowork/Resumes)](./Resumes) · [[Career Timeline](https://claude.ai/cowork/Career-Timeline)](./Career-Timeline) · [[LinkedIn](https://claude.ai/cowork/LinkedIn)](./LinkedIn) · [[Interview Prep](https://claude.ai/cowork/Interview-Prep)](./Interview-Prep) · [[From "Sliced Bread" to Patent](https://claude.ai/cowork/From-Sliced-Bread-to-Patent)](./From-Sliced-Bread-to-Patent)_
+_Related: [Resumes](./Resumes) · [Career Timeline](./Career-Timeline) · [LinkedIn](./LinkedIn) · [Interview Prep](./Interview-Prep) · [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent)_
