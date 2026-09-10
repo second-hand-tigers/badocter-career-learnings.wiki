@@ -117,6 +117,9 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 *Graduate Research and Teaching Assistant* | Sep 1993 – Sep 1998 | Chemical Process Modeling & Control Research Center, Lehigh University
 - Concurrent with the Ph.D. Researched reduced-order dynamic modeling for separation processes: dynamic simulation, subspace identification, stepwise regression, factor analysis.
 
+*Chemical Engineering Intern* | Summer 1995 | Air Products and Chemicals, Inc., Trexlertown, PA
+- Applied reduced-order dynamic modeling techniques from ongoing Ph.D. thesis research to one of Air Products' cryogenic air separation unit simulations, as one of the companies funding my Lehigh research.
+
 *Chemical Engineering Intern* | 1989–1993 | Quantum Chemical Corporation, Allen Research Center
 - Polyethylene catalysis research; pneumatic-controls-to-PLC migration project, concurrent with undergraduate study at Cincinnati.
 
