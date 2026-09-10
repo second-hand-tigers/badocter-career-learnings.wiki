@@ -2,7 +2,7 @@ _[← Job Hunt](./Job-Hunt)_
 
 # LinkedIn
 
-[Resumes](./Resumes) and [Interview Prep](./Interview-Prep) are both about documents and moments an interviewer sees once. Your LinkedIn profile is different — it's public, it's ongoing, and it's very likely the first thing anyone on an interview team looks at before they ever read your resume. That makes it worth treating with the same care, and it cuts both ways: I've been on the candidate side of this and, for a lot longer, on the interviewer side.
+[Resumes](./Resumes) and [Interview Prep](./Interview-Prep) are both about documents and moments an interviewer sees once. Your LinkedIn profile is different — it's public, it's ongoing, and it's very likely the second thing anyone on an interview team looks at after they read your resume. That makes it worth treating with the same care, and it cuts both ways: I've been on the candidate side of this and, for a lot longer, on the interviewer side.
 
 ## Setting Up Your Profile
 
