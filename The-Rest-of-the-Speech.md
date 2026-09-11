@@ -31,7 +31,7 @@ Later in the movie, [HUB gives a part of that speech to Walter](https://www.yout
 
 The entirety of this film is about mentoring, and the need to step up and give mentoring when it is needed. To step forward and be the youth sports coach when no one else will. To position the next generation to be ready to take the reins when it is their time and to trust that they can do it.
 
-It is a mentor's moral responsibility to prepare the next generation to lead, and encourage them to practice leadership that they are capable of and will stretch them. The training guidance given to adult leaders in Girl Scouts was to tie a string around one thumb if they did something one or more of the girls were capable of doing or leading. If you did it again, you tied a string on the other thumb. And if you did it yet again, you were to tie the strings together.
+It is a mentor's moral responsibility to prepare the next generation to lead, and encourage them to practice leadership that they are capable of and will stretch them. The training guidance given to adult leaders in Girl Scouts was to tie a string around one thumb the leader did something one or more of the girls were capable of doing or leading. If you did it again, you tied a string on the other thumb. And if you did it yet again, you were to tie the strings together.
 
 If what you are doing is not a learning opportunity for you anymore, but is a learning opportunity for someone else, don't rob them of that opportunity.
 
