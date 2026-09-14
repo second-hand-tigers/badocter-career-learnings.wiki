@@ -44,19 +44,9 @@ Truly getting away from work is what actually lets you recharge. If you're still
   <img width="500" alt="A Kermit the Frog meme captioned 'Me waiting for my phone to stop ringing because I don't use it for that,' with Kermit staring at a ringing phone he has no intention of answering" src="https://github.com/user-attachments/assets/2b3c85ad-e07a-4314-bff3-5dc92b7c6cc9" />
 </p>
 
-From the corporate side, vacation is part of your compensation package specifically because it retains employees and reduces the performance drops that come from burnout. It's also worth seeing your own vacation as an opportunity for someone else to develop: your time away is when a backfill gets to stretch into your role. If there's genuinely nobody capable of covering for you, that's not a compliment to how essential you are — it's a succession-plan vulnerability, and it's on line management to fix it (see the mentoring-and-succession theme running through [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)).
+From the corporate side, vacation is part of your compensation package specifically because it retains employees and reduces the performance drops that come from burnout. It's also worth seeing your own vacation as an opportunity for someone else to develop: your time away is when a backfill gets to stretch into your role. If there's genuinely nobody capable of covering for you, that's not a compliment to how essential you are — it's a succession-plan vulnerability, and it is line management's responsibility to address it (see the mentoring-and-succession theme running through [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)).
 
-Work-life balance — real time with friends and family, actual hobbies, not just fewer work hours — is what keeps you recharged enough to hit the next day running. It's not the opposite of career performance. It's a component of it. Recharging doesn't always mean getting away from the people you work with, either — celebrating a win over lunch with the team is its own kind of recreation, not a diluted version of real downtime:
-
-<p align="center">
-  <img width="500" alt="Bill Docter and eight coworkers crowded around a restaurant table for a team lunch celebration" src="https://github.com/user-attachments/assets/6695f38b-de52-40e4-9f00-5f10fd8c34c6" />
-</p>
-
-And the family and hobbies side of it is just as literal as it sounds:
-
-<p align="center">
-  <img width="500" alt="Bill Docter smiling at the camera in the foreground during family game night at dining room table" src="https://github.com/user-attachments/assets/5db8ec8a-2870-4e01-bc71-c3f87783ca78" />
-</p>
+Work-life balance — real time with friends and family, actual hobbies, not just fewer work hours — is what keeps you recharged enough to hit the next day running. It's not the opposite of career performance. It's a component of it. Recharging doesn't always mean getting away from the people you work with, either — celebrating a win over lunch with the team is its own kind of recreation, not a diluted version of real downtime.
 
 ---
 
