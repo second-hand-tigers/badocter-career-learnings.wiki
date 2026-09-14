@@ -17,8 +17,7 @@ and career-development material for university students and early-career
 engineers. That work currently includes volunteering in the Chemical
 Engineering Senior Design class at Lamar to assess how to effectively
 integrate the material into the program, ahead of a potential pilot there with a
-long-term goal of reaching many universities and colleges globally. It's
-the next chapter of the same career journey, not a departure from it.
+long-term goal of reaching many universities and colleges globally. 
 
 ### Education
 
