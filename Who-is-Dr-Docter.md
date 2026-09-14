@@ -76,10 +76,7 @@ into the actual initiatives and responsibilities, even though management
 had no separate named position mapping to that work. Before my final role,
 my supervisor asked directly whether I'd have an issue with the position
 not carrying a formal leadership title, since some senior engineers get
-hung up on that. I've always found titles useful information — they make
-it easier to size up where someone sits in an organization at a glance —
-but I never needed one myself as a measure of self-worth. The work and the
-impact were the same either way.
+hung up on that. Titles are useful information — they make it easier to size up where someone sits in an organization at a glance and what they're accountable for — but you should be open to roles that don't have one. Sometimes a formal title just hasn't been invented yet for the work in question. Take a thorough look at the actual roles, responsibilities, and objectives with your supervisor to get that clarity. Where there's a real leadership component, the impact will be there and will be recognized, regardless of title.
 
 ### Contributions I Am Most Proud Of 
 And these were all as part of teams, not by myself:
