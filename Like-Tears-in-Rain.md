@@ -17,7 +17,7 @@ For some, it is a source of fear and anxiety.  For some, it is a reminder to sav
 
 In my last 4 years at ExxonMobil, I authored ~4000 GitHub issues and wiki pages at ExxonMobil to get as much knowledge that was siloed in my head to a place others could benefit from it, both in present and the future long after I am gone.  It is possible the last RTO project I did will go down as the most documented RTO model build in history.  In my last month before retirement, I gave 3 different lectures 3 times each to reach as many practitioners as I could in all time zones across the world.  During the global rollout of MS Copilot a few years ago, I volunteered to lead training for my site and ended up training an audience of over 800 participants from all over the world.
 
-That case for action carries now into retirement as the motivating drive behind my volunteerism with Lamar University Engineering and the development of this very site.  No one ever reaches the end of their life wishing they had watched more television.  Make your moments count.
+That case for action carries now into retirement as the motivating drive behind my volunteerism with Lamar University Engineering and the development of this very site.  Make your moments count.
 
 
 ### References
