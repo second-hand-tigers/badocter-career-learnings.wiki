@@ -67,7 +67,7 @@ that staying technical doesn't mean topping out below management.
   - Utilities Engineering lead
   - Process Control Management of Change reviewer/approver
 - Ongoing technical/professional development mentoring and Individual
-  Development Plan coaching across nearly every assignment from 2017 on
+  Development Plan coaching across nearly every assignment from 2017 until retirement
 
 Not every leadership-heavy assignment carried a title that said so. Several
 roles — including the RTO Site Lead assignments and my final role as
