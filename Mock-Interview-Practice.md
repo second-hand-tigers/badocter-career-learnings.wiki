@@ -2,7 +2,7 @@ _[← Interview Prep](./Interview-Prep)_
 
 # Mock Interview Practice
 
-[Interview Prep](./Interview-Prep#answering-across-the-four-lbit-dimensions-live) mentions practicing this with classmates almost in passing. It deserves more than a passing mention — treated as an actual game with rules, it's the best way to make live [Leadership, Business, Interpersonal, and Technical](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) probing feel natural before it matters for real.
+[Interview Prep](./Interview-Prep#answering-across-the-four-lbit-dimensions-live) mentions practicing this with classmates almost in passing. It deserves more than a passing mention — treated as an actual game with rules, it's the best way to make live [Leadership, Business, Interpersonal, and Technical(LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) probing feel natural before it matters for real.
 
 ## The Game
 
