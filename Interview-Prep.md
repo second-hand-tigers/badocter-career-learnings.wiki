@@ -16,7 +16,7 @@ Assume going in that your interviewer has prepared a script or checklist, even i
 
 None of this should feel adversarial. If anything, it's reassuring: the structure exists to make sure you get a fair, complete shot, not to trip you up.
 
-## Answering Across the Four LBIT Dimensions, Live
+## Answering Across the Four [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) Dimensions, Live
 
 How you already structured your resume shapes what gets probed here — see [Resumes](./Resumes#write-bullets-that-hit-more-than-one-lbit-dimension) for writing bullets that already hit more than one dimension. But the resume only ever gets you so far; every role or activity on it is still a potential lead-in for follow-up questions once you're in the room:
 
