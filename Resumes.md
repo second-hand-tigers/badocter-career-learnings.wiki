@@ -6,7 +6,7 @@ This page is short on purpose — resume formatting and wording mechanics are we
 
 ## Write Bullets That Hit More Than One LBIT Dimension
 
-The [Leadership, Business, Interpersonal, and Technical (LBIT](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework used everywhere else on this wiki applies just as well to a resume bullet as it does to a development plan. The trap most undergrad engineers fall into — over-indexing on Technical because it's the dimension that feels most like "engineering" — shows up on resumes too: a bullet that only describes what you built, with no value and no collaboration, is a Technical-only bullet, and it leaves the other three dimensions for the interviewer to dig out of you one probing question at a time.
+The [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework used everywhere else on this wiki applies just as well to a resume bullet as it does to a development plan. The trap most undergrad engineers fall into — over-indexing on Technical because it's the dimension that feels most like "engineering" — shows up on resumes too: a bullet that only describes what you built, with no value and no collaboration, is a Technical-only bullet, and it leaves the other three dimensions for the interviewer to dig out of you one probing question at a time.
 
 A simple formula for turning a Technical-only bullet into one that carries more weight:
 
