@@ -93,8 +93,8 @@ And these were all as part of teams, not by myself:
 - Know thyself and those around you
 - Challenge your preconceptions, or they will challenge you
 
-**Myers–Briggs Type Indicator (MBTI) & Keirsey Temperament Indicator (KTI) type:** INTx (the Judging/Perceiving dimension splits depending
-on context)
+**Myers–Briggs Type Indicator (MBTI) & Keirsey Temperament Indicator (KTI) type:** 
+- INTx: Introversion, iNtuition, Thinking, with a tie (x) on Judging vs Perceiving dimension score
 
 **Core Strengths Profile:**
 
