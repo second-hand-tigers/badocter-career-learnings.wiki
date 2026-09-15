@@ -20,7 +20,7 @@ That's worth sitting with for a second: adapting an existing idea into a new con
 
 ## Covering Every Stakeholder's Motivation
 
-Any real audience is a mix of people who are listening for different things, whether or not they could name why. Two published personality/style frameworks are useful for understanding that mix, and both map cleanly onto the [Leadership, Business, Interpersonal, and Technical(LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework already used everywhere else on this wiki:
+Any real audience is a mix of people who are listening for different things, whether or not they could name why. Two published personality/style frameworks are useful for understanding that mix, and both map cleanly onto the [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework already used everywhere else on this wiki:
 
 - **Core Strengths (SDI)** describes people along Results, People, and Process dimensions.
 - **MBTI/Keirsey** groups people into four dominant-pair types: xNTx, xNFx, xSxJ, and xSxP.
