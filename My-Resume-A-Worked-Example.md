@@ -41,7 +41,7 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 - Operationalized Fawley's diesel desulfurization transition from 50ppm to 10ppm sulfur — an environmental-compliance project with a hard regulatory deadline, delivered through the RTO/APC work underneath it.
 
 *ExxonMobil — Real Time Optimization Engineer, Florham Park NJ* (1998–2000)
-- First role out of grad school. FCC reactor/regenerator kinetic modeling and RTO project validation, under the "Exxon" name in the months before the Exxon-Mobil merger.
+- First role out of grad school. Fluid Catalytic Cracking (FCC) reactor/regenerator kinetic modeling and RTO project validation, under the "Exxon" name in the months before the Exxon-Mobil merger.
 
 ---
 
@@ -121,7 +121,7 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 - Applied reduced-order dynamic modeling techniques from ongoing Ph.D. thesis research to one of Air Products' cryogenic air separation unit simulations, as one of the companies funding my Lehigh research.
 
 *Chemical Engineering Intern* | 1989–1993 | Quantum Chemical Corporation, Allen Research Center
-- Polyethylene catalysis research; pneumatic-controls-to-PLC migration project, concurrent with undergraduate study at Cincinnati.
+- Polyethylene catalysis research; pneumatic-to-Programmable Logic Control (PLC) system migration project, concurrent with undergraduate study at Cincinnati.
 
 **Selected Achievements** *(as part of teams, not individually)*
 - Patent: *Hydrocarbon Processing Analysis*, US 10,353,353 B2 (12 inventors)
