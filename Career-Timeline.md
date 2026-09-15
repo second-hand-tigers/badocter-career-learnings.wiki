@@ -124,7 +124,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 
 Alternating quarters for classes and work sections for 3 years, and working as an independent contractor part time during senior year (outside of formal internship program).
 - Polyethylene catalyst synthesis and laboratory testing/analysis
-- Process control applications programming Allen-Bradley Programable Logic Controller (PLC)-5 ladder logic) for a bench-scale reactor control replacement project (pneumatic control migrated to PLC)
+- Process control applications programming Allen-Bradley Programable Logic Control (PLC) ladder logic) for a bench-scale reactor control replacement project (pneumatic control migrated to PLC)
 - Bench-scale catalyst activator automation project — design, sequence logic programming, and Graphical User Interface (GUI) development
 
 *This is the co-op referenced on [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) — the "abrasive to talk to" performance review that didn't fully sink in until years later. Concurrent with undergrad at Cincinnati.*
