@@ -128,7 +128,7 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 - Process control risk assessment/analysis contributions to process safety
 - Operationalized Fawley's diesel transition from 50ppm to 10ppm sulfur
 - Sustained RTO/APC fleet value capture exceeding $100MM/yr
-- Advocacy of STEM mentoring, both in-company and external
+- Science, Technology, Engineering, and Mathematics (STEM) mentoring, both in-company and external
 - Redefined Applications Engineering technical-leadership roles and responsibilities with a focus on succession planning
 
 ## What This Comparison Is Really Testing
