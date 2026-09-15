@@ -6,7 +6,7 @@ _[← badocter-career-learnings repo](../)_
 |:---|:---|:---|
 | Secondhand Lions | [The Rest of the Speech](./The-Rest-of-the-Speech) | Mentoring Integration with Stage Development |
 | Star Trek: Enterprise | [Challenge Your Preconceptions or They Will Challenge You](./Challenge-Your-Preconceptions-or-They-Will-Challenge-You) | Who is Dr. Docter?, Technical Career Stages |
-| Star Trek: The Original Series | [Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-(IDIC)) | Mentoring Integration with Stage Development, Technical Career Stages |
+| Star Trek: The Original Series | [Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-IDIC) | Mentoring Integration with Stage Development, Technical Career Stages |
 | Star Wars: A New Hope | [Han Shot First!](./Han-Shot-First) | Setting and Accomplishing Development Goals |
 | Star Wars: The Empire Strikes Back | [Only What You Take With You](./Only-What-You-Take-With-You) | Who is Dr. Docter?, Technical Career Stages, Mentoring Integration with Stage Development |
 | Blade Runner | [Like Tears in Rain](./Like-Tears-in-Rain) | Technical Career Stages, Mentoring Integration with Stage Development |
