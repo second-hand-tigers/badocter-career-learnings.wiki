@@ -65,6 +65,6 @@ It's worth the time to learn one of the published personality-type frameworks we
 ### References
 
 - [Esso, October 1982 — "Korky" Kaulakis and the origin of the bullet point](https://github.com/user-attachments/files/31668077/esso-1982-korky.pdf)
-- ["The Humble History of the 'Bullet'"](https://peer.asee.org/the-humble-history-of-the-bullet.pdf), ASEE (2011) — dates the bullet's first print appearance to 1950, in advertising/page-layout use, six years before Kaulakis's account
+- ["The Humble History of the 'Bullet'"](https://peer.asee.org/the-humble-history-of-the-bullet.pdf), American Society for Engineering Education (ASEE) (2011) — dates the bullet's first print appearance to 1950, in advertising/page-layout use, six years before Kaulakis's account
 
 _Related: [Communication & Marketing](./Communication-and-Marketing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) · [Interview Prep](./Interview-Prep)_
