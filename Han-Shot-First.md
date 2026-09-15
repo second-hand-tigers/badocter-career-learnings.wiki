@@ -27,7 +27,7 @@ Worth noting for anyone checking this against the movie: this is the original 19
 
 ### How it relates to my approach to life and career
 
-This one scene happens to touch all four dimensions of the [LBIT framework](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) at once, one lesson per dimension.
+This one scene happens to touch all four dimensions of the [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework at once, one lesson per dimension.
 
 **Leadership — initiating action.** Han doesn't wait to see how the situation resolves itself, and he doesn't wait for someone else to handle Greedo for him. He sees where this is headed and acts on it himself. Being the one who notices a problem and starts doing something about it — instead of waiting around for someone else to go first — is leadership in its most basic form, and it's the difference between things happening to you and you making things happen.
 
