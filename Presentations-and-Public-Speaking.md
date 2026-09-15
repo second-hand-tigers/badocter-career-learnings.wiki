@@ -23,7 +23,7 @@ That's worth sitting with for a second: adapting an existing idea into a new con
 Any real audience is a mix of people who are listening for different things, whether or not they could name why. Two published personality/style frameworks are useful for understanding that mix, and both map cleanly onto the [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework already used everywhere else on this wiki:
 
 - **Core Strengths (SDI)** describes people along Results, People, and Process dimensions.
-- **Myers–Briggs Type Indicator (MBTI) and Keirsey Temperament Indicator (KTI)** groups people into four dominant-pair types: xNTx, xNFx, xSxJ, and xSxP.
+- **Myers–Briggs Type Indicator (MBTI) and Keirsey Temperament Indicator (KTI)** group people into four dominant-pair types: xNTx, xNFx, xSxJ, and xSxP.
 
 | LBIT Dimension | Core Strengths (SDI) | MBTI/Keirsey Types | What Drives Them |
 |---|---|---|---|
