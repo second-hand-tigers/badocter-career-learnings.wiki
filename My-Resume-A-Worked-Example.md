@@ -27,8 +27,8 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 - Led real-time optimization project delivery through the final stretch of a 27-year technical career, prioritizing knowledge handoff over closing out the project list alone. Trained 800+ people company-wide during the Microsoft Copilot rollout — a technology-adoption effort, not a technical-content one, showing the same change-leading skill applies regardless of what's being rolled out.
 
 *ExxonMobil — Principal Process Control Engineer, Beaumont Area* (2023–2025)
-- Led fleet-wide value capture and improvement across the Beaumont Complex's RTO and Advanced Process Control (APC) portfolio, with team contributing to a sustained RTO/APC fleet value capture exceeding $100MM/yr — a figure built and defended over multiple years.
-- Established the succession pipeline for the next generation of Beaumont RTO/APC Principal Engineers, coaching engineers through Individual Development Plans, one of whom took my position as I moved to my next assignment in central engineering — the same succession-planning framework [Interview Prep](./Interview-Prep#the-script-gets-passed-down-too) describes for training interviewers.
+- Led fleet-wide value capture and improvement across the Beaumont Complex's RTO and Dynamic Matrix Control (DMC) portfolio, with team contributing to a sustained RTO/DMC fleet value capture exceeding $100MM/yr — a figure built and defended over multiple years.
+- Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans, one of whom took my position as I moved to my next assignment in central engineering — the same succession-planning framework [Interview Prep](./Interview-Prep#the-script-gets-passed-down-too) describes for training interviewers.
 - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention in RTO projects and sustainment at Beaumont, with the GitHub approach being adopted as company standard for managing the global RTO fleet the following year.
 
 *ExxonMobil — Process Control Engineer Group Lead* (2017–2020)
@@ -38,7 +38,7 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 
 *ExxonMobil — Real Time Optimization Engineer* (2000–2017, three assignments: Fairfax VA, Antwerp Belgium, Fawley UK, Beaumont TX)
 - Site RTO Lead across four sites on two continents; led the deployment and closed-loop commissioning of new RTO projects at each. Extended a technology I'd helped test years earlier (with no visible use case at the time) into a working pilot at Antwerp, then a global rollout — the prototype that later became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2). Full story: [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent).
-- Operationalized Fawley's diesel desulfurization transition from 50ppm to 10ppm sulfur — an environmental-compliance project with a hard regulatory deadline, delivered through the RTO/APC work underneath it.
+- Operationalized Fawley's diesel desulfurization transition from 50ppm to 10ppm sulfur — an environmental-compliance project with a hard regulatory deadline, delivered through the RTO/DMC work underneath it.
 
 *ExxonMobil — Real Time Optimization Engineer, Florham Park NJ* (1998–2000)
 - First role out of grad school. Fluid Catalytic Cracking (FCC) reactor/regenerator kinetic modeling and RTO project validation, under the "Exxon" name in the months before the Exxon-Mobil merger.
@@ -54,7 +54,7 @@ This is what happens if you *don't* trim: the complete, reverse-chronological ve
 **William "Bill" Docter, Ph.D.**
 Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 
-**Summary:** Real-Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, spanning technical leadership, people development, and RTO/advanced process control (APC) deployment across refineries and chemical plants in the United States, United Kingdom, and Belgium. Holder of a U.S. patent; sustained RTO/APC fleet value capture exceeding $100MM/yr; built and led technical succession-planning programs across three career generations. Currently applying the same development frameworks to engineering-education outreach as Founder of Second Hand Tigers.
+**Summary:** Real-Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, spanning technical leadership, people development, RTO and Dynamic Matrix Control (DMC) deployment across refineries and chemical plants in the United States, United Kingdom, and Belgium. Holder of a U.S. patent; sustained RTO/DMC fleet value capture exceeding $100MM/yr; built and led technical succession-planning programs across three career generations. Currently applying the same development frameworks to engineering-education outreach as Founder of Second-Hand Tigers.
 
 **Education**
 - Ph.D., Chemical Engineering — Lehigh University, 1998. Chemical Process Modeling & Control Research Center; research focus: model order reduction / subspace identification; advisor: Christos Georgakis; teaching assistant for William Luyben and William Schiesser.
@@ -68,10 +68,10 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 - Continued driving optimization technology and work-process innovation across the RTO portfolio.
 
 *ExxonMobil — Principal Process Control Engineer, Beaumont Area* | Jan 2023 – Aug 2025 | Beaumont, TX
-- Led fleet-wide value capture and improvement across the Beaumont Complex's RTO/APC portfolio spanning [X] process units, with the team contributing to a sustained RTO/APC fleet value capture exceeding $100MM/yr — a figure built and defended over multiple years.
+- Led fleet-wide value capture and improvement across the Beaumont Complex's RTO/DMC portfolio spanning [X] process units, with the team contributing to a sustained RTO/DMC fleet value capture exceeding $100MM/yr — a figure built and defended over multiple years.
 - Directed the innovation and rollout of new optimization technology and work processes across the site, extending [X] beyond where it started and institutionalizing it as the site standard.
 - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention across RTO projects and sustainment at Beaumont, with the approach adopted as the company standard for managing the global RTO fleet the following year.
-- Established the succession pipeline for the next generation of Beaumont RTO/APC Principal Engineers, coaching engineers through Individual Development Plans — one of whom took over this role directly as I moved to my next assignment in central engineering.
+- Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans — one of whom took over this role directly as I moved to my next assignment in central engineering.
 - Provided strategic and tactical resourcing across the asset base, balancing priorities across [X] concurrent units and projects.
 
 *ExxonMobil — Real Time Optimization Engineer* | Aug 2020 – Jan 2023 | Beaumont Complex, TX
@@ -81,20 +81,20 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 
 *ExxonMobil — Process Control Engineer Group Lead* | Apr 2017 – Aug 2020 | Beaumont Refinery, TX
 - First-line supervisory (management-ladder) role: led Individual Development Planning for the group and served as Process Control Management of Change reviewer/approver — process-safety-adjacent governance, reviewing whether proposed control changes were safe to implement before they went live.
-- Led the site's RTO/APC element (prioritization, resourcing, delivery, stewardship) and served as Utilities Engineering Lead.
+- Led the site's RTO/DMC element (prioritization, resourcing, delivery, stewardship) and served as Utilities Engineering Lead.
 - Took the corporate interviewer-training course and shadowed a senior Principal Engineer before running interviews solo — see [Interview Prep](./Interview-Prep#the-script-gets-passed-down-too) for the fuller story of how that skill got handed down, and later handed forward.
 - Mentored the next generation of Group Leads in people development, risk management, recruiting, and leadership skill sets, as well as many others, through the same shadow-to-solo progression.
 - Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing a practice that had previously depended on who happened to be mentoring whom.
 
 *ExxonMobil — Real Time Optimization Engineer* | Aug 2009 – Apr 2017 | Beaumont Refinery, TX
 - Served as Site RTO Lead for the expanded fleet, including new Sat Gas Plant RTO deployment and closed-loop commissioning.
-- Led existing RTO revamps (Crude & FCC units) and sustainment, plus Crude and Light Ends Distillation APC sustainment.
+- Led existing RTO revamps (Crude & FCC units) and sustainment, plus Crude and Light Ends Distillation DMC sustainment.
 - Led an internal company network action team for global RTO initiatives and best-practice development.
 - Served as cold-eyes review team leader at other manufacturing locations, and began guest lecturing to Lamar University's Chemical Engineering Department — the seed of what would later become Second Hand Tigers.
 
 *ExxonMobil — Real Time Optimization Engineer* | Jan 2007 – Aug 2009 | Fawley Refinery, England, United Kingdom
 - Served as Site RTO Lead; led Crude Unit/Diesel Hydrotreating Complex RTO deployment and closed-loop commissioning.
-- Operationalized Fawley's diesel desulfurization transition from 50ppm to 10ppm sulfur — a hard-deadline environmental-compliance project delivered through the RTO/APC work underneath it.
+- Operationalized Fawley's diesel desulfurization transition from 50ppm to 10ppm sulfur — a hard-deadline environmental-compliance project delivered through the RTO/DMC work underneath it.
 - Served as Basic Controls Engineer Training course instructor, and trained up a new RTO engineer who had, not long before, mentored me on the same plant-testing work.
 
 *ExxonMobil — Real Time Optimization Engineer* | Jun 2004 – Jan 2007 | Antwerp Refinery, Flemish Region, Belgium
@@ -127,7 +127,7 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 - Patent: *Hydrocarbon Processing Analysis*, US 10,353,353 B2 (12 inventors)
 - Process control risk assessment/analysis contributions to process safety
 - Operationalized Fawley's diesel transition from 50ppm to 10ppm sulfur
-- Sustained RTO/APC fleet value capture exceeding $100MM/yr
+- Sustained RTO/DMC fleet value capture exceeding $100MM/yr
 - Science, Technology, Engineering, and Mathematics (STEM) mentoring, both in-company and external
 - Redefined Applications Engineering technical-leadership roles and responsibilities with a focus on succession planning
 
