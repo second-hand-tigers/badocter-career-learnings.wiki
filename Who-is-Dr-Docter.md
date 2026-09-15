@@ -83,7 +83,7 @@ And these were all as part of teams, not by myself:
 - Process Control Risk Assessment/Analysis contributions to Process Safety
 - Operationalizing Fawley's diesel transition from 50ppm to 10ppm sulfur
 - Driving sustained RTO & DMC fleet value capture of greater than $100MM/yr
-- Advocacy of STEM mentoring, both in-company and external
+- Science, Technology, Engineering and Mathematics (STEM) mentoring, both in-company and external
 - Redefining Applications Engineering technical leadership roles &
   responsibilities with a focus on succession planning
 
@@ -117,7 +117,7 @@ with it as part of your own interpersonal development.
 
 ## Outside of Work
 
-**Hobbies:** Video games, woodworking, Science, Technology, Engineering and Mathematics (STEM) outreach, Star Trek/Star Wars
+**Hobbies:** Video games, Woodworking, Science, Technology, Engineering and Mathematics (STEM) Outreach, Star Trek/Star Wars
 
 **Family:** Married 27 years, 2 adult children
 
