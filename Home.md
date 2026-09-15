@@ -21,6 +21,7 @@ fits into the second-hand-tigers contributor network.
 | [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) | How the RTO analysis tool behind the "Sliced Bread" mentoring story became a 12-inventor, issued U.S. patent |
 | [Considerations for Grad School](./Considerations-for-Grad-School) | Funding, choosing a doctoral path, transferable skills |
 | [Stress Management & Resilience](./Stress-Management-and-Resilience) | Personal resilience story plus practical coping strategies |
+| [FTE and Work Resourcing](./FTE-and-Work-Resourcing) | Worked example for balancing team Full Time Equivalent (FTE) work capacity against workload demand and defending a realistic plan |
 | [Job Hunt](./Job-Hunt) | Resumes and Interview Prep — writing the document and working the room, as separate pages |
 | [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) | Nine films and shows — from Han Solo and Nedry to Neo and the Dread Pirate Roberts — as career-lesson vehicles |
 
