@@ -6,7 +6,7 @@ _[← badocter-career-learnings repo](../)_
 
 The [Who is Dr. Docter?](./Who-is-Dr-Docter) page gives the short version of my ExxonMobil career — a location/tenure table and a leadership-roles summary. This page is the long version: every role, in order, with what I was actually responsible for at each stop. If you want to see what an actual 27-year engineering career looks like year by year, rather than a highlight reel, this is the page for that.
 
-Roles are listed most recent first, matching the summary table on the bio page. One thing worth noticing as you scan down: the literal job title stays "Real Time Optimization Engineer" for most of this timeline while the scope, geography, and responsibility underneath it grow enormously — from second-commissioning-engineer work to Site RTO Lead to Global Network Action Team Lead. Title and stage aren't the same thing; see [Technical Career Stages](./Technical-Career-Stages) for the model behind that.
+Roles are listed most recent first, matching the summary table on the bio page. One thing worth noticing as you scan down: the literal job title stays "Real Time Optimization (RTO) Engineer" for most of this timeline while the scope, geography, and responsibility underneath it grow enormously — from second-commissioning-engineer work to Site RTO Lead to Global Network Action Team Lead. Title and stage aren't the same thing; see [Technical Career Stages](./Technical-Career-Stages) for the model behind that.
 
 ## ExxonMobil (1998–2026, ~27 years 8 months)
 
@@ -22,7 +22,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 ### Principal Process Control Engineer
 **Jan 2023 – Aug 2025 · 2 years 8 months** | Beaumont, Texas, United States · On-site
 
-- Beaumont Complex RTO/DMC fleet value capture and improvement lead
+- Beaumont Complex RTO and Dynamic Matrix Control (DMC) fleet value capture and improvement lead
 - Optimization technology and work process innovation and implementation
 - Mentoring, people development, succession planning
 - Strategic and tactical asset support & resourcing
@@ -52,7 +52,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 **Aug 2009 – Apr 2017 · 7 years 9 months** | Beaumont Refinery, Texas, United States
 
 - Site RTO Lead
-- Existing RTO revamps (Crude & FCC) and sustainment
+- Existing RTO revamps (Crude & Fluid Catalytic Cracking (FCC) and sustainment
 - New RTO project deployment (including Sat Gas Plant RTO) and closed-loop commissioning (Lead)
 - Crude and Light Ends Distillation APC sustainment
 - Margin improvement analysis and work process
@@ -125,7 +125,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 Alternating quarters for classes and work sections for 3 years, and working as an independent contractor part time during senior year (outside of formal internship program).
 - Polyethylene catalyst synthesis and laboratory testing/analysis
 - Process control applications programming (Allen-Bradley PLC-5 ladder logic) for a bench-scale reactor control replacement project (pneumatic control migrated to PLC)
-- Bench-scale catalyst activator automation project — design, sequence logic programming, and GUI development
+- Bench-scale catalyst activator automation project — design, sequence logic programming, and Graphical User Interface (GUI) development
 
 *This is the co-op referenced on [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) — the "abrasive to talk to" performance review that didn't fully sink in until years later. Concurrent with undergrad at Cincinnati.*
 
