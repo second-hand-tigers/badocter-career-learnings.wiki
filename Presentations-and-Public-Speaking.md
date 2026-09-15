@@ -41,9 +41,17 @@ Your audience — whether it's a management committee, a room of operators, or a
 - **Technical/Analytical** — how did you arrive at the approach? The story of the innovation itself.
 - **Technical/Operational** — how do you actually implement it (procedures)? The story of a team flawlessly executing the work in production.
 
-### Structuring the Deck to Hit All Four
+## Structuring the Presentation to Hit All Four Stakeholder Motivations
 
-There's an old military maxim behind this structure, and it holds up: tell them what you're going to tell them, tell them, then tell them what you told them. The "Bottom Line Up Front" (BLUF) slide is the first telling, the stakeholder sections are the second, and the closing summary slide — in the same BLUF format — is the third. That repetition isn't padding; it's what actually makes the message land and stick, rather than wash over the room once and disappear.
+### Bottom Line Up Front (BLUF)
+
+There's an old military maxim regarding effective presentation and communication, and it holds up: tell them what you're going to tell them, tell them, then tell them what you told them. The "Bottom Line Up Front" (BLUF) slide is the first telling, the stakeholder sections are the second, and the closing summary slide — in the same BLUF format — is the third. That repetition isn't padding; it's what actually makes the message land and stick, rather than wash over the room once and disappear.
+
+BLUF isn't just a habit borrowed loosely from "how the military does things" — it's a formally codified writing standard. U.S. Army Regulation 25-50, which governs how Army correspondence gets written, requires putting the main point at the beginning of a document ("bottom line up front") and using the active voice, explicitly breaking from the older convention of building up to a conclusion at the end. It's been reinforced from the top down since: a 2017 memo from then-Secretary of Defense Jim Mattis on responding to Congress told staff to "give members of Congress the Bottom Line Up Front; be direct and to the point using clear, concise, and straightforward language."
+
+That's the same pattern already traced on this page with the bullet point: a technique proves itself useful in practice, then someone with the reach to make it stick writes it into a formal standard and institutionalizes it — in the Army's case, into a records-management regulation binding on anyone drafting Army correspondence, not just a style tip passed down informally. Building a deck around BLUF means borrowing a genuinely battle-tested piece of institutional writing discipline, not just a mnemonic.
+
+### The Slide Deck
 
 - **Bottom Line Up Front (BLUF) slide.** A lead-in teaser slide that hooks all four groups from the very first slide. For example:
   - Project successful and delivered "X" MM$/yr *(Business/Results)*
@@ -66,5 +74,8 @@ It's worth the time to learn one of the published personality-type frameworks we
 
 - [Esso, October 1982 — "Korky" Kaulakis and the origin of the bullet point](https://github.com/user-attachments/files/31668077/esso-1982-korky.pdf)
 - ["The Humble History of the 'Bullet'"](https://peer.asee.org/the-humble-history-of-the-bullet.pdf), American Society for Engineering Education (ASEE) (2011) — dates the bullet's first print appearance to 1950, in advertising/page-layout use, six years before Kaulakis's account
+- [BLUF (communication)](https://en.wikipedia.org/wiki/BLUF_(communication)) — traces the "Bottom Line Up Front" requirement to U.S. Army Regulation 25-50 and its reinforcement via a 2017 Department of Defense memo to staff on congressional correspondence
+  - [BLUF (communication) — Wikipedia](https://en.wikipedia.org/wiki/BLUF_(communication))
+  - [US Army Regulation 25-50 — Wikipedia](https://en.wikipedia.org/wiki/US_Army_Regulation_25-50)
 
 _Related: [Communication & Marketing](./Communication-and-Marketing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) · [Interview Prep](./Interview-Prep)_
