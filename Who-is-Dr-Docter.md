@@ -117,7 +117,7 @@ with it as part of your own interpersonal development.
 
 ## Outside of Work
 
-**Hobbies:** Video games, woodworking, STEM outreach, Star Trek/Star Wars
+**Hobbies:** Video games, woodworking, Science, Technology, Engineering and Mathematics (STEM) outreach, Star Trek/Star Wars
 
 **Family:** Married 27 years, 2 adult children
 
