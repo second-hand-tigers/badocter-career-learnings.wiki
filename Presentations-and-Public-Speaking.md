@@ -75,7 +75,6 @@ It's worth the time to learn one of the published personality-type frameworks we
 - [Esso, October 1982 — "Korky" Kaulakis and the origin of the bullet point](https://github.com/user-attachments/files/31668077/esso-1982-korky.pdf)
 - ["The Humble History of the 'Bullet'"](https://peer.asee.org/the-humble-history-of-the-bullet.pdf), American Society for Engineering Education (ASEE) (2011) — dates the bullet's first print appearance to 1950, in advertising/page-layout use, six years before Kaulakis's account
 - [BLUF (communication)](https://en.wikipedia.org/wiki/BLUF_(communication)) — traces the "Bottom Line Up Front" requirement to U.S. Army Regulation 25-50 and its reinforcement via a 2017 Department of Defense memo to staff on congressional correspondence
-  - [BLUF (communication) — Wikipedia](https://en.wikipedia.org/wiki/BLUF_(communication))
-  - [US Army Regulation 25-50 — Wikipedia](https://en.wikipedia.org/wiki/US_Army_Regulation_25-50)
+- [US Army Regulation 25-50](https://en.wikipedia.org/wiki/US_Army_Regulation_25-50) — the Army records-management regulation that codifies the "bottom line up front" writing requirement
 
 _Related: [Communication & Marketing](./Communication-and-Marketing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) · [Interview Prep](./Interview-Prep)_
