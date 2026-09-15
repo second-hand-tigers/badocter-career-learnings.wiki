@@ -43,7 +43,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 - Individual Development Planning lead for the group
 - Technical and professional development mentor
 - Process Control Management of Change reviewer/approver
-- RTO/APC element lead (prioritization, resourcing, delivery, stewardship)
+- RTO/DMC element lead (prioritization, resourcing, delivery, stewardship)
 - Utilities engineering lead
 
 *My first-line supervisory (management-ladder) role. See [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) for how this role changed how I thought about development planning — it's where I realized I wouldn't have hired my own co-op-era self. Skills associated with this role: Risk Assessment, Individual Development, and others.*
@@ -54,7 +54,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 - Site RTO Lead
 - Crude & Fluid Catalytic Cracking (FCC) RTO revamps and sustainment
 - New RTO project deployment (including Sat Gas Plant RTO) and closed-loop commissioning (Lead)
-- Crude and Light Ends Distillation APC sustainment
+- Crude and Light Ends Distillation DMC sustainment
 - Margin improvement analysis and work process
 - Internal company network action team lead for global RTO initiatives and best-practice development
 
@@ -63,7 +63,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 
 - Site RTO Lead
 - Crude Unit/Diesel Hydrotreating Complex RTO deployment and closed-loop commissioning (Lead)
-- Diesel Hydrotreating APC plant testing, modeling, commissioning (2nd)
+- Diesel Hydrotreating DMC plant testing, modeling, commissioning (2nd)
 - Margin improvement analysis and work process
 - Basic Controls Engineer Training course instructor
 
