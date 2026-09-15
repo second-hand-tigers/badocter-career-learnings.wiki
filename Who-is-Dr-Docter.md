@@ -56,7 +56,7 @@ that staying technical doesn't mean topping out below management.
 
 - **Principal Process Control Engineer, Beaumont Area** (2023–2025) —
   technical-path equivalent of a Department Head
-  - Beaumont Complex RTO/DMC fleet value capture and improvement lead
+  - Beaumont Complex Real Time Optimization (RTO) and Dynamic Matric Control (DMC) fleet value capture and improvement lead
   - Optimization technology and work process innovation and implementation
   - Mentoring, people development, succession planning
   - Strategic and tactical asset support & resourcing
@@ -82,7 +82,7 @@ And these were all as part of teams, not by myself:
 - Patent on Hydrocarbon Processing Analysis
 - Process Control Risk Assessment/Analysis contributions to Process Safety
 - Operationalizing Fawley's diesel transition from 50ppm to 10ppm sulfur
-- Driving sustained Real Time Optimization (RTO) & Dynamic Matrix Control (DMC) fleet value capture of greater than $100MM/yr
+- Driving sustained RTO & DMC fleet value capture of greater than $100MM/yr
 - Science, Technology, Engineering and Mathematics (STEM) mentoring, both in-company and external
 - Redefining Applications Engineering technical leadership roles &
   responsibilities with a focus on succession planning
