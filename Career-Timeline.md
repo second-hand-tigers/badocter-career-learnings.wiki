@@ -52,7 +52,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 **Aug 2009 – Apr 2017 · 7 years 9 months** | Beaumont Refinery, Texas, United States
 
 - Site RTO Lead
-- Existing RTO revamps (Crude & Fluid Catalytic Cracking (FCC) and sustainment
+- Crude & Fluid Catalytic Cracking (FCC) RTO revamps and sustainment
 - New RTO project deployment (including Sat Gas Plant RTO) and closed-loop commissioning (Lead)
 - Crude and Light Ends Distillation APC sustainment
 - Margin improvement analysis and work process
