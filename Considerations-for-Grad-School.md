@@ -28,7 +28,7 @@ Regardless of how narrow your actual research topic is, a graduate program build
 - **Communication skills** — "publish or perish" and "present or perish" are really just marketing by another name, and grad school forces you to practice it constantly, whether or not anyone calls it that. See [No Idea Sells Itself](./Communication-and-Marketing#no-idea-sells-itself) for why that skill doesn't stop mattering once you have a job.
 - **Analytical skills** — the rigor a doctoral program demands generalizes well past the specific problem you were hired to solve it on.
 
-These map cleanly onto the [LBIT framework](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) used everywhere else on this wiki — grad school is, among other things, a multi-year development plan you're living through in real time, whether or not anyone frames it that way for you.
+These map cleanly onto the [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework used everywhere else on this wiki — grad school is, among other things, a multi-year development plan you're living through in real time, whether or not anyone frames it that way for you.
 
 ## It's a Myth That a Doctoral Degree Pigeon-Holes Your Career
 
