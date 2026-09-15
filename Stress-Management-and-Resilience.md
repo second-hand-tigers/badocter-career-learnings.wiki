@@ -28,13 +28,30 @@ Exercise has the added benefit of real physical health effects, but it isn't acc
 - **Under-promise, over-deliver.**
 - **Knowing when to say "no" is a balance**, not a formula — courage of conviction on one side, sound business judgment on the other.
 - **Project manpower-days do not equal calendar days.** Build in a reasonable day-to-day break-in rate rather than assuming a clean, linear timeline.
-- **Mature technologies come with real rules of thumb for base sustainment** — something like 0.2 FTE per DMC, 0.25 FTE per RTO application, and so on. Once that base load is honestly accounted for, whatever's left is what you actually have available for new initiatives, not before.
+- **Mature technologies come with real rules of thumb for base sustainment** — something like 0.2 Full Time Engineers (FTE) per Dynamic Matrix Controller (DMC), 0.25 FTE per Real Time Optimization (RTO) application, and so on. Once that base load is honestly accounted for, whatever's left is what you actually have available for new initiatives, not before.
 
 Day-to-day happens. The plan is a plan, not a guarantee, and pretending otherwise is its own source of stress.
 
 <p align="center">
   <img width="800" alt="A Matrix red-pill-blue-pill meme: one hand offers a red pill labeled 'Start New Project,' the other a blue pill labeled 'Work on Current Projects.' Neo hesitates, then Morpheus asks, 'Did you just take both pills?'" src="https://github.com/user-attachments/assets/3f27b011-ce08-472a-9bf5-456faaffb9fc"/>
 </p>
+
+### Full Time Engineers (FTE) and Work Resourcing
+
+FTE is a unit of measure used by management to compare engineering resource available versus projected workload resource demand.  This analysis is used in conjunction with work prioritization to determine what work items can be realistically planned in given time horizon, typically a year.  
+  - An example that can apply for an engineering team of any discipline (process, process control, systems, machinery, fixed equipment, instrumentation, analyzers, etc.), and applies equally well for non-technical work teams as well:
+    - Available Resource FTE=10
+      - The manager has a team of 10 engineers -- they have 10 FTEs available to progress organizational priorities
+    - FTE Demand= 12.5 (=5 +1.3 +2 +2 +2.2) List below is in order of organizational priority
+      1. Engineering team is responsible for supplying base support to 10 major unit business teams.  The engineering manager estimates base support on past experience is 0.5 FTE per business team to keep the existing plant maintained and sustaining Safety Health, Environmental, and Margin performance -- repair of functional failures is non-discretionary. Total base support load estimate is 10*0.5 = 5 FTE
+      2. Each business team has non-discretionary Safety, Health and Environmental tactical plan items that have hard regulatory compliance deadlines. List has been screened and total load is estimated 1.3 FTE
+      3. A Major Turnaround is planned that needs a 1 FTE for the next two years to progress plan and design related to the turnaround scope.  Since every year there will be a turnaround on at least 1 major unit, can expect that will need to staff two such positions on an on-going basis.  1*2 = 2 Total FTEs to staff turnround
+      4. A Two-Billion Dollar Project to build a new major unit has been approved by senior management and is to being deployed at site and will require 2 FTE of engineers
+      5. Each business team has discretionary Margin Improvement (ie., Profit) tactical plan items that have no hard deadlines. List has been screened and ordered in priority based on benefit-to-cost ratio. Total workload is estimated 2.2 FTE
+In this example the manager has 10 FTE of engineers to perform the work, but has a workload demand of 12.5.  
+- The first 3 demand items are non-discretionary and all have Safety, Health and Environmental impacts if not done -- these items absolutely will be done.  Line items 1-3 total 8.3 FTEs, leaving only 1.7 FTEs out of the total of 10 available to progress improve work items in lines 4-5.
+- Next is line item 4, the two billion dollar project. No corporation is not going to hold up a major project because of the resource limits of existing engineering group.  The requested 2 FTEs for the project puts the total FTE demand of items 1-4 at 10.3, which exceeds the 10.0 available.  Manager is going to need to pursue approval to increase group headcount or engage 3rd party resources (external engineering firm) to balance the FTE demand with FTE availability.  One or the other will almost certainly be approved given the high organization level that is driving the two billion dollar project.
+- Lastly, line item 5 is the business team wish list for profit improvement items, all of which are discretionary.  The sub items list should be presented by the manager in order of B-to-C for consideration to justify further headcount or 3rd party resource engagement.  Likely outcome is budget approvers will authorize additional resources the highest value items, and defer the lower B-to-C
 
 ## Downtime
 
