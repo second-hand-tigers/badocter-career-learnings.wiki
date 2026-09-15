@@ -18,7 +18,7 @@ None of this should feel adversarial. If anything, it's reassuring: the structur
 
 ## Answering Across the Four [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) Dimensions, Live
 
-How you already structured your resume shapes what gets probed here — see [Resumes](./Resumes#write-bullets-that-hit-more-than-one-lbit-dimension) for writing bullets that already hit more than one dimension. But the resume only ever gets you so far; every role or activity on it is still a potential lead-in for follow-up questions once you're in the room:
+How you already structured your resume shapes what gets probed here — see [Resumes](./Resumes#write-bullets-that-hit-more-than-one-leadership-business-interpersonal-and-technical-lbit-dimension) for writing bullets that already hit more than one dimension. But the resume only ever gets you so far; every role or activity on it is still a potential lead-in for follow-up questions once you're in the room:
 
 - What did you actually do in that role?
 - What value did you bring?
