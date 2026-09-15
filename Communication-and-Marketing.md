@@ -4,7 +4,7 @@ _[← badocter-career-learnings repo](../)_
 
 # Communication & Marketing
 
-Technical skill gets you in the room. What happens after that — building a network, framing your work so it lands, making sure the right people actually know what you and your team accomplished — is a separate skill set, and it's the Interpersonal and Leadership territory of the [LBIT framework](./Setting-and-Accomplishing-Development-Goals) that most engineers develop the least deliberately. This page collects what I've learned about it, mostly the hard way, across 27 years.
+Technical skill gets you in the room. What happens after that — building a network, framing your work so it lands, making sure the right people actually know what you and your team accomplished — is a separate skill set, and it's the Interpersonal and Leadership territory of the [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals) framework that most engineers develop the least deliberately. This page collects what I've learned about it, mostly the hard way, across 27 years.
 
 ## Start Building Your Network Now
 
