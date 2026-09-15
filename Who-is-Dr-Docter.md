@@ -56,7 +56,7 @@ that staying technical doesn't mean topping out below management.
 
 - **Principal Process Control Engineer, Beaumont Area** (2023–2025) —
   technical-path equivalent of a Department Head
-  - Beaumont Complex Real Time Optimization (RTO) and Dynamic Matric Control (DMC) fleet value capture and improvement lead
+  - Beaumont Complex Real Time Optimization (RTO) and Dynamic Matrix Control (DMC) fleet value capture and improvement lead
   - Optimization technology and work process innovation and implementation
   - Mentoring, people development, succession planning
   - Strategic and tactical asset support & resourcing
