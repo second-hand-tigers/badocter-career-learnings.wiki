@@ -43,13 +43,9 @@ Your audience — whether it's a management committee, a room of operators, or a
 
 ## Structuring the Presentation to Hit All Four Stakeholder Motivations
 
-### Bottom Line Up Front (BLUF)
-
-The tool that ties those four motivations into an actual deck is "Bottom Line Up Front" (BLUF): tell them what you're going to tell them, tell them, then tell them what you told them, hitting all four groups each time. A lead-in slide teases the outcome across all four motivations, the body of the deck works through each stakeholder group in turn, and a closing summary slide returns to the same four-part hit on the way out — the repetition is what makes the message land rather than wash over the room once. It's not just a presentation habit, either; BLUF is a formally codified writing standard (U.S. Army Regulation 25-50), the same pattern already traced above with the bullet point — a technique that proved itself, then got institutionalized into something bigger than one person's habit. See [Bottom Line Up Front](./Bottom-Line-Up-Front) for the full standard, the slide-by-slide structure, and the acknowledgements-slide practice that closes out a deck built this way.
-
 ### The Slide Deck
 
-- **Bottom Line Up Front (BLUF) slide.** A lead-in teaser slide that hooks all four groups from the very first slide. For example:
+- **Bottom Line Up Front (BLUF) slide.** A lead-in teaser slide that hooks all four groups from the very first slide. See [Bottom Line Up Front](./Bottom-Line-Up-Front) for the full standard and a worked example of what an effective BLUF actually looks like. BLUF example:
   - Project successful and delivered "X" MM$/yr *(Business/Results)*
   - Incorporates new approach "Y" for the first time in the company, extending our competitive edge *(Technical/Analytical and Results)*
   - Factory Acceptance Test (FAT) completed and flawlessly commissioned *(Technical/Operational and Business/Results)*
