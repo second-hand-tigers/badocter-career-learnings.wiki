@@ -1,4 +1,4 @@
-_[← Job Hunt](./Job-Hunt)_
+_[← The Job Hunt](./Job-Hunt)_
 
 # LinkedIn
 
@@ -66,4 +66,4 @@ The practical version of the lesson: your own profile is read by exactly the sam
 
 ---
 
-_Related: [Job Hunt](./Job-Hunt) · [Resumes](./Resumes) · [Interview Prep](./Interview-Prep) · [Communication & Marketing](./Communication-and-Marketing)_
+_Related: [The Job Hunt](./Job-Hunt) · [Resumes](./Resumes) · [Interview Prep](./Interview-Prep) · [Communication & Marketing](./Communication-and-Marketing)_
