@@ -41,9 +41,7 @@ Your audience — whether it's a management committee, a room of operators, or a
 - **Technical/Analytical** — how did you arrive at the approach? The story of the innovation itself.
 - **Technical/Operational** — how do you actually implement it (procedures)? The story of a team flawlessly executing the work in production.
 
-## Structuring the Presentation to Hit All Four Stakeholder Motivations
-
-### The Slide Deck
+## Presentation Deck Structure
 
 - **Bottom Line Up Front (BLUF) slide.** A lead-in teaser slide that hooks all four groups from the very first slide. See [Bottom Line Up Front](./Bottom-Line-Up-Front) for the full standard and a worked example of what an effective BLUF actually looks like. BLUF example:
   - Project successful and delivered "X" MM$/yr *(Business/Results)*
