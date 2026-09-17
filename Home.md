@@ -16,12 +16,11 @@ fits into the second-hand-tigers contributor network.
 | [Technical Career Stages](./Technical-Career-Stages) | The Apprentice -> Colleague -> Expert -> Sponsor model |
 | [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) | Balancing Leadership, Business, Interpersonal, and Technical development |
 | [Communication & Marketing](./Communication-and-Marketing) | Building your brand and network, framing your work, giving credit |
-| [Presentations and Public Speaking](./Presentations-and-Public-Speaking) | Preparing to deliver, and structuring a deck around what each stakeholder type actually listens for |
+| [Workplace Communication](./Workplace-Communication) | Presentations and public speaking, Bottom Line Up Front, and other workplace-writing pages — each its own page as they're drafted |
 | [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) | How mentoring evolves across a career, including the "Sliced Bread" case study |
 | [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) | How the RTO analysis tool behind the "Sliced Bread" mentoring story became a 12-inventor, issued U.S. patent |
 | [Considerations for Grad School](./Considerations-for-Grad-School) | Funding, choosing a doctoral path, transferable skills |
-| [Stress Management & Resilience](./Stress-Management-and-Resilience) | Personal resilience story plus practical coping strategies |
-| [FTE and Work Resourcing](./FTE-and-Work-Resourcing) | Worked example for balancing team Full Time Equivalent (FTE) work capacity against workload demand and defending a realistic plan |
+| [Work Life Balance](./Work-Life-Balance) | Personal resilience story, practical coping strategies, and balancing team Full Time Equivalent (FTE) capacity against workload |
 | [Job Hunt](./Job-Hunt) | Resumes and Interview Prep — writing the document and working the room, as separate pages |
 | [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) | Nine films and shows — from Han Solo and Nedry to Neo and the Dread Pirate Roberts — as career-lesson vehicles |
 
