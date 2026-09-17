@@ -16,8 +16,8 @@ Looking for one specific page rather than browsing by topic? See the [full alpha
 | [Who is Dr. Docter?](./Who-is-Dr-Docter) | Background, career path, personality/strengths profile (Myers–Briggs Type Indicator (MBTI)/ Keirsey Temperament Indicator (KTI))|
 | [Dr. Docter's Career Timeline](./Career-Timeline) | Full year-by-year chronology of roles and responsibilities |
 | [The Job Hunt](./Job-Hunt) | Resumes, LinkedIn, and Interview Prep — writing the documents and working the room, as separate pages.  Start here if you are looking for a job! |
-| [The Renaissance Engineer](./The-Renaissance-Engineer) | The Leadership, Business, Interpersonal, Technical (LBIT) career stage and development framework, mentoring across a career, and the "Sliced Bread" patent case study — each its own page |
-| [The Needs of the Many](./The-Needs-of-the-Many) | The same development, staffing, and communication material above, gathered for whoever is now responsible for someone else's growth and workload |
+| [The Renaissance Engineer](./The-Renaissance-Engineer) | The Leadership, Business, Interpersonal, Technical (LBIT) career stage and development framework, mentoring across a career, and the "Sliced Bread" patent case study — each its own page.  Start here if you have already secured a position and are looking to hit the ground running and take the next steps |
+| [The Needs of the Many](./The-Needs-of-the-Many) | The same development, staffing, and communication material above, gathered for whoever is now responsible for someone else's growth and workload.  Start here if you are a manager or leader |
 | [Above the Line](./Work-Life-Balance) | Personal resilience story, practical coping strategies, and balancing team Full Time Equivalent (FTE) capacity against workload |
 | [Workplace Communication](./Workplace-Communication) | Communication & Marketing, presentations and public speaking, Bottom Line Up Front, and other workplace-writing pages — each its own page as they're drafted |
 | [Considerations for Grad School](./Considerations-for-Grad-School) | Funding, choosing a doctoral path, transferable skills |
