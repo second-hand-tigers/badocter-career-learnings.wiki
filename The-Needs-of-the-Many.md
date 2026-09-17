@@ -1,0 +1,41 @@
+_[← Wiki Home](./Home)_
+
+# The Needs of the Many
+
+Spock's line cuts both ways once you're responsible for other people's careers, not just your own. Most days, the needs of the many — the team's capacity, its bench strength, its ability to function when you're not in the room — have to outweigh the needs of the few, or the one, including yourself. But neglect the individual too long in the name of the team, and the team quietly hollows out from the inside. Nothing below is new material: it's the pages already on this wiki, gathered here from the seat of the person accountable for someone else's growth and workload, not just their own.
+
+## Growing Your People
+
+| Page | Description |
+|---|---|
+| [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) | The Leadership, Business, Interpersonal, and Technical (LBIT) framework — useful for building someone else's development plan, not just your own |
+| [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) | How mentoring needs to change as the person you're mentoring moves through career stages |
+| [Technical Career Stages](./Technical-Career-Stages) | The Apprentice → Colleague → Expert → Sponsor model, for calibrating where someone actually is |
+
+## Staffing and Workload
+
+| Page | Description |
+|---|---|
+| [FTE and Work Resourcing](./FTE-and-Work-Resourcing) | Defending a realistic team workload with real staffing-ratio math, instead of quietly asking people to cover the gap with evenings and weekends |
+| [Above the Line](./Work-Life-Balance) | Personal resilience and workload, paired — worth knowing both to model it yourself and to recognize when someone on your team is over the line |
+
+## Continuity
+
+| Page | Description |
+|---|---|
+| [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) | Building a role, and a reputation, that survives you handing it off |
+
+## Leading the Conversation
+
+| Page | Description |
+|---|---|
+| [Communication & Marketing](./Communication-and-Marketing) | Making sure the right people know what your team accomplished, not just what you did |
+| [Workplace Communication](./Workplace-Communication) | The mechanical side — decks, emails, and hallway exchanges that could turn into disputes |
+
+## Hiring
+
+[The Job Hunt](./Job-Hunt) is written for the candidate. The same material is worth a second read from the other side of the table: what a resume bullet is actually signaling, what an interview script is actually probing for, and what LBIT gaps to listen for in an answer.
+
+---
+
+_Related: [Wiki Home](./Home) · [The Renaissance Engineer](./The-Renaissance-Engineer) · [The Job Hunt](./Job-Hunt) · [Above the Line](./Work-Life-Balance)_
