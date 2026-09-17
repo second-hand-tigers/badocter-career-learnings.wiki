@@ -1,6 +1,6 @@
 _[← Wiki Home](./Home)_
 
-# Job Hunt
+# The Job Hunt
 
 [Communication & Marketing](./Communication-and-Marketing#pro-tips-for-landing-an-offer) covers building the network that gets you an interview in the first place. Once that's happened, the job hunt splits into a few distinct skills — what belongs on your resume, and how the interview itself actually works. This page is the landing point for that material; each piece gets its own page rather than one long one, since they're genuinely different skills exercised at different moments.
 
