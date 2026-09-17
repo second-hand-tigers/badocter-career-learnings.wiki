@@ -1,6 +1,4 @@
-_[← Wiki Home](./Home)_<br>
-_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
-_[← badocter-career-learnings repo](../)_
+_[← The Renaissance Engineer](./The-Renaissance-Engineer)_
 
 # Setting and Accomplishing Development Goals
 
@@ -58,4 +56,4 @@ See [Mentoring Integration with Stage Development](./Mentoring-Integration-with-
 
 ---
 
-_Related: [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
+_Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
