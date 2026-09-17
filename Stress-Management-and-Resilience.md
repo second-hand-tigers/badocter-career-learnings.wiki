@@ -1,6 +1,4 @@
-_[← Wiki Home](./Home)_<br>
-_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
-_[← badocter-career-learnings repo](../)_
+_[← Work Life Balance](./Work-Life-Balance)_
 
 # Stress Management & Resilience
 
@@ -52,4 +50,4 @@ Work-life balance — real time with friends and family, actual hobbies, not jus
 
 ---
 
-_Related: [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Communication & Marketing](./Communication-and-Marketing) · [Career Timeline](./Career-Timeline)_
+_Related: [Work Life Balance](./Work-Life-Balance) · [FTE and Work Resourcing](./FTE-and-Work-Resourcing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Communication & Marketing](./Communication-and-Marketing) · [Career Timeline](./Career-Timeline)_
