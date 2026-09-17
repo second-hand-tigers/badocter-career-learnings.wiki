@@ -12,13 +12,13 @@ fits into the second-hand-tigers contributor network.
 | Page | Description |
 |---|---|
 | [Who is Dr. Docter?](./Who-is-Dr-Docter) | Background, career path, personality/strengths profile (Myers–Briggs Type Indicator (MBTI)/ Keirsey Temperament Indicator (KTI))|
-| [Career Timeline](./Career-Timeline) | Full year-by-year chronology of roles and responsibilities |
-| [The Renaissance Engineer](./The-Renaissance-Engineer) | The stage model, the LBIT development framework, mentoring across a career, and the "Sliced Bread" patent case study — each its own page |
-| [Communication & Marketing](./Communication-and-Marketing) | Building your brand and network, framing your work, giving credit |
-| [Workplace Communication](./Workplace-Communication) | Presentations and public speaking, Bottom Line Up Front, and other workplace-writing pages — each its own page as they're drafted |
-| [Considerations for Grad School](./Considerations-for-Grad-School) | Funding, choosing a doctoral path, transferable skills |
+| [Dr. Docter's Career Timeline](./Career-Timeline) | Full year-by-year chronology of roles and responsibilities |
+| [The Job Hunt](./Job-Hunt) | Resumes, LinkedIn, and Interview Prep — writing the documents and working the room, as separate pages.  Start here if you are looking for a job! |
+| [The Renaissance Engineer](./The-Renaissance-Engineer) | The Leadership, Business, Interpersonal, Technical career stage and development framework, mentoring across a career, and the "Sliced Bread" patent case study — each its own page |
 | [Work Life Balance](./Work-Life-Balance) | Personal resilience story, practical coping strategies, and balancing team Full Time Equivalent (FTE) capacity against workload |
-| [Job Hunt](./Job-Hunt) | Resumes and Interview Prep — writing the document and working the room, as separate pages |
+| [Workplace Communication](./Workplace-Communication) | Presentations and public speaking, Bottom Line Up Front, and other workplace-writing pages — each its own page as they're drafted |
+| [Communication & Marketing](./Communication-and-Marketing) | Building your brand and network, framing your work, giving credit |
+| [Considerations for Grad School](./Considerations-for-Grad-School) | Funding, choosing a doctoral path, transferable skills |
 | [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) | Nine films and shows — from Han Solo and Nedry to Neo and the Dread Pirate Roberts — as career-lesson vehicles |
 
 ## Job Aids
