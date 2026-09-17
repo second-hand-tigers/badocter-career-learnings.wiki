@@ -43,7 +43,7 @@ Once you know who's on your interview panel, treat their profiles as homework, n
 
 ## Building Your Network Before You Need It
 
-- **Start connecting to professionals at companies and in the field you're interested in well before you're actively job hunting.** A network built the week you need it is a much thinner one than a network built over the years leading up to it — the same point [Communication & Marketing](./Communication-and-Marketing#start-building-your-network-now) makes about building relationships generally. If you wait until you land your first interview to start connecting, you're leaving a lot on the table in terms of what that professional community has already been posting.
+- **Start connecting to professionals at companies and in the field you're interested in well before you're actively job hunting.** A network built the week you need it is a much thinner one than a network built over the years leading up to it — the same point [Building Your Network](./Building-Your-Network#start-building-your-network-now) makes about building relationships generally. If you wait until you land your first interview to start connecting, you're leaving a lot on the table in terms of what that professional community has already been posting.
 - **On the receiving end of that, here's how I've always handled it as an interviewer:** I generally accept connection requests from students whose field of study is the same as or related to mine — engineering, broadly. I read a blind request like that as a student doing due diligence, proactively researching potential employers in the field they're trying to break into, not as a stranger with no reason to be in touch.
 
 ## Keep Posts Focused on Professional Topics
