@@ -40,4 +40,4 @@ Practicing the Interviewer's chair specifically is worth as much as practicing t
 
 ---
 
-_Related: [Interview Prep](./Interview-Prep) · [Resumes](./Resumes) · [Job Hunt](./Job-Hunt) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals)_
+_Related: [Interview Prep](./Interview-Prep) · [Resumes](./Resumes) · [The Job Hunt](./Job-Hunt) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals)_
