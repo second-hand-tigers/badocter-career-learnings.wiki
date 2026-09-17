@@ -8,6 +8,7 @@ Every page on this wiki, in one alphabetical list, so you can jump straight to a
 |---|---|
 | [Above the Line](./Work-Life-Balance) | *(top-level hub)* |
 | [Bottom Line Up Front](./Bottom-Line-Up-Front) | Workplace Communication |
+| [Building Your Network](./Building-Your-Network) | The Job Hunt |
 | [Challenge Your Preconceptions or They Will Challenge You](./Challenge-Your-Preconceptions-or-They-Will-Challenge-You) | Pop Culture Career Lessons |
 | [Communication & Marketing](./Communication-and-Marketing) | *(top-level)* |
 | [Considerations for Grad School](./Considerations-for-Grad-School) | *(top-level)* |
