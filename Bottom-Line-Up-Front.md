@@ -11,12 +11,14 @@ BLUF isn't just a habit borrowed loosely from "how the military does things" —
 That's the same pattern traced on [Presentations and Public Speaking](./Presentations-and-Public-Speaking#even-a-bullet-point-was-once-an-innovation) with the bullet point: a technique proves itself useful in practice, then someone with the reach to make it stick writes it into a formal standard and institutionalizes it — in the Army's case, into a records-management regulation binding on anyone drafting Army correspondence, not just a style tip passed down informally. Building a deck around BLUF means borrowing a genuinely battle-tested piece of institutional writing discipline, not just a mnemonic.
 
 ## BLUF Example
+
   - Project successful and delivered 100 MM$/yr *(Business/Results)*
   - Incorporates new approach "Y" for the first time in the company, extending our competitive edge *(Technical/Analytical and Results)*
   - Factory Acceptance Test (FAT) completed and flawlessly commissioned *(Technical/Operational and Business/Results)*
   - Learning "Z" shared with teams at other locations, and we've been asked to provide a peer assist at the next site to deploy it *(Interpersonal)*
 
-All the details should be documented in the body of the document that follows the BLUF, whether that document be an email, MS Word document, PowerPoint Slide Deck, or anything else.  An effective BLUF helps the recipient screen the message, learn at a high level what is done or is needed, and whether they need to invest the time to read further.
+All of the details should be documented in the body of the document that follows the BLUF, whether that document be an email, MS Word document, PowerPoint Slide Deck, or anything else.  An effective BLUF helps the recipient screen the message, learn at a high level what is done or is needed, and whether they need to invest the time to read further.  Don't make a reader sift through 20 pages to find those 4 key messages.
+
 ---
 
 ### References
