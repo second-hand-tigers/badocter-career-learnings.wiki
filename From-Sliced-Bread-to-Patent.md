@@ -1,7 +1,4 @@
-_[← Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_<br>
-_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_<br>
-_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
-_[← badocter-career-learnings repo](../)_
+_[← Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_
 
 # From "Sliced Bread" to Patent
 
@@ -74,4 +71,4 @@ This one story ends up touching almost every idea already on this wiki, which is
 
 ---
 
-_Related: [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Technical Career Stages](./Technical-Career-Stages) · [Communication & Marketing](./Communication-and-Marketing) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Career Timeline](./Career-Timeline)_
+_Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Technical Career Stages](./Technical-Career-Stages) · [Communication & Marketing](./Communication-and-Marketing) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Career Timeline](./Career-Timeline)_
