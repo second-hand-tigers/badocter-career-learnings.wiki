@@ -2,7 +2,7 @@ _[← Wiki Home](./Home)_<br>
 _[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
 _[← badocter-career-learnings repo](../)_
 
-# Career Timeline
+# Dr. Docter's Career Timeline
 
 The [Who is Dr. Docter?](./Who-is-Dr-Docter) page gives the short version of my ExxonMobil career — a location/tenure table and a leadership-roles summary. This page is the long version: every role, in order, with what I was actually responsible for at each stop. If you want to see what an actual 27-year engineering career looks like year by year, rather than a highlight reel, this is the page for that.
 
