@@ -2,10 +2,11 @@ _[← Wiki Home](./Home)_
 
 # The Job Hunt
 
-[Communication & Marketing](./Communication-and-Marketing#pro-tips-for-landing-an-offer) covers building the network that gets you an interview in the first place. Once that's happened, the job hunt splits into a few distinct skills — what belongs on your resume, and how the interview itself actually works. This page is the landing point for that material; each piece gets its own page rather than one long one, since they're genuinely different skills exercised at different moments.
+[Building Your Network](./Building-Your-Network) covers building the network that gets you an interview in the first place. Once that's happened, the job hunt splits into a few distinct skills — what belongs on your resume, and how the interview itself actually works. This page is the landing point for that material; each piece gets its own page rather than one long one, since they're genuinely different skills exercised at different moments.
 
 | Page | Description |
 |---|---|
+| [Building Your Network](./Building-Your-Network) | Building relationships before you need them, and using that network to actually land an offer |
 | [Resumes](./Resumes) | Writing resume bullets that already signal all four [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) dimensions, not just Technical |
 | [My Resume — A Worked Example](./My-Resume-A-Worked-Example) | My own career, run through that same formula in full — both the one-page version and the full career version, for comparison |
 | [LinkedIn](./LinkedIn) | Setting up your profile, connecting with your interview team and your network early, keeping posts professional, and keeping your own profile current once you're the one interviewing |
