@@ -10,7 +10,7 @@ Every page on this wiki, in one alphabetical list, so you can jump straight to a
 | [Bottom Line Up Front](./Bottom-Line-Up-Front) | Workplace Communication |
 | [Building Your Network](./Building-Your-Network) | The Job Hunt |
 | [Challenge Your Preconceptions or They Will Challenge You](./Challenge-Your-Preconceptions-or-They-Will-Challenge-You) | Pop Culture Career Lessons |
-| [Communication & Marketing](./Communication-and-Marketing) | *(top-level)* |
+| [Communication & Marketing](./Communication-and-Marketing) | Workplace Communication |
 | [Considerations for Grad School](./Considerations-for-Grad-School) | *(top-level)* |
 | [Dr. Docter's Career Timeline](./Career-Timeline) | *(top-level)* |
 | [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) | Pop Culture Career Lessons |
