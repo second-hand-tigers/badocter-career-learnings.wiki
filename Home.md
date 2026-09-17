@@ -15,7 +15,7 @@ fits into the second-hand-tigers contributor network.
 | [Dr. Docter's Career Timeline](./Career-Timeline) | Full year-by-year chronology of roles and responsibilities |
 | [The Job Hunt](./Job-Hunt) | Resumes, LinkedIn, and Interview Prep — writing the documents and working the room, as separate pages.  Start here if you are looking for a job! |
 | [The Renaissance Engineer](./The-Renaissance-Engineer) | The Leadership, Business, Interpersonal, Technical career stage and development framework, mentoring across a career, and the "Sliced Bread" patent case study — each its own page |
-| [Work Life Balance](./Work-Life-Balance) | Personal resilience story, practical coping strategies, and balancing team Full Time Equivalent (FTE) capacity against workload |
+| [Above the Line](./Work-Life-Balance) | Personal resilience story, practical coping strategies, and balancing team Full Time Equivalent (FTE) capacity against workload |
 | [Workplace Communication](./Workplace-Communication) | Presentations and public speaking, Bottom Line Up Front, and other workplace-writing pages — each its own page as they're drafted |
 | [Communication & Marketing](./Communication-and-Marketing) | Building your brand and network, framing your work, giving credit |
 | [Considerations for Grad School](./Considerations-for-Grad-School) | Funding, choosing a doctoral path, transferable skills |
