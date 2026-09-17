@@ -10,17 +10,13 @@ BLUF isn't just a habit borrowed loosely from "how the military does things" —
 
 That's the same pattern traced on [Presentations and Public Speaking](./Presentations-and-Public-Speaking#even-a-bullet-point-was-once-an-innovation) with the bullet point: a technique proves itself useful in practice, then someone with the reach to make it stick writes it into a formal standard and institutionalizes it — in the Army's case, into a records-management regulation binding on anyone drafting Army correspondence, not just a style tip passed down informally. Building a deck around BLUF means borrowing a genuinely battle-tested piece of institutional writing discipline, not just a mnemonic.
 
-## The Slide Deck
-
-- **Bottom Line Up Front (BLUF) slide.** A lead-in teaser slide that hooks all four groups from the very first slide. For example:
-  - Project successful and delivered "X" MM$/yr *(Business/Results)*
+## BLUF Example
+  - Project successful and delivered 100 MM$/yr *(Business/Results)*
   - Incorporates new approach "Y" for the first time in the company, extending our competitive edge *(Technical/Analytical and Results)*
   - Factory Acceptance Test (FAT) completed and flawlessly commissioned *(Technical/Operational and Business/Results)*
   - Learning "Z" shared with teams at other locations, and we've been asked to provide a peer assist at the next site to deploy it *(Interpersonal)*
-- **Sections touching each group of stakeholders**, in whatever order suits the material.
-- **A summary slide at the end**, following the same BLUF format — touch all four groups again on the way out, not just on the way in.
-- **An acknowledgements slide.** List everyone who contributed to the project, regardless of how large or small their contribution was — shrink the font as much as you need to; some efforts genuinely run 40-50 names, especially once you count four shifts of operations personnel who helped commission something. This slide actually touches all four dimensions at once, because the entire narrative of the deck lands here: those 40-50 people, together, are what made everything on the slides before it actually happen. It's the same point made from the patent side of the story on [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent#where-it-ended-up-a-patent), and the same instinct behind [Credit Other Contributors](./Communication-and-Marketing#credit-other-contributors) generally.
 
+All the details should be documented in the body of the document that follows the BLUF, whether that document be an email, MS Word document, PowerPoint Slide Deck, or anything else.  An effective BLUF helps the recipient screen the message, learn at a high level what is done or is needed, and whether they need to invest the time to read further.
 ---
 
 ### References
