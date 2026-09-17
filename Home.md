@@ -19,8 +19,7 @@ Looking for one specific page rather than browsing by topic? See the [full alpha
 | [The Renaissance Engineer](./The-Renaissance-Engineer) | The Leadership, Business, Interpersonal, Technical career stage and development framework, mentoring across a career, and the "Sliced Bread" patent case study — each its own page |
 | [The Needs of the Many](./The-Needs-of-the-Many) | The same development, staffing, and communication material above, gathered for whoever is now responsible for someone else's growth and workload |
 | [Above the Line](./Work-Life-Balance) | Personal resilience story, practical coping strategies, and balancing team Full Time Equivalent (FTE) capacity against workload |
-| [Workplace Communication](./Workplace-Communication) | Presentations and public speaking, Bottom Line Up Front, and other workplace-writing pages — each its own page as they're drafted |
-| [Communication & Marketing](./Communication-and-Marketing) | Building your brand and network, framing your work, giving credit |
+| [Workplace Communication](./Workplace-Communication) | Communication & Marketing, presentations and public speaking, Bottom Line Up Front, and other workplace-writing pages — each its own page as they're drafted |
 | [Considerations for Grad School](./Considerations-for-Grad-School) | Funding, choosing a doctoral path, transferable skills |
 | [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) | Nine films and shows — from Han Solo and Nedry to Neo and the Dread Pirate Roberts — as career-lesson vehicles |
 
