@@ -1,6 +1,4 @@
-_[← Wiki Home](./Home)_<br>
-_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
-_[← badocter-career-learnings repo](../)_
+_[← Work Life Balance](./Work-Life-Balance)_
 
 # FTE and Work Resourcing
 
@@ -38,4 +36,4 @@ The approach that's doomed to fail is the one that comes back and tells a team o
 
 ---
 
-_Related: [Stress Management & Resilience](./Stress-Management-and-Resilience) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Career Timeline](./Career-Timeline)_
+_Related: [Work Life Balance](./Work-Life-Balance) · [Stress Management & Resilience](./Stress-Management-and-Resilience) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Career Timeline](./Career-Timeline)_
