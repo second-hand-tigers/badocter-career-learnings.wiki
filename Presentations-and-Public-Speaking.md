@@ -43,7 +43,7 @@ Your audience — whether it's a management committee, a room of operators, or a
 
 ## Presentation Deck Structure
 
-- **Bottom Line Up Front (BLUF) slide.** A lead-in teaser slide that hooks all four groups from the very first slide. See [Bottom Line Up Front](./Bottom-Line-Up-Front) for the full standard and a worked example of what an effective BLUF actually looks like. BLUF example:
+- **[Bottom Line Up Front (BLUF)](./Bottom-Line-Up-Front) slide.** A lead-in teaser slide that hooks all four groups from the very first slide.  For example:
   - Project successful and delivered "X" MM$/yr *(Business/Results)*
   - Incorporates new approach "Y" for the first time in the company, extending our competitive edge *(Technical/Analytical and Results)*
   - Factory Acceptance Test (FAT) completed and flawlessly commissioned *(Technical/Operational and Business/Results)*
