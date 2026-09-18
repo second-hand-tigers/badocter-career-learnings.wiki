@@ -40,3 +40,7 @@ Every page on this wiki, in one alphabetical list, so you can jump straight to a
 | [Who is Dr. Docter?](./Who-is-Dr-Docter) | *(top-level)* |
 | [Workplace Communication](./Workplace-Communication) | *(top-level hub)* |
 | [You Can't Take Both Pills](./You-Cant-Take-Both-Pills) | Pop Culture Career Lessons |
+
+---
+
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
