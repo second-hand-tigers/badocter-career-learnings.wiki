@@ -66,3 +66,7 @@ It's worth the time to learn one of the published personality-type frameworks we
 - ["The Humble History of the 'Bullet'"](https://peer.asee.org/the-humble-history-of-the-bullet.pdf), American Society for Engineering Education (ASEE) (2011) — dates the bullet's first print appearance to 1950, in advertising/page-layout use, six years before Kaulakis's account
 
 _Related: [Workplace Communication](./Workplace-Communication) · [Bottom Line Up Front](./Bottom-Line-Up-Front) · [Communication & Marketing](./Communication-and-Marketing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) · [Interview Prep](./Interview-Prep)_
+
+---
+
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
