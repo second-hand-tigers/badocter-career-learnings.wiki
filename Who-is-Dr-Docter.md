@@ -129,3 +129,7 @@ school teacher, assistant Tae Kwon Do instructor (black belt)
 *See [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) for how
 some of these interests — Star Trek in particular — connect back to a
 career philosophy.*
+
+---
+
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
