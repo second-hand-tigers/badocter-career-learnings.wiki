@@ -39,3 +39,7 @@ My own [Career Timeline](./Career-Timeline) is the counter-example: a PhD in a g
 ---
 
 _Related: [Communication & Marketing](./Communication-and-Marketing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Career Timeline](./Career-Timeline) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
+
+---
+
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
