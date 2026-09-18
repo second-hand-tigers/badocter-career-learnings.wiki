@@ -56,6 +56,8 @@ See [Mentoring Integration with Stage Development](./Mentoring-Integration-with-
 
 ---
 
+_Sources: ["Engineering Career Development and Fostering a Mentoring Culture,"(Video on Vimeo)](https://vimeo.com/529727455?&login=true), Keynote Address, American Institute of Chemical Engineers (AIChE) Southwest Student Regional Conference Keynote Address, 2021_
+
 _Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
 
 ---
