@@ -39,3 +39,7 @@ Spock's line cuts both ways once you're responsible for other people's careers, 
 ---
 
 _Related: [Wiki Home](./Home) · [The Renaissance Engineer](./The-Renaissance-Engineer) · [The Job Hunt](./Job-Hunt) · [Above the Line](./Work-Life-Balance)_
+
+---
+
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
