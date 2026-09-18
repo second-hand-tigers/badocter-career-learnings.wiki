@@ -29,3 +29,7 @@ None of that was planned. All of it mattered. The Air Products internship is the
 ---
 
 _Related: [The Job Hunt](./Job-Hunt) · [Communication & Marketing](./Communication-and-Marketing) · [Resumes](./Resumes) · [Interview Prep](./Interview-Prep) · [LinkedIn](./LinkedIn) · [Career Timeline](./Career-Timeline)_
+
+---
+
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
