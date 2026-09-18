@@ -9,8 +9,9 @@ Landing a message depends on two different things: knowing what to say and who y
 | [Communication & Marketing](./Communication-and-Marketing) | Building your brand and network, framing your work, giving credit |
 | [Presentations and Public Speaking](./Presentations-and-Public-Speaking) | Preparing to deliver, and structuring a deck around what each stakeholder type actually listens for |
 | [Bottom Line Up Front](./Bottom-Line-Up-Front) | The Army-codified "tell them, tell them, tell them" structure — where it comes from, and how it turns into an actual slide deck |
+| [Taming Captain Subtext](./Taming-Captain-Subtext) | Catching ambiguous tone before you hit send — and why a cold-sounding reply may not even be about you |
 
-Three more pages are planned for this hub as they're drafted: *Emails Escalate Disputes*, *A World Without Email*, and *Taming Captain Subtext*. They'll be added to the table above once written.
+Two more pages are planned for this hub as they're drafted: *Emails Escalate Disputes* and *A World Without Email*. They'll be added to the table above once written.
 
 ---
 
