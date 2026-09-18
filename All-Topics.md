@@ -35,6 +35,7 @@ Every page on this wiki, in one alphabetical list, so you can jump straight to a
 | [Resumes](./Resumes) | The Job Hunt |
 | [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) | The Renaissance Engineer |
 | [Stress Management & Resilience](./Stress-Management-and-Resilience) | Above the Line |
+| [Taming Captain Subtext](./Taming-Captain-Subtext) | Catching ambiguous tone before you hit send — and why a cold-sounding reply may not even be about you |
 | [Technical Career Stages](./Technical-Career-Stages) | The Renaissance Engineer |
 | [Who is Dr. Docter?](./Who-is-Dr-Docter) | *(top-level)* |
 | [Workplace Communication](./Workplace-Communication) | *(top-level hub)* |
