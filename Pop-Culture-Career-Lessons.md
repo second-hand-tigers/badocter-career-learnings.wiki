@@ -13,3 +13,7 @@ _[← badocter-career-learnings repo](../)_
 | Jurassic Park | [The Failed Expert](./The-Failed-Expert) | Technical Career Stages, Stress Management & Resilience, Mentoring Integration with Stage Development |
 | The Princess Bride | [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) | Technical Career Stages, Who is Dr. Docter?, Mentoring Integration with Stage Development |
 | The Matrix | [You Can't Take Both Pills](./You-Cant-Take-Both-Pills) | Stress Management & Resilience |
+
+---
+
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
