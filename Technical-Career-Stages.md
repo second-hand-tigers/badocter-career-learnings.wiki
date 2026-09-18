@@ -59,6 +59,7 @@ It's also worth being explicit about something the four-stage table doesn't say 
 See [Who is Dr. Docter?](./Who-is-Dr-Docter) for background on the expertise this work draws on, and [Career Timeline](./Career-Timeline) for the full year-by-year path that led here.
 
 ---
+_Sources: ["Engineering Career Development and Fostering a Mentoring Culture,"(Video on Vimeo)](https://vimeo.com/529727455?&login=true), Keynote Address, American Institute of Chemical Engineers (AIChE) Southwest Student Regional Conference Keynote Address, 2021_
 
 _Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) · [Career Timeline](./Career-Timeline)_
 
