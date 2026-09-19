@@ -2,7 +2,7 @@ _[← Above the Line](./Work-Life-Balance)_
 
 # Stress Management & Resilience
 
-Resilience doesn't get talked about as a career skill nearly as often as it should, given how much it actually determines whether someone makes it through the stages described in [Technical Career Stages](./Technical-Career-Stages) at all. This is the one page on this wiki where I'm not teaching from a position of having always had it figured out — I learned this one the hard way, earlier and more literally than anything else here.
+Resilience doesn't get talked about as a career skill nearly as often as it should, given how much it actually determines whether someone makes it through the stages described in [Technical Career Stages](./Technical-Career-Stages) at all. In this page I'm not teaching from a position of having always had it figured out — I learned this one the hard way, earlier and more literally than anything else here.
 
 ## What I Was Like Before I Learned Resilience
 
