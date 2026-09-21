@@ -28,7 +28,7 @@ The GitHub project board I use to run my own career-learnings wiki work is the i
 
 ## Institutionalizing Learnings, Not Just Archiving Them
 
-Closing a GitHub issue doesn't delete it — it's still in the repository, still searchable. But a closed issue isn't something anyone is looking at. By definition it's supposed to be done and settled, and whatever got learned along the way sits buried in the task list and conversation clutter of something nobody has a reason to reopen.
+Completing a task and updating it's GitHub issue status to "Done" doesn't delete it — it's still in the repository, still searchable. But a closed issue isn't something anyone is looking at. By definition it's work item is done and settled, and whatever got learned along the way sits buried in the task list and conversation clutter of an issue nobody has a reason to reopen.
 
 The fix is a habit built into the work process itself: before a done item gets archived, the periodic planning review screens it for anything worth keeping and moves that piece — not the whole thread — over to the wiki. The wiki is where team members already expect to find guidance, and it returns better search results than an archived issue ever will, because it isn't competing with a to-do list and a conversation for the reader's attention.
 
