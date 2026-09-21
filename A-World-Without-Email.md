@@ -13,8 +13,8 @@ _[← Workplace Communication](./Workplace-Communication)_
 Cal Newport's *A World Without Email* (Portfolio/Penguin, 2021) argues that email is being asked to do jobs it was never designed for, and doing them badly as a result — not that electronic communication itself is the problem. His central complaint splits into three:
 
 - **Team collaboration** — email threads over multiple days get buried and split; a new collaborator can't easily see the whole conversation, in order, without being forwarded a stack of old messages.
-- **Team workflow planning and coordination** — email gives you a personal task list, at best. It has nothing for the team's.
-- **Knowledge retention** — most corporate retention policies purge email older than a year, for legal-exposure reasons that have nothing to do with whether the content still matters.
+- **Team workflow planning and coordination** — email gives you a personal task list, at best. It has nothing for the team's.  It does not provide a framework to prioritize and drive the important initiatives to closure.  In a pile of 1000 emails a month that were all important to their senders, nothing can stands out past a day or two.
+- **Knowledge retention** — most corporate retention policies purge email older than a year, for legal-exposure reasons that have nothing to do with whether the content still matters.  Even if email is not purged, the knowledge it contains is buried under a mountain of ever accumulating day-to-day communications
 
 Newport's fix is purpose-built tools, not less communication. GitHub is the exemplar I use here because it's what I actually use — for [Second Hand Tigers](./Home) and the last 4 years of ExxonMobil RTO sustainment and projects that I did before it — but the argument is about the class of tool, not the brand.
 
