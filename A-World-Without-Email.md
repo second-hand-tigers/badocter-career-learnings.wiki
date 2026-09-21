@@ -4,7 +4,7 @@ _[← Workplace Communication](./Workplace-Communication)_
 
 *The deck below is embedded because this page can only argue the case; it can't show you the screens. Task boards, cards, the wiki hierarchy — seeing an actual example of one beats a paragraph describing one every time. Read the page for the "why," flip through the deck for the "what it actually looks like."*
 
-> [A World Without Email.pptx](https://github.com/user-attachments/files/32459707/A.World.Without.Email.pptx)
+> [A World Without Email.pptx](https://github.com/user-attachments/files/32461159/A.World.Without.Email.pptx)
 
 [Bottom Line Up Front](./Bottom-Line-Up-Front) makes the case for a specific structure. This page makes the case for the medium underneath it — that email and Excel, the two tools most teams reach for by default, were never built for team planning, coordination, or knowledge retention, and that purpose-built tools do all three better.
 
