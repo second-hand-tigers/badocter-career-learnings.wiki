@@ -69,3 +69,7 @@ None of the above would have happened on my own initiative. A big thanks to Yunf
 ---
 
 _Related: [Workplace Communication](./Workplace-Communication) · [Communication & Marketing](./Communication-and-Marketing) · [Bottom Line Up Front](./Bottom-Line-Up-Front) · [Presentations and Public Speaking](./Presentations-and-Public-Speaking)_
+
+---
+
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
