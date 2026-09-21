@@ -58,7 +58,7 @@ If you get stuck past what these cover, an AI assistant open in a second browser
 
 ## Acknowledgements
 
-None of the above would have happened on my own initiative. A big thanks to Yunfei Chu, Brett Stewart, and Alan Wang for introducing me to GitHub several years ago and getting me up to speed on its base features — the same [credit-other-contributors](./Communication-and-Marketing#credit-other-contributors) pattern this whole wiki tries to practice, not just preach.
+None of the above would have happened on my own initiative. A big thanks to Yunfei Chu, Brett Stewart, and Alan Wang for introducing me to GitHub several years ago and getting me up to speed on its base features.
 
 ---
 
