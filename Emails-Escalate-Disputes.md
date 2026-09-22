@@ -2,7 +2,7 @@ _[← Workplace Communication](./Workplace-Communication)_
 
 # Emails Escalate Disputes
 
-The [badocter-career-learnings](https://github.com/orgs/second-hand-tigers/projects/3) wiki has several topics posted that prominently feature the theme "use the right tool for the right job," where email is *not* the right tool despite how often it is the first tool you'll reach for (e.g., [Planning and Organizing Work](./A-World-Without-Email)).
+The [badocter-career-learnings](./Home) wiki has several topics posted that prominently feature the theme "use the right tool for the right job," where email is *not* the right tool despite how often it is the first tool you'll reach for (e.g., [Planning and Organizing Work](./A-World-Without-Email)).
 
 Settling disputes is one of these jobs that, at first glance, email looks like it will be useful for. Ultimately, though, it digs the hole deeper with a near-zero chance of resolving the conflict. Over the course of my career, I drafted many emails while angry — emails that were ultimately never sent — and I talked peers and subordinates away from the edge of that cliff more times than I can count.
 
