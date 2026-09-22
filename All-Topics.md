@@ -14,6 +14,7 @@ Every page on this wiki, in one alphabetical list, so you can jump straight to a
 | [Considerations for Grad School](./Considerations-for-Grad-School) | *(top-level)* |
 | [Dr. Docter's Career Timeline](./Career-Timeline) | *(top-level)* |
 | [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) | Pop Culture Career Lessons |
+| [Emails Escalate Disputes](./Emails-Escalate-Disputes) | Workplace Communication |
 | [The Failed Expert](./The-Failed-Expert) | Pop Culture Career Lessons |
 | [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) | The Renaissance Engineer |
 | [FTE and Work Resourcing](./FTE-and-Work-Resourcing) | Above the Line |
