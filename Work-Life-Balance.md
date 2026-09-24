@@ -1,8 +1,8 @@
-_[← Wiki Home](./Home)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/)_
 
 # Above the Line
 
-Resilience and workload are two sides of the same problem: a job that's honestly resourced is a lot easier to walk away from at 5pm than one that isn't. This hub groups the personal side — staying resilient — with the structural side — defending a realistic workload — since neither one holds up on its own without the other.
+Resilience and workload are two sides of the same problem: a job that's honestly resourced is a lot easier to walk away from at 5pm than one that isn't. This hub groups the personal side — staying resilient — with the structural side — defending a realistic workload — since neither one holds up without the other.
 
 | Page | Description |
 |---|---|
