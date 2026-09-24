@@ -1,4 +1,4 @@
-_[← Workplace Communication](./Workplace-Communication)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [Workplace Communication](./Workplace-Communication)_
 
 # Presentations and Public Speaking
 
@@ -23,7 +23,7 @@ That's worth sitting with for a second: adapting an existing idea into a new con
 Any real audience is a mix of people who are listening for different things, whether or not they could name why. Two published personality/style frameworks are useful for understanding that mix, and both map cleanly onto the [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework already used everywhere else on this wiki:
 
 - **Core Strengths (SDI)** describes people along Results, People, and Process dimensions.
-- **Myers–Briggs Type Indicator (MBTI) and Keirsey Temperament Indicator (KTI)** group people into four dominant-pair types: xNTx, xNFx, xSxJ, and xSxP.
+- **Myers–Briggs Type Indicator (MBTI) and Keirsey Temperament Sorter (KTS)** group people into four dominant-pair types: xNTx, xNFx, xSxJ, and xSxP.
 
 | LBIT Dimension | Core Strengths (SDI) | MBTI/Keirsey Types | What Drives Them |
 |---|---|---|---|
@@ -44,7 +44,7 @@ Your audience — whether it's a management committee, a room of operators, or a
 ## Presentation Deck Structure
 
 - **[Bottom Line Up Front (BLUF)](./Bottom-Line-Up-Front) slide.** A lead-in teaser slide that hooks all four groups from the very first slide.  For example:
-  - Project successful and delivered 100 MM$/yr *(Business/Results)*
+  - Project successful and delivered $100MM/yr *(Business/Results)*
   - Incorporates new approach "Y" for the first time in the company, extending our competitive edge *(Technical/Analytical and Results)*
   - Factory Acceptance Test (FAT) completed and flawlessly commissioned *(Technical/Operational and Business/Results)*
   - Learning "Z" shared with teams at other locations, and we've been asked to provide a peer assist at the next site to deploy it *(Interpersonal)*
@@ -54,7 +54,7 @@ Your audience — whether it's a management committee, a room of operators, or a
 
 ## This Generalizes Well Beyond the Podium
 
-Targeting an audience by what actually motivates each type isn't just a presentation skill — it carries over to managing your boss, preparing for your own performance review, and plenty of other moments where you're trying to land a message with someone whose internal wiring isn't the same as yours. It's also the same reason the [LBIT probing technique on Interview Prep](./Interview-Prep#answering-across-the-four-leadership-business-interpersonal-and-technical-lbit-dimensions-live) works: an interviewer with a Business lean is listening for something different than one with an Interpersonal or Technical lean, whether or not they'd describe it that way themselves.
+Targeting an audience by what actually motivates each type isn't just a presentation skill — it carries over to managing your boss, preparing for your own performance review, and plenty of other moments where you're trying to land a message with someone whose internal wiring isn't the same as yours. It's also the same reason the [LBIT probing technique on Interview Prep](./Interview-Prep#answering-across-the-four-lbit-dimensions-live) works: an interviewer with a Business lean is listening for something different than one with an Interpersonal or Technical lean, whether or not they'd describe it that way themselves.
 
 It's worth the time to learn one of the published personality-type frameworks well — Core Strengths, MBTI/Keirsey, or whichever one your organization or university makes available. It's less about the label you end up putting on yourself and more about what it gives you: a real way into how other people's minds actually work, and the empathy that comes from understanding that their motivations are genuinely different from yours, not just a less-informed version of them.
 
@@ -69,4 +69,4 @@ _Related: [Workplace Communication](./Workplace-Communication) · [Bottom Line U
 
 ---
 
-**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made. Third-party images and documents are the property of their respective owners and are not covered by this license.
