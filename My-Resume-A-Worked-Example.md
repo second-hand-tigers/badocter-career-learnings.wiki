@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # My Resume — A Worked Example
 
-I hadn't written a resume since 1998. Twenty-seven years at one company will do that — there was never a reason to. But telling students to write [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) narrative bullets while never having applied that formula to my own career felt like exactly the kind of gap worth closing before handing out more advice on it. So this page is that exercise: my own career, run through the same LBIT framework and the What/why-it-mattered/who-you-worked-with bullet formula from [Resumes](./Resumes#write-bullets-that-hit-more-than-one-leadership-business-interpersonal-and-technical-lbit-dimension), the way I'd coach a student to write it.
+I hadn't written a resume since 1998. Twenty-seven years at one company will do that — there was never a reason to. But telling students to write [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) narrative bullets while never having applied that formula to my own career felt like exactly the kind of gap worth closing before handing out more advice on it. So this page is that exercise: my own career, run through the same LBIT framework and the What/why-it-mattered/who-you-worked-with bullet formula from [Resumes](./Resumes#write-bullets-that-hit-more-than-one-lbit-dimension), the way I'd coach a student to write it.
 
 Housekeeping note before you read these: The dollar figures and headcounts marked with an **X** below are placeholders, not real numbers — this is a public wiki, and my actual ExxonMobil financial specifics aren't going on it. Where a real, already-public figure exists (a patent, a sustained fleet-wide value-capture number, a documented achievement), that's the one used; the rest are structural placeholders showing exactly where a number belongs, which you'd fill in with your own.
 
@@ -26,7 +26,7 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 *ExxonMobil — RTO Project Lead* (2025–2026)
 - Led real-time optimization project delivery through the final stretch of a 27-year technical career, prioritizing knowledge handoff over closing out the project list alone. Trained 800+ people company-wide during the Microsoft Copilot rollout — a technology-adoption effort, not a technical-content one, showing the same change-leading skill applies regardless of what's being rolled out.
 
-*ExxonMobil — Principal Process Control Engineer, Beaumont Area* (2023–2025)
+*ExxonMobil — RTO Engineer → Principal Process Control Engineer, Beaumont Area* (2020–2025)
 - Led fleet-wide value capture and improvement across the Beaumont Complex's RTO and Dynamic Matrix Control (DMC) portfolio, with team contributing to a sustained RTO/DMC fleet value capture exceeding $100MM/yr — a figure built and defended over multiple years.
 - Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans, one of whom took my position as I moved to my next assignment in central engineering.
 - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention in RTO projects and sustainment at Beaumont, with the GitHub approach being adopted as company standard for managing the global RTO fleet the following year.
