@@ -90,7 +90,7 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 - Served as Site RTO Lead for the expanded fleet, including new Sat Gas Plant RTO deployment and closed-loop commissioning.
 - Led existing RTO revamps (Crude & FCC units) and sustainment, plus Crude and Light Ends Distillation DMC sustainment.
 - Led an internal company network action team for global RTO initiatives and best-practice development.
-- Served as cold-eyes review team leader at other manufacturing locations, and began guest lecturing to Lamar University's Chemical Engineering Department — the seed of what would later become Second Hand Tigers.
+- Served as cold-eyes review team leader at other manufacturing locations, and began guest lecturing to Lamar University's Chemical Engineering Department — the seed of what would later become Second-Hand Tigers.
 
 *ExxonMobil — Real Time Optimization Engineer* | Jan 2007 – Aug 2009 | Fawley Refinery, England, United Kingdom
 - Served as Site RTO Lead; led Crude Unit/Diesel Hydrotreating Complex RTO deployment and closed-loop commissioning.
