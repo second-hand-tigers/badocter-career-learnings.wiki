@@ -1,8 +1,8 @@
-_[← Interview Prep](./Interview-Prep)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [The Job Hunt](./Job-Hunt) › [Interview Prep](./Interview-Prep)_
 
 # Mock Interview Practice
 
-[Interview Prep](./Interview-Prep#answering-across-the-four-leadership-business-interpersonal-and-technical-lbit-dimensions-live) mentions practicing this with classmates almost in passing. It deserves more than a passing mention — treated as an actual game with rules, it's the best way to make live [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) probing feel natural before it matters for real.
+[Interview Prep](./Interview-Prep#answering-across-the-four-lbit-dimensions-live) mentions practicing this with classmates almost in passing. It deserves more than a passing mention — treated as an actual game with rules, it's the best way to make live [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) probing feel natural before it matters for real.
 
 ## The Game
 
@@ -12,12 +12,12 @@ You need two things: a resume (yours, your partner's, doesn't matter whose) and 
 - **One player is the Interviewer, the other is the Interviewee.**
 - **The Interviewer holds the resume and the scorecard.** Pick one entry on the resume and start asking probing questions about it — same technique described on Interview Prep — checking off each LBIT dimension as the Interviewee's answers cover it, and writing down what they actually said, as fast as you can, until all four boxes are checked.
 
-| Dimension | Covered? |
-|---|---|
-| Leadership | ☐ |
-| Business | ☐ |
-| Interpersonal | ☐ |
-| Technical | ☐ |
+| Dimension | Covered? | What They Said |
+|---|---|---|
+| Leadership | ☐ | |
+| Business | ☐ | |
+| Interpersonal | ☐ | |
+| Technical | ☐ | |
 
 - **Then move on.** Either pick the next resume entry and keep going, or swap roles entirely and let your partner grill you on one of your own entries the same way — probing questions until all four boxes are checked and recorded.
 - **With three or four people, run it as a round table.** Whoever isn't actively playing Interviewer or Interviewee for that round observes instead, and shares what they noticed at the end of the round — a second and third set of eyes catches things the two people mid-exercise are too busy to see.
