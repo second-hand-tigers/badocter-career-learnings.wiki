@@ -36,7 +36,7 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 - Mentored the next generation of Group Leads in people development, risk management, recruiting, and leadership skill sets as well as many others through the same shadow-to-solo progression.
 - Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing a practice that had previously depended on who happened to be mentoring whom.
 
-*ExxonMobil — Real Time Optimization Engineer* (2000–2017, three assignments: Fairfax VA, Antwerp Belgium, Fawley UK, Beaumont TX)
+*ExxonMobil — Real Time Optimization Engineer* (2000–2017, four assignments: Fairfax VA, Antwerp Belgium, Fawley UK, Beaumont TX)
 - Site RTO Lead across four sites on two continents; led the deployment and closed-loop commissioning of new RTO projects at each. Extended a technology I'd helped test years earlier (with no visible use case at the time) into a working pilot at Antwerp, then a global rollout — the prototype that later became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2).
 - Operationalized Fawley's diesel desulfurization transition from 50ppm to 10ppm sulfur — an environmental-compliance project with a hard regulatory deadline, delivered through the RTO/DMC work underneath it.
 
@@ -45,7 +45,7 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 
 ---
 
-Nine positions, twenty-seven years, and the oldest four are condensed into two bullets. That's the trimming principle at work, not an oversight — a reader deciding whether to talk to me today doesn't need Florham Park's kinetic-modeling detail; they need to see that I can lead, that I've delivered measurable value, and that I've built the people who came after me. Everything else is on the full version below, for anyone who wants it.
+Nine positions, twenty-seven years — four assignments share two bullets, and the oldest role gets a single line. That's the trimming principle at work, not an oversight — a reader deciding whether to talk to me today doesn't need Florham Park's kinetic-modeling detail; they need to see that I can lead, that I've delivered measurable value, and that I've built the people who came after me. Everything else is on the full version below, for anyone who wants it.
 
 ## The Full Career Version — For Comparison
 
