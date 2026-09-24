@@ -32,7 +32,7 @@ In this example the manager has 10 FTE of engineers to do the work, but a worklo
 
 The correct resolution is to have the hard conversations within the management team to balance available FTE resource against FTE demand for the items everyone agrees will be done in the planning cycle. The role of the engineers — particularly the senior engineers — is to provide honest FTE estimates for the work being proposed, and to help get an aligned, prioritized list delivered in terms of work item and FTE load, so it's clear what gets dropped first if other items run long or unplanned non-discretionary work emerges later in the cycle. That list matters because it documents the trigger for going back to management if the above-the-line items can no longer be resourced.
 
-The approach that's doomed to fail is the one that comes back and tells a team of 10 to do the work of a team of 12.5 — asking them to work evenings and weekends for the next two years to get it all done. That's a recipe for regretted attrition (good people quitting) and ending up with a team of 7 that can't even cover the base and regulatory compliance load.
+The approach that's doomed to fail is the one that comes back and tells a team of 10 to do the work of a team of 12.5 — asking them to work evenings and weekends for the next two years to get it all done. That's a recipe for regretted attrition (good people quitting) and ending up with a team of 6 that can't even cover the base and regulatory compliance load.
 
 ---
 
