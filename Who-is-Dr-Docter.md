@@ -52,7 +52,7 @@ Department Head) and a technical path that runs alongside it. Principal
 Engineer is the technical path's equivalent of Department Head — proof
 that staying technical doesn't mean topping out below management.
 
-- **Process Control Engineer Group Lead** (2017–2020)
+- **Process Control Application Engineer Group Lead** (2017–2020)
   - First-line supervisory role: led Individual Development Planning for the group and served as Management of Change reviewer/approver — process-safety-adjacent governance work, reviewing whether proposed control changes were actually safe to make before they went live.
   - Mentored the next generation of Group Leads in people development, risk management, recruiting, and leadership skill sets as well as many others through the same shadow-to-solo progression.
   - Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing a practice that had previously depended on who happened to be mentoring whom.
@@ -60,9 +60,9 @@ that staying technical doesn't mean topping out below management.
 - **Principal Process Control Engineer, Beaumont Area** (2023–2025)
   - Led fleet-wide value capture and improvement across the Beaumont Complex's real-time optimization (RTO) and Dynamic Matrix Control (DMC) portfolio, with the team contributing to a sustained fleet value capture exceeding $100MM/yr.
   - Directed the innovation and rollout of new optimization technology and work processes across the site, institutionalizing them as the site standard.
-  - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention across RTO projects and sustainment at Beaumont — the approach was adopted as the company standard for managing the global RTO fleet the following year. *(Technical, Leadership)*
+  - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention across RTO projects and sustainment at Beaumont — the approach was adopted as the company standard for managing the global RTO fleet the following year.
   - Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans — one of whom took over this role directly as I moved to my next assignment in central engineering.
-  - Balanced strategic and tactical resourcing across the asset base, prioritizing across [X] concurrent units and projects.
+  - Balanced strategic and tactical resourcing across the asset base, prioritizing across multiple concurrent units and projects.
 
 Not every leadership-heavy assignment carried a title that said so. Several
 roles — including the RTO Site Lead assignments and my final role as
