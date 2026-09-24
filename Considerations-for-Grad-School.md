@@ -1,6 +1,4 @@
-_[← Wiki Home](./Home)_<br>
-_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
-_[← badocter-career-learnings repo](../)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/)_
 
 # Considerations for Grad School
 
@@ -12,13 +10,13 @@ If you're considering a doctorate at all, it's easier to get funded for one from
 
 A master's student's time in the program is weighted much more heavily toward coursework than research — there just isn't much time left over for a thesis once the class load is accounted for. A doctoral student, by contrast, front-loads most of their coursework into the first year to year and a half, then spends the remaining three to four years full-time on research — getting measurably better at it the longer they're in the role. Year for year, a doctoral student returns far more research and publication output per dollar invested than a master's student does, which is exactly why faculty find doctoral funding more attractive. I saw this play out directly with master's students who did get funded during my own time in grad school: their advisors would practically be begging them to stay on for the PhD by the end of their MS work, because the funding math only really pays off once they commit past the master's.
 
-This isn't theoretical for me on the other side of it, either. My own advisor at Lehigh, CG, had funding for **ten** PhD students at a time when most of his peers could only fund one or two (see [Building Your Network](./Building-Your-Network#start-building-your-network-now) for the full story) — and that funding model is exactly what "commit to a doctoral program from the start" looks like from the inside.
+This isn't theoretical for me on the other side of it, either. My own advisor at Lehigh, Christos Georgakis, had funding for **ten** PhD students at a time when most of his peers could only fund one or two (see [Building Your Network](./Building-Your-Network#start-building-your-network-now) for the full story) — and that funding model is exactly what "commit to a doctoral program from the start" looks like from the inside.
 
 ## Know Who Funds Your Professor's Research
 
 Whoever is funding your advisor's work is one of the most likely sources of your first job after graduation. Talk and present to them every chance you get — a funded research relationship is a standing, recurring opportunity to build your network before you've even started your career, not just a line on a grant budget.
 
-Again, this is the actual [network-building story](./Building-Your-Network#start-building-your-network-now) already told on this wiki: my Lehigh research was jointly funded by Exxon, Air Products, Praxair, and BOC, with progress presented to that group every six months. One of the Exxon representatives in that room later interviewed me for the job I landed, and became one of my closest mentors for the next ten years.
+Again, this is the actual [network-building story](./Building-Your-Network#start-building-your-network-now) already told on this wiki: my Lehigh research was jointly funded by Exxon, Air Products, Praxair, and BOC, with progress presented to that group every six months. One of the Exxon representatives in that room later recommended me to his managers, which set up the interview for the job I landed, and became one of my closest mentors for the next ten years.
 
 ## Recognize the Universal Skills Graduate Work Develops
 
@@ -26,7 +24,7 @@ Regardless of how narrow your actual research topic is, a graduate program build
 
 - **Innovation** — you're generating genuinely new work, not just executing a known method.
 - **Communication skills** — "publish or perish" and "present or perish" are really just marketing by another name, and grad school forces you to practice it constantly, whether or not anyone calls it that. See [No Idea Sells Itself](./Communication-and-Marketing#no-idea-sells-itself) for why that skill doesn't stop mattering once you have a job.
-- **Analytical skills** — the rigor a doctoral program demands generalizes well past the specific problem you were hired to solve it on.
+- **Analytical skills** — the rigor a doctoral program demands generalizes well past the specific problem you studied.
 
 These map cleanly onto the [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework used everywhere else on this wiki — grad school is, among other things, a multi-year development plan you're living through in real time, whether or not anyone frames it that way for you.
 
