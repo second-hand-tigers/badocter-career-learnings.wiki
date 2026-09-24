@@ -4,11 +4,11 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 ### The Princess Bride, film, 1987
 
-In *The Princess Bride*, "the Dread Pirate Roberts" isn't one person — it's a role. The original Roberts built a reputation so fearsome that ships surrendered the moment they heard the name, sparing everyone a fight neither side needed. When he was ready to retire, rather than let that reputation die with him, he handed the name, the ship, and the legend to his most trusted crewmember, who kept the fear alive under the same name for years — well enough that no target ever suspected the man behind the name had changed. Westley, the film's hero, spends years working his way up under that latest Roberts before inheriting the identity himself.
+In *The Princess Bride*, "the Dread Pirate Roberts" isn't one person — it's a role. The original Roberts built a reputation so fearsome that ships surrendered the moment they heard the name, sparing everyone a fight neither side needed. When he was ready to retire, rather than let that reputation die with him, he handed the name, the ship, and the legend to his most trusted crewmember, who kept the fear alive under the same name for years — well enough that no target ever suspected the man behind the name had changed. Westley, the film's hero, spends years working his way up under that latest Roberts before inheriting the identity himself. 
 
 > [Revealing the truth to Buttercup](https://youtu.be/aHZGqBVBCRw?si=OeDwY8IkhLQb02TK&t=19), Westley explains that the actual, original Dread Pirate Roberts has been retired for years, "living like a king in Patagonia" — the name has simply outlived him.
 
-Every ship that surrendered to "Roberts" over those years surrendered to the reputation, not to any specific individual behind it — and that reputation only survived because someone deliberately planned for it to.  
+Every ship that surrendered to "Roberts" over those years surrendered to the reputation, not to any specific individual behind it — and that reputation only survived because someone deliberately planned for it to.  Each handoff was staged the same way: the old crew was let go, a new crew was hired, and the retiring Roberts stayed aboard as first mate for a time, calling his successor "Roberts" until the new crew never doubted it.
 
 ### How it relates to my approach to life and career
 
