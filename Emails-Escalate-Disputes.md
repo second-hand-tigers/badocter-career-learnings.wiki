@@ -1,4 +1,4 @@
-_[← Workplace Communication](./Workplace-Communication)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [Workplace Communication](./Workplace-Communication)_
 
 # Emails Escalate Disputes
 
@@ -14,14 +14,14 @@ Your tone and body language are yours to control, so get them under control befo
 
 It's safe to assume the other party also wants a peaceful resolution. Neither party is motivated to escalate, because escalation means pulling in supervisors and potentially hurting both people's annual performance assessments. To your supervisor, addressing a technical mistake you made on a project doesn't come close to the effort they must expend to quell an out-of-control organizational firefight — so it's vital to your performance reviews that you have a history of finding middle ground with people you disagree with. A history of starting firefights and fanning the flames is almost sure to tank your career, however technically amazing you may be. Helping others avoid firefights of their own is next-level leadership and mentoring that is appreciated and recognized.
 
-> Emotions run deep... Logic offers a serenity — the control of feelings so that they do not control you. You are fully capable of deciding your own destiny, the question you face is: "What path will you choose?" — _Sarek of Vulcan_
+> Emotions run deep... Logic offers a serenity — the control of feelings so that they do not control you. You are fully capable of deciding your own destiny, the question you face is: "Which path will you choose?" — _Sarek, Star Trek (2009)_
 
 ## Workflow
 
 - **Never send an email when you're angry, upset, or irritated.** It will almost certainly make the situation worse, and you'll regret it once you calm down. Even if it's factually correct, your feelings will come through in the writing.
 - **If you draft the email anyway, never fill in the "To:" field.** This heads off accidentally hitting send from a mouse slip or hotkey. The point of writing it isn't to send it — it's to frame your thoughts for an in-person 1-on-1. The communication must be in person to head off a [Captain Subtext Event](./Taming-Captain-Subtext); an email that openly expresses anger is guaranteed to trigger one.
 - **Get a second opinion and get to a calm, constructive "healthy tension" state.** Get peer review from someone you trust who has a history of giving you candid feedback and can walk you back from the edge of a cliff — someone who will tell you you're wrong if you are.
-- **Schedule the in-person meeting with the person you're in "healthy tension" with.** You need all the tone and body-language tools available to de-escalate and resolve the situation. Zoom is a distant second, useful only if physical distance makes in-person impractical — you keep tone, but lose most body language. It's better than email, but not as effective as in-person.
+- **Schedule the in-person meeting with the person you're in "healthy tension" with.** You need all the tone and body-language tools available to de-escalate and resolve the situation. A video call is a distant second, useful only if physical distance makes in-person impractical — you keep tone, but lose most body language. It's better than email, but not as effective as in-person.
 - **Have the meeting, and approach it assuming you both want to resolve the situation peacefully.** This keeps you clear of negative cognitive bias and heads off further negative Captain Subtext reads during the conversation itself.
 
 ---
@@ -30,4 +30,4 @@ _Related: [Workplace Communication](./Workplace-Communication) · [Taming Captai
 
 ---
 
-**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made. Film and television dialogue quoted for commentary remains the property of its rights holders and is not covered by this license.
