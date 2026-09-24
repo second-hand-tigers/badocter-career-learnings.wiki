@@ -1,18 +1,16 @@
-_[← Wiki Home](./Home)_<br>
-_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
-_[← badocter-career-learnings repo](../)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/)_
 
 # Who is Dr. Docter?
 
 ## Personal Profile
 
-**Bill Docter** — Founder, Second Hand Tigers. Formerly Real Time
+**Bill Docter** — Founder, Second-Hand Tigers. Formerly Real Time
 Optimization (RTO) Engineer and Principal Process Control Engineer at
 ExxonMobil. RTO work sits at the intersection of Process Control,
 Flowsheet Modeling, Economics, and Automation.
 
 Currently active in engineering education outreach at Lamar University and
-building Second Hand Tigers — a volunteer initiative developing soft-skill
+building Second-Hand Tigers — a volunteer initiative developing soft-skill
 and career-development material for university students and early-career
 engineers. That work currently includes volunteering in the Chemical
 Engineering Senior Design class at Lamar to assess how to effectively
@@ -38,7 +36,7 @@ long-term goal of reaching many universities and colleges globally.
 | 2 years 8 months| Antwerp (BE) Refinery |
 | 6 years | Research & Engineering |
 
-Prior to ExxonMobil: 3 years of internship experience at Quantum Chemical
+Prior to ExxonMobil: Seven three-month rotations of internship experience at Quantum Chemical
 Allen Research Center (1989–93) — polyethylene catalysis, and pneumatic
 controls to Programmable Logic Controller (PLC) migration project.
 
@@ -93,7 +91,7 @@ And these were all as part of teams, not by myself:
 - Know thyself and those around you
 - Challenge your preconceptions, or they will challenge you
 
-**Myers–Briggs Type Indicator (MBTI) & Keirsey Temperament Indicator (KTI) type:** 
+**Myers–Briggs Type Indicator (MBTI) & Keirsey Temperament Sorter (KTS) type:** 
 - INTx: Introversion, iNtuition, Thinking, with a tie (x) on Judging vs Perceiving dimension score
 
 **Core Strengths Profile:**
@@ -126,9 +124,7 @@ school teacher, assistant Tae Kwon Do instructor (black belt)
 
 ---
 
-*See [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) for how
-some of these interests — Star Trek in particular — connect back to a
-career philosophy.*
+_Related: [Career Timeline](./Career-Timeline) · [My Resume — A Worked Example](./My-Resume-A-Worked-Example) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
 ---
 
