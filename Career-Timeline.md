@@ -80,7 +80,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 *Skills associated with this role: Catalytic Reforming, Business Networking.*
 
 ### Real Time Optimization Engineer
-**Sep 2000 – Jun 2004 · 3 years 10 months** | ExxonMobil Research & Engineering, Fairfax, Virginia, United States
+**Jun 2000 – Jun 2004 · 4 years 1 months** | ExxonMobil Research & Engineering, Fairfax, Virginia, United States
 
 - RTO project lead and onsite commissioning lead (Gravenchon FCC)
 - Onsite RTO commissioning, 2nd (Altona FCC, Chiba FCC)
@@ -89,7 +89,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 - Remote support for FCC and Crude Unit RTO applications
 
 ### Real Time Optimization Engineer
-**Sep 1998 – Sep 2000 · 2 years 1 month** | Exxon Research and Engineering, Florham Park, New Jersey, United States · On-site
+**Sep 1998 – Jun 2000 · 1 years 10 month** | Exxon Research and Engineering, Florham Park, New Jersey, United States · On-site
 
 - Crude Unit and FCC RTO project model development and validation
 - FCC reactor/regenerator kinetic modeler
@@ -113,24 +113,24 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 
 - Assigned to the Research Engineering Services group within Management Information Systems
 - Applied the reduced-order modeling approach from my Ph.D. thesis work to one of Air Products' cryogenic air separation unit simulations
-- Set up by Air Products as one of the companies funding my Lehigh research (see [Building Your Network](./Building-Your-Network#start-building-your-network-now) — the intent was to strengthen my grounding in the real industrial application, since the models we worked with at the university were unrealistically simplified next to the real thing
+- Set up by Air Products as one of the companies funding my Lehigh research (see [Building Your Network](./Building-Your-Network#start-building-your-network-now)) — the intent was to strengthen my grounding in the real industrial application, since the models we worked with at the university were unrealistically simplified next to the real thing
 
 *This is the internship already discussed on [Building Your Network](./Building-Your-Network#start-building-your-network-now) and [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals#i-learned-this-one-the-hard-way) — solid technical work, but I stayed heads-down and didn't build a single relationship worth keeping. It's the one stop on this whole timeline I still flag with an "X" for exactly that reason. I left it off my LinkedIn profile for years, mostly so I wouldn't have to explain it in an interview if I ever needed one again. That's no longer a concern, so I'd rather it do some good as a cautionary tale than stay hidden.*
 
 ### Chemical Engineering Intern
-**Sep 1989 – Jun 1993 · 2 years 10 months** | Quantum Chemical Corp, Allen Research Center, Cincinnati, Ohio
+**Sep 1989 – Aug 1993 · 2 years 9 months** | Quantum Chemical Corp, Allen Research Center, Cincinnati, Ohio
 
-Alternating quarters for classes and work sections for 3 years, and working as an independent contractor part time during senior year (outside of formal internship program).
+Seven three-month co-op rotations alternating with classes, followed by a part-time independent contractor role through senior year and the summer after graduation. Cincinnati's co-op program didn't cover seniors, so I set that one up on my own.
 - Polyethylene catalyst synthesis and laboratory testing/analysis
 - Process control applications programming Allen-Bradley Programmable Logic Controller (PLC) ladder logic for a bench-scale reactor control replacement project (pneumatic control migrated to PLC)
 - Bench-scale catalyst activator automation project — design, sequence logic programming, and Graphical User Interface (GUI) development
 
-*This is the co-op referenced on [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) — the "abrasive to talk to" performance review that didn't fully sink in until years later. Concurrent with undergrad at Cincinnati.*
+*This is the co-op referenced on [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) — the "abrasive to talk to" performance review that didn't fully sink in until years later. Concurrent with undergrad at Cincinnati plus summer after.*
 
 ## Education
 
 - **Ph.D., Chemical Engineering** — Lehigh University, Sep 1993 – Dec 1998
-- **B.S., Chemical Engineering** — University of Cincinnati, Aug 1988 – Dec 1993
+- **B.S., Chemical Engineering** — University of Cincinnati, Aug 1988 – May 1993
 
 Full detail on research focus and advisor is on [Who is Dr. Docter?](./Who-is-Dr-Docter#education).
 
