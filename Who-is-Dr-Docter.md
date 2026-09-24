@@ -36,9 +36,11 @@ long-term goal of reaching many universities and colleges globally.
 | 2 years 8 months| Antwerp (BE) Refinery |
 | 6 years | Research & Engineering |
 
-Prior to ExxonMobil: Seven three-month rotations of internship experience at Quantum Chemical
-Allen Research Center (1989–93) — polyethylene catalysis, and pneumatic
-controls to Programmable Logic Controller (PLC) migration project.
+Prior to ExxonMobil: seven three-month co-op rotations at Quantum Chemical
+Allen Research Center, followed by a part-time contractor role through
+senior year and the summer after graduation (1989–93) — polyethylene
+catalysis, and pneumatic controls to Programmable Logic Controller (PLC)
+migration project.
 
 *A full year-by-year breakdown of roles and responsibilities is on the
 [Career Timeline](./Career-Timeline) page.*
