@@ -1,6 +1,4 @@
-_[← Wiki Home](./Home)_<br>
-_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
-_[← badocter-career-learnings repo](../)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/)_
 
 # Dr. Docter's Career Timeline
 
@@ -37,7 +35,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 - Margin improvement analysis and work process
 - Technical and professional development mentor; Individual Development Plan coach/reviewer
 
-### Process Control Engineer Group Lead
+### Process Control Application Engineering Group Lead
 **Apr 2017 – Aug 2020 · 3 years 5 months** | Beaumont Refinery, Texas, United States
 
 - Individual Development Planning lead for the group
@@ -124,7 +122,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 
 Alternating quarters for classes and work sections for 3 years, and working as an independent contractor part time during senior year (outside of formal internship program).
 - Polyethylene catalyst synthesis and laboratory testing/analysis
-- Process control applications programming Allen-Bradley Programmable Logic Control (PLC) ladder logic for a bench-scale reactor control replacement project (pneumatic control migrated to PLC)
+- Process control applications programming Allen-Bradley Programmable Logic Controller (PLC) ladder logic for a bench-scale reactor control replacement project (pneumatic control migrated to PLC)
 - Bench-scale catalyst activator automation project — design, sequence logic programming, and Graphical User Interface (GUI) development
 
 *This is the co-op referenced on [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) — the "abrasive to talk to" performance review that didn't fully sink in until years later. Concurrent with undergrad at Cincinnati.*
