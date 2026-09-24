@@ -1,8 +1,6 @@
-_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_<br>
-_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
-_[← badocter-career-learnings repo](../)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
-## Dread Pirate Roberts Succession Plan
+# Dread Pirate Roberts Succession Plan
 
 ### The Princess Bride, film, 1987
 
@@ -20,10 +18,12 @@ But this page is titled Succession Plan, not Relocation, because the more intere
 
 That's the piece of my own career I'm proudest of by this measure: redefining Applications Engineering's technical leadership roles and responsibilities specifically around succession planning (see [Who is Dr. Docter?](./Who-is-Dr-Docter#contributions-i-am-most-proud-of)) — making sure the expertise and credibility a role carried didn't just live inside one person's head, the way it very nearly did for whoever trained Westley's predecessor's predecessor. [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) is the fuller version of how that actually gets done in practice: grooming a successor isn't a going-away gift you hand someone in your last few months — it's years of deliberate mentoring before anyone needs to inherit anything.
 
+---
+
 ### References
 
 - [https://en.wikipedia.org/wiki/The_Princess_Bride_(film)](https://en.wikipedia.org/wiki/The_Princess_Bride_(film))
 
 ---
 
-**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.  Film and television dialogue quoted for commentary remains the property of its rights holders and is not covered by this license.
