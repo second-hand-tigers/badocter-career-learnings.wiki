@@ -102,7 +102,7 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 - Extended a technology I'd helped test years earlier at Fairfax — with no clear use case visible from that vantage point — into a working prototype once I could see the actual manufacturing-side need, becoming site champion for its pilot and presenting the results jointly with the technology's original developer. The pilot's success led to a global rollout the following year, and the technology later became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2).
 - Served as site representative to the internal Advanced Control Application and RTO Network, and led a global network action team on RTO solution analysis.
 
-*ExxonMobil Research & Engineering — Real Time Optimization Engineer* | Sep 2000 – Jun 2004 | Fairfax, VA
+*ExxonMobil Research & Engineering — Real Time Optimization Engineer* | Jun 2000 – Jun 2004 | Fairfax, VA
 - Led RTO project delivery and onsite commissioning (Gravenchon FCC); served as onsite RTO commissioning second (Altona FCC, Chiba FCC).
 - Co-developed and instructed the RTO basic course.
 - Provided remote support for FCC and Crude Unit RTO applications across multiple sites in North America, Europe, and Asia Pacific.
