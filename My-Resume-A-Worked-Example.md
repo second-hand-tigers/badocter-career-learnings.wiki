@@ -28,7 +28,7 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 
 *ExxonMobil — Principal Process Control Engineer, Beaumont Area* (2023–2025)
 - Led fleet-wide value capture and improvement across the Beaumont Complex's RTO and Dynamic Matrix Control (DMC) portfolio, with team contributing to a sustained RTO/DMC fleet value capture exceeding $100MM/yr — a figure built and defended over multiple years.
-- Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans, one of whom took my position as I moved to my next assignment in central engineering — the same succession-planning framework [Interview Prep](./Interview-Prep#the-script-gets-passed-down-too) describes for training interviewers.
+- Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans, one of whom took my position as I moved to my next assignment in central engineering.
 - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention in RTO projects and sustainment at Beaumont, with the GitHub approach being adopted as company standard for managing the global RTO fleet the following year.
 
 *ExxonMobil — Process Control Engineer Group Lead* (2017–2020)
@@ -37,7 +37,7 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 - Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing a practice that had previously depended on who happened to be mentoring whom.
 
 *ExxonMobil — Real Time Optimization Engineer* (2000–2017, three assignments: Fairfax VA, Antwerp Belgium, Fawley UK, Beaumont TX)
-- Site RTO Lead across four sites on two continents; led the deployment and closed-loop commissioning of new RTO projects at each. Extended a technology I'd helped test years earlier (with no visible use case at the time) into a working pilot at Antwerp, then a global rollout — the prototype that later became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2). Full story: [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent).
+- Site RTO Lead across four sites on two continents; led the deployment and closed-loop commissioning of new RTO projects at each. Extended a technology I'd helped test years earlier (with no visible use case at the time) into a working pilot at Antwerp, then a global rollout — the prototype that later became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2).
 - Operationalized Fawley's diesel desulfurization transition from 50ppm to 10ppm sulfur — an environmental-compliance project with a hard regulatory deadline, delivered through the RTO/DMC work underneath it.
 
 *ExxonMobil — Real Time Optimization Engineer, Florham Park NJ* (1998–2000)
@@ -45,7 +45,7 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 
 ---
 
-Nine positions, twenty-seven years, and the two oldest earn one bullet between them. That's the trimming principle at work, not an oversight — a reader deciding whether to talk to me today doesn't need Florham Park's kinetic-modeling detail; they need to see that I can lead, that I've delivered measurable value, and that I've built the people who came after me. Everything else is on the full version below, for anyone who wants it.
+Nine positions, twenty-seven years, and the oldest four are condensed into two bullets. That's the trimming principle at work, not an oversight — a reader deciding whether to talk to me today doesn't need Florham Park's kinetic-modeling detail; they need to see that I can lead, that I've delivered measurable value, and that I've built the people who came after me. Everything else is on the full version below, for anyone who wants it.
 
 ## The Full Career Version — For Comparison
 
@@ -82,7 +82,7 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 *ExxonMobil — Process Control Engineer Group Lead* | Apr 2017 – Aug 2020 | Beaumont Refinery, TX
 - First-line supervisory (management-ladder) role: led Individual Development Planning for the group and served as Process Control Management of Change reviewer/approver — process-safety-adjacent governance, reviewing whether proposed control changes were safe to implement before they went live.
 - Led the site's RTO/DMC element (prioritization, resourcing, delivery, stewardship) and served as Utilities Engineering Lead.
-- Took the corporate interviewer-training course and shadowed a senior Principal Engineer before running interviews solo — see [Interview Prep](./Interview-Prep#the-script-gets-passed-down-too) for the fuller story of how that skill got handed down, and later handed forward.
+- Took the corporate interviewer-training course and shadowed a senior Principal Engineer before running interviews solo.
 - Mentored the next generation of Group Leads in people development, risk management, recruiting, and leadership skill sets, as well as many others, through the same shadow-to-solo progression.
 - Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing a practice that had previously depended on who happened to be mentoring whom.
 
@@ -99,7 +99,7 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 
 *ExxonMobil — Real Time Optimization Engineer* | Jun 2004 – Jan 2007 | Antwerp Refinery, Flemish Region, Belgium
 - Served as Site RTO Lead; led Crude Unit and FCC RTO sustainment and Reforming RTO deployment.
-- Extended a technology I'd helped test years earlier at Fairfax — with no clear use case visible from that vantage point — into a working prototype once I could see the actual manufacturing-side need, becoming site champion for its pilot and presenting the results jointly with the technology's original developer. The pilot's success led to a global rollout the following year, and the technology later became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2). Full story: [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent).
+- Extended a technology I'd helped test years earlier at Fairfax — with no clear use case visible from that vantage point — into a working prototype once I could see the actual manufacturing-side need, becoming site champion for its pilot and presenting the results jointly with the technology's original developer. The pilot's success led to a global rollout the following year, and the technology later became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2).
 - Served as site representative to the internal Advanced Control Application and RTO Network, and led a global network action team on RTO solution analysis.
 
 *ExxonMobil Research & Engineering — Real Time Optimization Engineer* | Sep 2000 – Jun 2004 | Fairfax, VA
