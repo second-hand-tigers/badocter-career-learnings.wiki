@@ -1,14 +1,12 @@
-_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_<br>
-_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
-_[← badocter-career-learnings repo](../)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
-## Han Shot First!
+# Han Shot First!
 
 ### Star Wars: A New Hope, film, 1977
 
-In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table, blaster already drawn, to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — offering an excuse, then an apology, then the money he owes:
+In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table, blaster already drawn, to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — first offering the money he owes, then an excuse:
 
-> **GREEDO:** Going somewhere, Solo?
+> **GREEDO (subtitled Huttese):** Going somewhere, Solo?
 > <br>**HAN:** Yes, Greedo. As a matter of fact, I was just going to see your boss. Tell Jabba that I've got his money.
 > <br>**GREEDO:** It's too late. You should've paid him when you had the chance. Jabba's put a price on your head so large that every bounty hunter in the galaxy will be looking for you. I'm lucky I found you first.
 > <br>**HAN:** Yeah, but this time I've got the money.
@@ -21,7 +19,7 @@ In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his tabl
 > <br>**GREEDO:** That's the idea. I've been looking forward to this for a long time.
 > <br>**HAN:** Yes, I'll bet you have.
 
-At that last line, Han fires the blaster he's had trained on Greedo under the table the entire conversation, killing him before Greedo gets off a shot. Han flips the bartender a coin on his way out: "Sorry about the mess."
+At that last line, Han fires the blaster he's quietly drawn under the table during the conversation, killing Greedo before Greedo gets off a shot. Han flips the bartender a coin on his way out: "Sorry about the mess."
 
 Worth noting for anyone checking this against the movie: this is the original 1977 theatrical version. In the 1997 Special Edition, George Lucas re-cut the scene so that Greedo fires first and misses at point-blank range before Han returns fire — a change that became famous in its own right ("Han shot first") precisely because it reverses who's acting and who's reacting. The version this page is drawing from is the one where Han pulls the trigger first, on his own initiative.
 
@@ -35,7 +33,9 @@ This one scene happens to touch all four dimensions of the [Leadership, Business
 
 **Interpersonal — knowing when to stop arguing.** Han keeps trying reasonable, business-minded arguments right up until Greedo tells him flatly: "I've been looking forward to this for a long time." That's the tell that Greedo was never actually negotiating — he'd already decided the outcome before he sat down. Once it's clear the other side isn't responding to candid, reasonable input and isn't going to be moved by anything you say, continuing to argue doesn't change the outcome. It just spends time you don't have.
 
-**Technical — the right tool for the job.** Han's blaster is already drawn and aimed before the conversation even starts, concealed under the table where it doesn't escalate things prematurely but is instantly available the moment it's needed. Having the right tool ready, already in hand, before the moment that calls for it — rather than scrambling for one after the fact — is what makes the decisive action in the Leadership point above actually possible.
+**Technical — the right tool for the job.** While he keeps Greedo talking, Han quietly draws his blaster under the table, out of sight where it won't escalate things, but ready the moment it's needed. Getting the right tool in hand while you're still talking, not scrambling for it after the moment arrives, is what makes the decisive action in the Leadership point possible.
+
+---
 
 ### References
 
@@ -43,4 +43,8 @@ This one scene happens to touch all four dimensions of the [Leadership, Business
 
 ---
 
-**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
+_Related: [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals)_
+
+---
+
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.  Film and television dialogue quoted for commentary remains the property of its rights holders and is not covered by this license.
