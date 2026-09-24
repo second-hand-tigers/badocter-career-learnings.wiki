@@ -1,4 +1,4 @@
-_[← Workplace Communication](./Workplace-Communication)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [Workplace Communication](./Workplace-Communication)_
 
 # Communication & Marketing
 
@@ -13,7 +13,7 @@ First impressions carry disproportionate weight, and the order you present infor
 - **Nat** — intelligent, industrious, impulsive, critical, stubborn, envious
 - **Pat** — envious, stubborn, critical, impulsive, industrious, intelligent
 
-Same six words, reversed order. Most people read Nat more favorably than Pat, purely because the positive traits came first — a version of the "halo effect." Structure your own messages so the strong points land first, and stay alert to when your own judgment is being shaped by someone else's halo effect rather than the facts.
+Same six words, reversed order. Most people read Nat more favorably than Pat, purely because the positive traits came first — a version of the "halo effect." Structure your own messages so the strong points land first, and stay alert to when your own judgment is being shaped by someone else's halo effect rather than the facts. (Adapted from Solomon Asch's classic experiment, retold in Kahneman's _Thinking, Fast and Slow_)
 
 ## Reference Point Matters
 
@@ -36,7 +36,7 @@ Nobody in that chain is malicious or even incompetent. Each handoff is a legitim
 
 ## Where Programs of Change Fail
 
-John Kotter's classic *Harvard Business Review* piece on why change initiatives fail (January 2007) is worth reading directly rather than summarized secondhand — HBR publishes a lot of genuinely useful research on soft skills that engineers don't usually go looking for. It's the same citation behind a structural choice already visible elsewhere on this wiki: the anecdote on [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) is told *before* the practical framework, on purpose — establishing the stakes before the plan, the same "urgency before plan" logic Kotter argues for in change management generally.
+John Kotter's classic *Harvard Business Review* [Leading Change: Why Transformation Efforts Fail](https://hbr.org/2007/01/leading-change-why-transformation-efforts-fail) is worth reading directly rather than summarized secondhand — HBR publishes a lot of genuinely useful research on soft skills that engineers don't usually go looking for. It's the same citation behind a structural choice already visible elsewhere on this wiki: the anecdote on [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) is told *before* the practical framework, on purpose — establishing the stakes before the plan, the same "urgency before plan" logic Kotter argues for in change management generally.
 
 ## No Idea Sells Itself
 
@@ -60,4 +60,4 @@ _Related: [Workplace Communication](./Workplace-Communication) · [Building Your
 
 ---
 
-**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.  Meme images and other third-party images are the property of their respective owners and are not covered by this license.
