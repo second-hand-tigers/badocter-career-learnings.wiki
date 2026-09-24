@@ -47,7 +47,7 @@ That continued work eventually became **U.S. Patent 10,353,353 B2, "Hydrocarbon 
 - Joseph W. Evans
 - Narendranath Y. Gaitonde
 - John M. Righi
-- John D. Terry
+- John D. Terry (JD in the above sections)
 - Kenneth H. Tyner
 - David S. Bergeson
 - Henry F. Demena
@@ -57,7 +57,7 @@ That continued work eventually became **U.S. Patent 10,353,353 B2, "Hydrocarbon 
 
 This is the patent already listed among the [Contributions I Am Most Proud Of](./Who-is-Dr-Docter#contributions-i-am-most-proud-of) on the bio page — that line has always pointed here, now there's a "here" to point to.
 
-Worth saying plainly: JC and JV, who built the automation hooks that made the whole thing viable on a three-hour cadence in the first place, aren't on this list. Their work was essential to getting the technology into real use — it just wasn't new intellectual property in the patent sense, which is a different bar than "contributed something that mattered." Both kinds of contribution matter to a story like this one, and only one of them shows up on a patent.
+Worth saying plainly: Jim Cleland (JC) and Jan Verlinden (JV), who built the automation hooks that made the whole thing viable on a three-hour cadence in the first place, aren't on this list. Their work was essential to getting the technology into real use — it just wasn't new intellectual property in the patent sense, which is a different bar than "contributed something that mattered." Both kinds of contribution matter to a story like this one, and only one of them shows up on a patent.
 
 ## How This Connects
 
