@@ -1,12 +1,12 @@
-_[← The Job Hunt](./Job-Hunt)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [The Job Hunt](./Job-Hunt)_
 
 # Resumes
 
 This page is short on purpose — resume formatting and wording mechanics are well covered by your career center and plenty of other job aids. What's worth adding here is the strategic point most of those guides skip: every bullet on your resume is a potential lead-in for an interview question, so the resume itself should already be doing some of that work for you.
 
-## Write Bullets That Hit More Than One [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) Dimension
+## Write Bullets That Hit More Than One LBIT Dimension
 
-The LBIT framework used everywhere else on this wiki applies just as well to a resume bullet as it does to a development plan. The trap most undergrad engineers fall into — over-indexing on Technical because it's the dimension that feels most like "engineering" — shows up on resumes too: a bullet that only describes what you built, with no value and no collaboration, is a Technical-only bullet, and it leaves the other three dimensions for the interviewer to dig out of you one probing question at a time.
+The [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework used everywhere else on this wiki applies just as well to a resume bullet as it does to a development plan. The trap most undergrad engineers fall into — over-indexing on Technical because it's the dimension that feels most like "engineering" — shows up on resumes too: a bullet that only describes what you built, with no value and no collaboration, is a Technical-only bullet, and it leaves the other three dimensions for the interviewer to dig out of you one probing question at a time.
 
 A simple formula for turning a Technical-only bullet into one that carries more weight:
 
@@ -22,7 +22,7 @@ something closer to:
 
 > Built a program that automated a manual, error-prone daily process, freeing up an estimated 5 hours/week for higher-priority work and eliminating recurring data-entry mistakes; partnered with IT to deploy it company-wide and wrote the training material used to onboard the next person into the role.
 
-Same underlying work, but now the bullet is doing Technical, Business, and Interpersonal signaling in two sentences — and Leadership tends to come through implicitly in how you frame ownership of the effort ("built," "partnered," "wrote," not "helped with" or "was involved in").
+Same underlying work, but now one bullet is doing Technical, Business, and Interpersonal signaling — and Leadership tends to come through implicitly in how you frame ownership of the effort ("built," "partnered," "wrote," not "helped with" or "was involved in").
 
 You don't need to force all four dimensions into every single bullet — that gets exhausting to read and starts to sound the same. But across your resume as a whole, make sure the reader isn't left with an all-Technical picture of you.
 
