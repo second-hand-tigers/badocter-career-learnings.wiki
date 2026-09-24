@@ -1,4 +1,4 @@
-_[← The Renaissance Engineer](./The-Renaissance-Engineer)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [The Renaissance Engineer](./The-Renaissance-Engineer)_
 
 # Setting and Accomplishing Development Goals
 
@@ -50,13 +50,13 @@ A few rules of thumb for turning this into an actual plan rather than a list of 
 - **Find a mentor who's strong in each competency you're developing.** You can't teach yourself something you don't know you don't know — this is exactly the blind-spot problem raised in [Technical Career Stages](./Technical-Career-Stages).
   - Early in your career, that mentor may be assigned by management to onboard and train you. As you move into later stages, it's on you to be proactive — learn who actually knows their stuff and take the initiative to reach out to them.
 - **Discuss your plan with your mentor and supervisor regularly**, not just once at the start of the cycle. Their outside view is what surfaces the blind spots your own self-assessment will miss.
-  - If the tactical plan changes due to change in business priorities, revisit the development plan with them to close any gaps the dropped tactical plan item was contingent on.  The fix could be a replacement task that addresses the same development need, or there may be a shift to developing a different need on that LBIT dimension
+  - If the tactical plan changes due to change in business priorities, revisit the development plan with them to close any gaps the dropped tactical plan item was contingent on. The fix could be a replacement task that addresses the same development need, or there may be a shift to developing a different need on that LBIT dimension.
 
 See [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) for more on finding and working with mentors as your own stage in a career progresses.
 
 ---
 
-_Sources: ["Engineering Career Development and Fostering a Mentoring Culture,"(Video on Vimeo)](https://vimeo.com/529727455?&login=true), Keynote Address, American Institute of Chemical Engineers (AIChE) Southwest Student Regional Conference Keynote Address, 2021_
+_Source: ["Engineering Career Development and Fostering a Mentoring Culture"](https://vimeo.com/529727455) (video), keynote address, American Institute of Chemical Engineers (AIChE) Southwest Student Regional Conference, 2021_
 
 _Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
 
