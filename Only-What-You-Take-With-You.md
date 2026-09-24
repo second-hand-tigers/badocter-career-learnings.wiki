@@ -1,8 +1,6 @@
-_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_<br>
-_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
-_[← badocter-career-learnings repo](../)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
-## Only What You Take With You
+# Only What You Take With You
 
 ### Star Wars: The Empire Strikes Back, film, 1980
 
@@ -29,9 +27,7 @@ The instinct when something goes wrong is to go looking for the enemy — the ma
 
 ### Related notable quotes from other sources
 * ["Know thyself" (Γνῶθι σεαυτόν, Gnōthi seauton)](https://en.wikipedia.org/wiki/Know_thyself) — ancient Greek saying inscribed at the Temple of Apollo at Delphi, over 2,500 years old and traditionally credited to no single author.
-* [Sun Tzu, The Art of War](https://archive.org/stream/TheArtOfWarBySunTzu/ArtOfWar_djvu.txt) — CHAPTER 4.18 ATTACK BY STRATAGEM: 
-If you know the enemy and know yourself, you need not fear the result of a hundred battles. If you know yourself but not the 
-enemy, for every victory gained you will also suffer a defeat. 
+* [Sun Tzu, *The Art of War*](https://archive.org/stream/TheArtOfWarBySunTzu/ArtOfWar_djvu.txt), Ch. 3 "Attack by Stratagem," v. 18 — "If you know the enemy and know yourself, you need not fear the result of a hundred battles. If you know yourself but not the enemy, for every victory gained you will also suffer a defeat." 
 * [Shakespeare, Hamlet Act 1, Scene 3](https://shakespeare.mit.edu/hamlet/full.html) (Polonius to Laertes) — "This above all: to thine own self be true, and it must follow, as the night the day, thou canst not then be false to any man." Self-knowledge as the foundation for honest dealing with others.
 * [Stephen Covey, The 7 Habits of Highly Effective People — Habit 5](https://www.franklincovey.com/courses/the-7-habits/habit-5/), "Seek first to understand, then to be understood," built on self-awareness as one of the four human endowments Covey treats as foundational to the whole framework.
 
@@ -41,10 +37,16 @@ enemy, for every victory gained you will also suffer a defeat.
 - Myers, Isabel Briggs; McCaulley, Mary H.; Quenk, Naomi L.; Hammer, Allen L. *MBTI Manual: A Guide to the Development and Use of the Myers-Briggs Type Indicator*, 3rd ed. Consulting Psychologists Press, 1998.
   - The Myers–Briggs Type Indicator (MBTI) Manual is a serious reference text — not a pop-psychology paperback.  420 pages covering the topic in depth; it's the official technical/psychometric manual behind the instrument
 
+---
+
 ### References
 
 - [https://en.wikipedia.org/wiki/The_Empire_Strikes_Back](https://en.wikipedia.org/wiki/The_Empire_Strikes_Back)
 
 ---
 
-**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
+_Related: [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_
+
+---
+
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.  Film and television dialogue quoted for commentary remains the property of its rights holders and is not covered by this license.
