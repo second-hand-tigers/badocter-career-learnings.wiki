@@ -1,4 +1,4 @@
-_[← The Renaissance Engineer](./The-Renaissance-Engineer)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [The Renaissance Engineer](./The-Renaissance-Engineer)_
 
 # Technical Career Stages
 
@@ -27,7 +27,7 @@ There's a well-known fictional illustration of exactly this failure mode — see
 
 ## Relocations as a Plateau-Breaker
 
-Changing location is one of the more effective ways to break out of a plateau: it resets other people's first impressions of you, grows your network, and tags you as someone with regional/global reach rather than a single-site reputation. There's a fictional character who illustrates the "resetting first impressions" effect particularly well — again, see [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan).
+Changing location is one of the more effective ways to break out of a plateau: it resets other people's first impressions of you, grows your network, and tags you as someone with regional/global reach rather than a single-site reputation. There's a fictional character who illustrates the "resetting first impressions" effect particularly well — see [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan).
 
 ## Central Engineering vs. Manufacturing Assignments
 
@@ -40,7 +40,7 @@ Both environments develop you, but along different lines:
 | Selling technology | Buying technology |
 | More business travel (life-balance trade-off) | Less business travel (life-balance trade-off) |
 | Mid-level expert gets regional/global line of sight, can leverage knowledge across multiple sites earlier in career | Mid-level expert can be a big fish in a small pond, leading local site initiatives earlier in career |
-| — | More access to "the car" (i.e., closer to the plant, closer to operations reality) |
+| — | Closer to the plant, closer to operations reality) |
 
 The four development dimensions behind these comparisons — **L**eadership, **B**usiness, **I**nterpersonal, **T**echnical — are the same four used to plan development goals; see [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) for how to actually plan around them.
 
@@ -48,7 +48,7 @@ Rather than picking one track, consider taking assignments in both over a career
 
 ## Stage 3 and 4, Applied as a Volunteer
 
-Second Hand Tigers is a volunteer initiative I started, not an employment relationship — but the stage model doesn't require a paycheck to apply, and this initiative is a live blend of Stage 3 and Stage 4 at once.
+Second-Hand Tigers is a volunteer initiative I started, not an employment relationship — but the stage model doesn't require a paycheck to apply, and this initiative is a live blend of Stage 3 and Stage 4 at once.
 
 Developing soft-skill and career-development material for university students and early-career engineers is Stage 3 Expert-level work — mentoring, scaled to a classroom instead of a direct-report team, and only credible because it draws on the same broad technical and business expertise built up across the roles before it.
 
@@ -59,7 +59,7 @@ It's also worth being explicit about something the four-stage table doesn't say 
 See [Who is Dr. Docter?](./Who-is-Dr-Docter) for background on the expertise this work draws on, and [Career Timeline](./Career-Timeline) for the full year-by-year path that led here.
 
 ---
-_Sources: ["Engineering Career Development and Fostering a Mentoring Culture,"(Video on Vimeo)](https://vimeo.com/529727455?&login=true), Keynote Address, American Institute of Chemical Engineers (AIChE) Southwest Student Regional Conference Keynote Address, 2021_
+_Source: ["Engineering Career Development and Fostering a Mentoring Culture"](https://vimeo.com/529727455) (video), keynote address, American Institute of Chemical Engineers (AIChE) Southwest Student Regional Conference, 2021_
 
 _Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) · [Career Timeline](./Career-Timeline)_
 
