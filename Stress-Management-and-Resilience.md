@@ -1,4 +1,4 @@
-_[← Above the Line](./Work-Life-Balance)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [Above the Line](./Work-Life-Balance)_
 
 # Stress Management & Resilience
 
@@ -8,7 +8,7 @@ Resilience doesn't get talked about as a career skill nearly as often as it shou
 
 During my first co-op job in 1990 — the [Quantum Chemical assignment](./Career-Timeline) that shows up early on the Career Timeline — I collapsed at work from an anxiety attack. My boss told me, not gently, that I needed to calm down or I was going to have a heart attack before I turned 30.
 
-That got my attention, but it didn't fix anything by itself. It took real coaching and a lot of practice before I landed on coping strategies that actually worked for me. I haven't had a health issue related to it since I finished grad school in 1998. That doesn't mean the tendency went away — I still feel the pull toward the dark side of it sometimes. What changed is that I now have real discipline around actually using the strategies that keep it in balance, instead of white-knuckling through and hoping. (Somewhere in the source deck for this page there's a photo of a novelty bracelet that supposedly converts stress into electricity. I'll believe it works the day it charges my phone.)
+That got my attention, but it didn't fix anything by itself. It took real coaching and a lot of practice before I landed on coping strategies that actually worked for me. I haven't had a health issue related to it since I finished grad school in 1998. That doesn't mean the tendency went away — I still feel the pull toward the dark side of it sometimes. What changed is that I now have real discipline around actually using the strategies that keep it in balance, instead of white-knuckling through and hoping.
 
 ## Exercise and Meditation
 
@@ -54,4 +54,4 @@ _Related: [Above the Line](./Work-Life-Balance) · [FTE and Work Resourcing](./F
 
 ---
 
-**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.  Meme images and other third-party images are the property of their respective owners and are not covered by this license.
