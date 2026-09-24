@@ -1,10 +1,10 @@
-_[← Workplace Communication](./Workplace-Communication)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [Workplace Communication](./Workplace-Communication)_
 
 # Bottom Line Up Front
 
 [Presentations and Public Speaking](./Presentations-and-Public-Speaking) uses this structure to hit every stakeholder's motivation twice — once going in, once coming out. Here's the fuller version: where BLUF comes from, why it's more than a mnemonic, and how it turns into an actual slide deck.
 
-There's an old military maxim regarding effective presentation and communication, and it holds up: tell them what you're going to tell them, tell them, then tell them what you told them. The "Bottom Line Up Front" (BLUF) slide is the first telling, the stakeholder sections are the second, and the closing summary slide — in the same BLUF format — is the third. That repetition isn't padding; it's what actually makes the message land and stick, rather than wash over the room once and disappear.
+There's an old maxim about effective presentation, often associated with military instruction: tell them what you're going to tell them, tell them, then tell them what you told them. The "Bottom Line Up Front" (BLUF) slide is the first telling, the stakeholder sections are the second, and the closing summary slide — in the same BLUF format — is the third. That repetition isn't padding; it's what actually makes the message land and stick, rather than wash over the room once and disappear.
 
 BLUF isn't just a habit borrowed loosely from "how the military does things" — it's a formally codified writing standard. U.S. Army Regulation 25-50, which governs how Army correspondence gets written, requires putting the main point at the beginning of a document ("bottom line up front") and using the active voice, explicitly breaking from the older convention of building up to a conclusion at the end. It's been reinforced from the top down since: a 2017 memo from then-Secretary of Defense Jim Mattis on responding to Congress told staff to "give members of Congress the Bottom Line Up Front; be direct and to the point using clear, concise, and straightforward language."
 
@@ -12,12 +12,12 @@ That's the same pattern traced on [Presentations and Public Speaking](./Presenta
 
 ## BLUF Example
 
-  - Project successful and delivered 100 MM$/yr *(Business/Results)*
+  - Project successful and delivered $100MM/yr *(Business/Results)*
   - Incorporates new approach "Y" for the first time in the company, extending our competitive edge *(Technical/Analytical and Results)*
   - Factory Acceptance Test (FAT) completed and flawlessly commissioned *(Technical/Operational and Business/Results)*
   - Learning "Z" shared with teams at other locations, and we've been asked to provide a peer assist at the next site to deploy it *(Interpersonal)*
 
-All of the details should be documented in the body of the document that follows the BLUF, whether that document be an email, MS Word document, PowerPoint Slide Deck, or anything else.  An effective BLUF helps the recipient screen the message, learn at a high level what is done or is needed, and whether they need to invest the time to read further.  Don't make a reader sift through 20 pages to find those 4 key messages.
+All of the details should be documented in the body of the document that follows the BLUF, whether that document be an email, Microsoft Word document, PowerPoint slide deck, or anything else.  An effective BLUF helps the recipient screen the message, learn at a high level what is done or is needed, and whether they need to invest the time to read further.  Don't make a reader sift through 20 pages to find those 4 key messages.
 
 ---
 
