@@ -31,7 +31,7 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 - Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans, one of whom took my position as I moved to my next assignment in central engineering.
 - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention in RTO projects and sustainment at Beaumont, with the GitHub approach being adopted as company standard for managing the global RTO fleet the following year.
 
-*ExxonMobil — Process Control Engineer Group Lead* (2017–2020)
+*ExxonMobil — Process Control Application Engineering Group Lead* (2017–2020)
 - First-line supervisory role: led Individual Development Planning for the group and served as Management of Change reviewer/approver — process-safety-adjacent governance work, reviewing whether proposed control changes were actually safe to make before they went live.
 - Mentored the next generation of Group Leads in people development, risk management, recruiting, and leadership skill sets as well as many others through the same shadow-to-solo progression.
 - Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing a practice that had previously depended on who happened to be mentoring whom.
@@ -79,7 +79,7 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 - Led new RTO project deployment and closed-loop commissioning.
 - Served as technical and professional development mentor and Individual Development Plan coach/reviewer for site engineers.
 
-*ExxonMobil — Process Control Engineer Group Lead* | Apr 2017 – Aug 2020 | Beaumont Refinery, TX
+*ExxonMobil — Process Control Application Engineering Group Lead* | Apr 2017 – Aug 2020 | Beaumont Refinery, TX
 - First-line supervisory (management-ladder) role: led Individual Development Planning for the group and served as Process Control Management of Change reviewer/approver — process-safety-adjacent governance, reviewing whether proposed control changes were safe to implement before they went live.
 - Led the site's RTO/DMC element (prioritization, resourcing, delivery, stewardship) and served as Utilities Engineering Lead.
 - Took the corporate interviewer-training course and shadowed a senior Principal Engineer before running interviews solo.
