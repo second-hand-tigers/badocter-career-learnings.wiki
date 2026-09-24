@@ -1,4 +1,4 @@
-_[← The Renaissance Engineer](./The-Renaissance-Engineer)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [The Renaissance Engineer](./The-Renaissance-Engineer)_
 
 # Mentoring Integration with Stage Development
 
@@ -23,7 +23,7 @@ A few things stand out once it's laid out this way instead of lived one year at 
 
 - **AC2 is a two-decade throughline**, not a single mentoring event. They show up in my grad-school research, my first RTO deployment team, a regional network role, a training assignment, and eventually as a co-mentor when I was onboarding new engineers myself. That's exactly what [Building Your Own Mentor Network](#building-your-own-mentor-network) below means by identifying who actually knows their stuff and collaborating with them across your whole career, not just for one assignment.
 - **Mentoring relationships aren't fixed roles.** GT mentored me on DMC plant testing at Fawley; a few years later, GT is the new RTO engineer I trained up. The direction reverses as both people's careers move.
-- **The Lamar guest lecture shows up on this table years before Second Hand Tigers existed as an idea.** The seed for the volunteer work described in [Technical Career Stages](./Technical-Career-Stages#stage-3-and-4-applied-as-a-volunteer) was planted during the Beaumont years, not invented at retirement.
+- **The Lamar guest lecture shows up on this table years before Second-Hand Tigers existed as an idea.** The seed for the volunteer work described in [Technical Career Stages](./Technical-Career-Stages#stage-3-and-4-applied-as-a-volunteer) was planted during the Beaumont years, not invented at retirement.
 
 ## Where You Sit on the Stage Model Changes What Mentoring Looks Like
 
