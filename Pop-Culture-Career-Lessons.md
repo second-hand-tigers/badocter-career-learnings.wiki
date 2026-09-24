@@ -1,8 +1,10 @@
-_[← Wiki Home](./Home)_<br>
-_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
-_[← badocter-career-learnings repo](../)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/)_
 
-| | Links to Pop Culture Career/Life Lessons | Connects To |
+# Pop Culture Career Lessons
+
+Several films and shows, each used to make one career or life lesson stick. Every lesson links back to the core pages it reinforces.
+
+| Film / Show | Links to Pop Culture Career/Life Lessons | Connects To |
 |:---|:---|:---|
 | Secondhand Lions | [The Rest of the Speech](./The-Rest-of-the-Speech) | Mentoring Integration with Stage Development |
 | Star Trek: Enterprise | [Challenge Your Preconceptions or They Will Challenge You](./Challenge-Your-Preconceptions-or-They-Will-Challenge-You) | Who is Dr. Docter?, Technical Career Stages |
