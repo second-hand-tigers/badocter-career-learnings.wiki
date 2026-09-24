@@ -26,4 +26,8 @@ That's the piece of my own career I'm proudest of by this measure: redefining Ap
 
 ---
 
+_Related: [Technical Career Stages](./Technical-Career-Stages) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_
+
+---
+
 **License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.  Film and television dialogue quoted for commentary remains the property of its rights holders and is not covered by this license.
