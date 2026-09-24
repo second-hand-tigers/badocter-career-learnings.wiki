@@ -8,7 +8,7 @@ Housekeeping note before you read these: The dollar figures and headcounts marke
 
 ## The Condensed Version — What I'd Actually Submit
 
-This is the version I'd coach a student to write, applied to my own career as the extreme test case: 27 years and nine positions compressed to one page. If the trimming principle from the [LinkedIn length discussion](./LinkedIn) holds up at this scale — recent and relevant roles get the full narrative treatment, everything else earns exactly the line it deserves and no more — it should hold up for anyone with a shorter career too.
+This is the version I'd coach a student to write, applied to my own career as the extreme test case: 27 years and nine positions compressed to one page. If the trimming principle holds up at this scale — recent and relevant roles get the full narrative treatment, everything else earns exactly the line it deserves and no more — it should hold up for anyone with a shorter career too.
 
 ---
 
