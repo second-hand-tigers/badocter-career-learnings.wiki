@@ -40,7 +40,7 @@ Both environments develop you, but along different lines:
 | Selling technology | Buying technology |
 | More business travel (life-balance trade-off) | Less business travel (life-balance trade-off) |
 | Mid-level expert gets regional/global line of sight, can leverage knowledge across multiple sites earlier in career | Mid-level expert can be a big fish in a small pond, leading local site initiatives earlier in career |
-| — | Closer to the plant, closer to operations reality) |
+| — | Closer to the plant, closer to operations reality |
 
 The four development dimensions behind these comparisons — **L**eadership, **B**usiness, **I**nterpersonal, **T**echnical — are the same four used to plan development goals; see [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) for how to actually plan around them.
 
