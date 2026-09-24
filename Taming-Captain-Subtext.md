@@ -1,8 +1,8 @@
-_[← Workplace Communication](./Workplace-Communication)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [Workplace Communication](./Workplace-Communication)_
 
 # Taming Captain Subtext
 
-"Captain Subtext" may not have the notoriety of Professor Moriarity, but he/she does work to undermine all of your written intentions and a fair number of your verbal ones.  A "Subtext Event" is a familiar failure mode in written communication: the reader's mind doesn't just parse your words, it *predicts* your intent — and fills any gap you leave with a story. Subtext is what the recipient reads between the lines.  Ambiguous tone is an invitation for the reader to auto-complete what you were "really" thinking, and different readers (or the same reader in a different mood, or one already primed by a rough prior exchange) will complete it differently, often toward the least charitable plausible reading.  A bad subtext read by the recipient can quickly spiral into a Chernobyl level chain reaction when they respond negatively by email and you compound the problem by inserting more negative subtext of your own on your next reply and so forth.
+"Captain Subtext" may not have the notoriety of Professor Moriarty., but he/she does work to undermine all of your written intentions and a fair number of your verbal ones.  A "Subtext Event" is a familiar failure mode in written communication: the reader's mind doesn't just parse your words, it *predicts* your intent — and fills any gap you leave with a story. Subtext is what the recipient reads between the lines.  Ambiguous tone is an invitation for the reader to auto-complete what you were "really" thinking, and different readers (or the same reader in a different mood, or one already primed by a rough prior exchange) will complete it differently, often toward the least charitable plausible reading.  A bad subtext read by the recipient can quickly spiral into a Chernobyl-level chain reaction when they respond negatively by email and you compound the problem by inserting more negative subtext of your own on your next reply and so forth.
 
 This isn't just a hunch — people are reliably overconfident that their intended tone comes through in plain text. In person or on a call, tone of voice and facial expression carry disambiguating signal that text strips out entirely, and a misread can be caught and repaired in real time ("wait, that came out wrong"). Written channels have no such repair loop: the reader forms a reaction, and often acts on it, before the writer even knows there was a misread.
 
@@ -12,7 +12,7 @@ This isn't just a hunch — people are reliably overconfident that their intende
 
 **Pass 1 — Content.** Does this say what I actually mean, factually and logically? (Ordinary editing — not the focus of this page.)
 
-**Pass 2 — Adversarial tone.** Reread every sentence as the most defensive, most skeptical plausible version of the recipient would read it. For each sentence, ask:
+**Pass 2 — Adversarial tone.** Reread every sentence the way the most defensive, most skeptical plausible version of the recipient would read it. For each sentence, ask:
 
 - Does any word here carry a standard definition with a negative connotation — even if I meant a different, innocent sense of it?
 - Could this phrase be read as comparing, one-upping, or minimizing what the other person said?
@@ -33,7 +33,7 @@ The practical version: if you walked up to someone in person to ask a favor and 
 
 ## Worked example
 
-An invitation was sent to ask for collaboration on a project, and the invitee replied that the work was something they'd like to be a part of, but that they were already too stretched across other commitments. The goal for my followup reply: show empathy and foster possible future collaboration -- said with an intended positive and supportive tone
+An invitation was sent to ask for collaboration on a project, and the invitee replied that the work was something they'd like to be a part of, but that they were already too stretched across other commitments. The goal for my follow-up reply: show empathy and foster possible future collaboration -- said with an intended positive and supportive tone.
 
 Each revision pass caught one specific exploitable phrase:
 
@@ -60,7 +60,7 @@ Text-based channels make this harder than it needs to be — no tone of voice, n
 
 ## Takeaway
 
-Taming Captain Subtext is a discipline, not a one-time check: role-play the most annoyed plausible reader, dissect sentence by sentence, and stay alert to any word carrying a negative-connotation reading you didn't intend. Do it before you hit send — after send, the best you can do is manage a reaction, not prevent one.  If you inadvertently initiate a subtext chain reaction, DON'T HIT THE SEND BUTTON AGAIN.  Call them on the phone or stop by their desk and work it out in a way that facilitates all the tone, visual cues, and body language tools to restore civility.  You can still run into subtext problems in a verbal exchange, ie., what is said vs what is meant, but there are fewer of them than in written form.
+Taming Captain Subtext is a discipline, not a one-time check: role-play the most annoyed plausible reader, dissect sentence by sentence, and stay alert to any word carrying a negative-connotation reading you didn't intend. Do it before you hit send — after send, the best you can do is manage a reaction, not prevent one.  If you inadvertently initiate a subtext chain reaction, DON'T HIT THE SEND BUTTON AGAIN.  Call them on the phone or stop by their desk and work it out in a way that facilitates all the tone, visual cues, and body language tools to restore civility.  You can still run into subtext problems in a verbal exchange, i.e., what is said vs what is meant, but there are fewer of them than in written form.
 
 **Further reading:**
 - Daniel Kahneman, *Thinking, Fast and Slow* (2011), Chapter 11, "Anchors"
@@ -69,7 +69,7 @@ Taming Captain Subtext is a discipline, not a one-time check: role-play the most
 
 ---
 
-_Related: [Communication & Marketing](./Communication-and-Marketing)
+_Related: [Workplace Communication](./Workplace-Communication) · [Emails Escalate Disputes](./Emails-Escalate-Disputes) · [Communication & Marketing](./Communication-and-Marketing)_
 
 ---
 
