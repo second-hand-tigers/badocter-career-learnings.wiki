@@ -26,10 +26,6 @@ The same instinct applies outside of engineering too. I grew up in the Greater C
 - Then I moved to Northern Virginia, and the warning was to look out for the riots. The reality was there were multiple groups of protesters every day in DC, and it was peaceful — and I never even saw them because I worked near the beltway.
 - Then I moved to Belgium, and some relatives warned me about Europeans hating all Americans. I never saw that.
 - By the time I moved to the UK, everyone was on the same page: that people are basically good everywhere, and that we are greater when we get past the stereotypes and face society's challenges together.
-
-### Notes of a true fan:
-
-_"These Are the Voyages...," frames the founding of the Federation history as a holodeck program run by Riker and Troi two centuries later, a choice most of the cast, including Jonathan Frakes, has publicly said they regret. The tie-in novel, "The Good That Men Do" (2007, by Andy Mangels and Michael A. Martin), did a much better job of carrying the story arc forward, followed by "Kobayashi Maru" (Mangels and Martin), Romulan War duology by Michael A. Martin — "Beneath the Raptor's Wing" followed with the Federation charter being signed in "To Brave the Storm"_
   
 ---
 
@@ -37,7 +33,6 @@ _"These Are the Voyages...," frames the founding of the Federation history as a 
 - [https://memory-alpha.fandom.com/wiki/Strange_New_World_(episode)](https://memory-alpha.fandom.com/wiki/Strange_New_World_(episode))
 - [https://memory-alpha.fandom.com/wiki/Terra_Prime_(episode)](https://memory-alpha.fandom.com/wiki/Terra_Prime_(episode))
 - [https://memory-alpha.fandom.com/wiki/These_Are_The_Voyages..._(episode)](https://memory-alpha.fandom.com/wiki/These_Are_The_Voyages..._(episode))
-- [https://www.slashfilm.com/1352881/jonathan-frakes-regrets-infamous-star-trek-enterprise-finale/](https://www.slashfilm.com/1352881/jonathan-frakes-regrets-infamous-star-trek-enterprise-finale/)
 
 ---
 
