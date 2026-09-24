@@ -1,8 +1,8 @@
-_[← Workplace Communication](./Workplace-Communication)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [Workplace Communication](./Workplace-Communication)_
 
 # A World Without Email
 
-*The deck below is embedded because this page can only argue the case; it can't show you the screens. Task boards, cards, the wiki hierarchy — seeing an actual example of one beats a paragraph describing one every time. Read the page for the "why," flip through the deck for the "what it actually looks like."*
+*The deck is linked below because this page can only argue the case; it can't show you the screens. Task boards, cards, the wiki hierarchy — seeing an actual example of one beats a paragraph describing one every time. Read the page for the "why," flip through the deck for the "what it actually looks like."*
 
 > [A World Without Email.pptx](https://github.com/user-attachments/files/32463151/A.World.Without.Email.pptx)
 
@@ -10,13 +10,13 @@ _[← Workplace Communication](./Workplace-Communication)_
 
 ## The Book This Page Is Named After
 
-Cal Newport's *A World Without Email* (Portfolio/Penguin, 2021) argues that email is being asked to do jobs it was never designed for, and doing them badly as a result — not that electronic communication itself is the problem. His central complaint splits into three:
+Cal Newport's *A World Without Email* (Portfolio/Penguin, 2021) argues that email is being asked to do jobs it was never designed for, and doing them badly as a result — not that electronic communication itself is the problem. The way I break his argument down:
 
 - **Team collaboration** — email threads over multiple days get buried and split; a new collaborator can't easily see the whole conversation, in order, without being forwarded a stack of old messages.
 - **Team workflow planning and coordination** — email gives you a personal task list, at best. It has nothing for the team's.  It does not provide a framework to prioritize and drive the important initiatives to closure.  In a pile of 1000 emails a month that were all important to their senders, nothing can stand out past a day or two.
-- **Knowledge retention** — most corporate retention policies purge email older than a year, for legal-exposure reasons that have nothing to do with whether the content still matters.  Even if email is not purged, the knowledge it contains is buried under a mountain of ever accumulating day-to-day communications
+- **Knowledge retention** — most corporate retention policies purge email older than a year, for legal-exposure reasons that have nothing to do with whether the content still matters.  Even if email is not purged, the knowledge it contains is buried under a mountain of ever accumulating day-to-day communications.
 
-Newport's fix is purpose-built tools, not less communication. GitHub is the exemplar I use here because it's what I actually use — for [Second Hand Tigers](./Home) and the last 4 years of ExxonMobil RTO sustainment and projects that I did before it — but the argument is about the class of tool, not the brand.
+Newport's fix is purpose-built tools, not less communication. GitHub is the exemplar I use here because it's what I actually use — for [Second-Hand Tigers](https://second-hand-tigers.github.io/) and the last 4 years of ExxonMobil RTO sustainment and projects that I did before it — but the argument is about the class of tool, not the brand.
 
 ## Cards Hold What Excel and Email Can't
 
