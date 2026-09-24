@@ -1,8 +1,6 @@
-_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_<br>
-_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
-_[← badocter-career-learnings repo](../)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
-## The Failed Expert
+# The Failed Expert
 
 ### Jurassic Park, film, 1993
 
@@ -18,10 +16,16 @@ Every one of Nedry's failures maps directly onto the checklist on [Technical Car
 
 I've watched a milder, non-criminal version of this pattern play out more than once in real careers: someone becomes the only person who can run a critical system, gets comfortable being indispensable, and never quite gets around to documenting the system or training a backup — sometimes because they're genuinely too busy, sometimes because being irreplaceable feels safer than it should. [Stress Management & Resilience](./Stress-Management-and-Resilience#downtime) already makes the point from the other direction: if nobody can cover your role while you're on vacation, that's a succession-plan vulnerability, not a compliment. Nedry is what that vulnerability looks like when someone actually decides to exploit it, rather than just neglects to fix it. The everyday version doesn't involve theft or sabotage — it just involves a team that quietly can't function the day the one person who understood the system leaves, retires, or moves on, which is exactly the outcome mentoring and succession planning exist to prevent (see [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)).
 
+---
+
 ### References
 
 - https://en.wikipedia.org/wiki/Jurassic_Park_(film)
 
 ---
 
-**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
+_Related: [Technical Career Stages](./Technical-Career-Stages) · [Stress Management & Resilience](./Stress-Management-and-Resilience) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_
+
+---
+
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.  Film and television dialogue quoted for commentary remains the property of its rights holders and is not covered by this license.
