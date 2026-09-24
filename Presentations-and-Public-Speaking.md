@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Presentations and Public Speaking
 
-By the time I retired I'd presented to audiences ranging from fewer than a dozen people to several hundred, from newhire to senior vice presidents of the corporation, and years of guest lecturing appearances at Lamar University (see [Like Tears in Rain](./Like-Tears-in-Rain)). I did not start out as an effective public speaker. It's a skill, built the same way any other one on this wiki gets built — deliberately, and mostly by doing it badly first followed by consistent practice - it was not something that I was born with, but had to hone over years.
+By the time I retired I'd presented to audiences ranging from fewer than a dozen people to several hundred, from new hires to senior vice presidents, on top of years of guest lecturing appearances at Lamar University. I did not start out as an effective public speaker. It's a skill, built the same way any other one on this wiki gets built — deliberately, by doing it badly first and then practicing consistently.
 
 ## Even a Bullet Point Was Once an Innovation
 
