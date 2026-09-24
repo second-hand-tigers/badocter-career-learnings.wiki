@@ -1,4 +1,4 @@
-_[← The Job Hunt](./Job-Hunt)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [The Job Hunt](./Job-Hunt)_
 
 # LinkedIn
 
@@ -16,17 +16,17 @@ Every student should have a LinkedIn profile set up before they need one, not th
 
 Talk is easy; here's what the LBIT rule above actually looks like applied to a real entry, not a hypothetical one. This is one of my own ExxonMobil positions, exactly as it read on my profile before I did anything to it:
 
-> **Principal Process Control Engineer** | Jan 2023 – Aug 2025 | Beaumont, Texas
-> Beaumont Complex RTO/DMC fleet value capture and improvement lead
-> Optimization technology and work process innovation and implementation
-> Mentoring, people development, succession planning
+> **Principal Process Control Engineer** | Jan 2023 – Aug 2025 | Beaumont, Texas<br>
+> Beaumont Complex RTO/DMC fleet value capture and improvement lead<br>
+> Optimization technology and work process innovation and implementation<br>
+> Mentoring, people development, succession planning<br>
 > Strategic and tactical asset support & resourcing
 
 That's a duty list — it tells a reader what I was responsible for, not what happened because of it. No outcomes, no numbers, and RTO/DMC means nothing to anyone outside the company. Here's the same role rewritten as LBIT-narrative bullets:
 
 > **Principal Process Control Engineer** | Jan 2023 – Aug 2025 | Beaumont, Texas
 > - Led fleet-wide value capture and improvement across the Beaumont Complex's real-time optimization (RTO) and Dynamic Matrix Control (DMC) portfolio, with the team contributing to a sustained fleet value capture exceeding $100MM/yr. *(Business, Leadership, Technical)*
-> - Directed the innovation and rollout of new optimization technology and work processes across the site, institutionalizing it as the site standard. *(Technical, Leadership)*
+> - Directed the innovation and rollout of new optimization technology and work processes across the site, institutionalizing them as the site standard. *(Technical, Leadership)*
 > - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention across RTO projects and sustainment at Beaumont — the approach was adopted as the company standard for managing the global RTO fleet the following year. *(Technical, Leadership)*
 > - Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans — one of whom took over this role directly as I moved to my next assignment in central engineering. *(Interpersonal, Leadership)*
 > - Balanced strategic and tactical resourcing across the asset base, prioritizing across [X] concurrent units and projects. *(Business, Leadership)*
