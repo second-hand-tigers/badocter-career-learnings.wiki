@@ -133,7 +133,7 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 
 ## What This Comparison Is Really Testing
 
-The full version above is close to transcription — take what's already documented on [Career Timeline](./Career-Timeline) and turn duty statements into outcome statements, role by role. The condensed version is a different kind of test: it forces a judgment call on every remaining line — does this role still matter to the reader in front of me, or does it stay because it's part of the story I'd tell about my own career? Florham Park was two real years, and it's one sentence above. That's not those two years being undervalued — it's holding my own career to the same standard I've spent two decades applying to candidates' resumes: what does the *reader* need, not what do *I* want them to know.
+The full version above is close to transcription — take what's already documented on [Career Timeline](./Career-Timeline) and turn duty statements into outcome statements, role by role. The condensed version is a different kind of test: it forces a judgment call on every remaining line — does this role still matter to the reader in front of me, or does it stay because it's part of the story I'd tell about my own career? Florham Park was nearly two real years, and it's one sentence above. That's not those two years being undervalued — it's holding my own career to the same standard I've spent two decades applying to candidates' resumes: what does the *reader* need, not what do *I* want them to know.
 
 ---
 
