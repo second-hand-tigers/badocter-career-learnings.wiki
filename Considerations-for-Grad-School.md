@@ -36,7 +36,7 @@ My own [Career Timeline](./Career-Timeline) is the counter-example: a PhD in a g
 
 ---
 
-_Related: [Communication & Marketing](./Communication-and-Marketing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Career Timeline](./Career-Timeline) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
+_Related: [Building Your Network](./Building-Your-Network) · [Communication & Marketing](./Communication-and-Marketing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Career Timeline](./Career-Timeline) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
 
 ---
 
