@@ -13,7 +13,7 @@ First impressions carry disproportionate weight, and the order you present infor
 - **Nat** — intelligent, industrious, impulsive, critical, stubborn, envious
 - **Pat** — envious, stubborn, critical, impulsive, industrious, intelligent
 
-Same six words, reversed order. Most people read Nat more favorably than Pat, purely because the positive traits came first — a version of the "halo effect." Structure your own messages so the strong points land first, and stay alert to when your own judgment is being shaped by someone else's halo effect rather than the facts. (Adapted from Solomon Asch's classic experiment, retold in Kahneman's _Thinking, Fast and Slow_) 
+Same six words, reversed order. Most people read Nat more favorably than Pat, purely because the positive traits came first — a version of the "halo effect." Structure your own messages so the strong points land first, and stay alert to when your own judgment is being shaped by someone else's halo effect rather than the facts. (Adapted from Solomon Asch's classic experiment, retold in Kahneman's _Thinking, Fast and Slow_.) 
 
 ## Reference Point Matters
 
