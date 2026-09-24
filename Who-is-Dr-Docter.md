@@ -52,12 +52,12 @@ Department Head) and a technical path that runs alongside it. Principal
 Engineer is the technical path's equivalent of Department Head — proof
 that staying technical doesn't mean topping out below management.
 
-- **Process Control Application Engineering Group Lead** (2017–2020) — first-line supervisory (FLS) role for the Beaumont Process Control group
-     - Individual Development Planning lead for the group
-     - Utilities Engineering lead
-     - Process Control Management of Change reviewer/approver
+- **Process Control Engineer Group Lead** (2017–2020)
+  - First-line supervisory role: led Individual Development Planning for the group and served as Management of Change reviewer/approver — process-safety-adjacent governance work, reviewing whether proposed control changes were actually safe to make before they went live.
+  - Mentored the next generation of Group Leads in people development, risk management, recruiting, and leadership skill sets as well as many others through the same shadow-to-solo progression.
+  - Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing a practice that had previously depended on who happened to be mentoring whom.
 
-- **Principal Process Control Engineer, Beaumont Area** (2023–2025) —
+- **Principal Process Control Engineer, Beaumont Area** (2023–2025)
   - Led fleet-wide value capture and improvement across the Beaumont Complex's real-time optimization (RTO) and Dynamic Matrix Control (DMC) portfolio, with the team contributing to a sustained fleet value capture exceeding $100MM/yr. *(Business, Leadership, Technical)*
   - Directed the innovation and rollout of new optimization technology and work processes across the site, institutionalizing them as the site standard. *(Technical, Leadership)*
   - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention across RTO projects and sustainment at Beaumont — the approach was adopted as the company standard for managing the global RTO fleet the following year. *(Technical, Leadership)*
