@@ -1,8 +1,8 @@
-_[← Wiki Home](./Home)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/)_
 
 # The Needs of the Many
 
-Spock's line cuts both ways once you're responsible for other people's careers, not just your own. Most days, the needs of the many — the team's capacity, its bench strength, its ability to function when you're not in the room — have to outweigh the needs of the few, or the one, including yourself. But neglect the individual too long in the name of the team, and the team quietly hollows out from the inside. Nothing below is new material: it's the pages already on this wiki, gathered here from the seat of the person accountable for someone else's growth and workload, not just their own.
+If you're responsible for other people's growth and workload, this page gathers the material already on this wiki from that point of view. Spock's line cuts both ways once you're in that seat. Most days, the needs of the many — the team's capacity, its bench strength, its ability to function when you're not in the room — have to outweigh the needs of the few, or the one, including yourself. But neglect the individual too long in the name of the team, and the team quietly hollows out from the inside. 
 
 ## Growing Your People
 
@@ -16,7 +16,7 @@ Spock's line cuts both ways once you're responsible for other people's careers, 
 
 | Page | Description |
 |---|---|
-| [FTE and Work Resourcing](./FTE-and-Work-Resourcing) | Defending a realistic team workload with real staffing-ratio math, instead of quietly asking people to cover the gap with evenings and weekends |
+| [Full Time Equivalent (FTE) and Work Resourcing](./FTE-and-Work-Resourcing) | Defending a realistic team workload with real staffing-ratio math, instead of quietly asking people to cover the gap with evenings and weekends |
 | [Above the Line](./Work-Life-Balance) | Personal resilience and workload, paired — worth knowing both to model it yourself and to recognize when someone on your team is over the line |
 
 ## Continuity
