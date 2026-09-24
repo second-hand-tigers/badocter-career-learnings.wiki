@@ -1,4 +1,4 @@
-_[← Resumes](./Resumes)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [The Job Hunt](./Job-Hunt) › [Resumes](./Resumes)_
 
 # My Resume — A Worked Example
 
@@ -121,7 +121,7 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 - Applied reduced-order dynamic modeling techniques from ongoing Ph.D. thesis research to one of Air Products' cryogenic air separation unit simulations, as one of the companies funding my Lehigh research.
 
 *Chemical Engineering Intern* | 1989–1993 | Quantum Chemical Corporation, Allen Research Center
-- Polyethylene catalysis research; pneumatic-to-Programmable Logic Control (PLC) system migration project, concurrent with undergraduate study at Cincinnati.
+- Polyethylene catalysis research; pneumatic-to-Programmable Logic Controller (PLC) system migration project, concurrent with undergraduate study at Cincinnati.
 
 **Selected Achievements** *(as part of teams, not individually)*
 - Patent: *Hydrocarbon Processing Analysis*, US 10,353,353 B2 (12 inventors)
