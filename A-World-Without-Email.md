@@ -43,7 +43,7 @@ Getting a team to actually adopt a new tool is its own project, not a footnote. 
 
 ## Getting Started (Job Aid)
 
-I won't be in a position to walk another organization's champion through this personally, so here's what I'd point them to instead — GitHub's own docs where a doc answers it cleanly, and two videos I've watched and vetted myself where a doc alone doesn't quite cover it:
+I won't be in a position to walk another organization's champion through this personally, so here's what I'd point them to instead — GitHub's own docs where a doc answers it cleanly, and three videos I've watched and vetted myself where a doc alone doesn't quite cover it:
 
 | Topic | Resource |
 |---|---|
