@@ -1,4 +1,4 @@
-_[← Wiki Home](./Home)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/)_
 
 # The Renaissance Engineer
 
@@ -9,7 +9,7 @@ _[← Wiki Home](./Home)_
 | [Technical Career Stages](./Technical-Career-Stages) | The Apprentice → Colleague → Expert → Sponsor model |
 | [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) | The Leadership, Business, Interpersonal, and Technical (LBIT) framework, and building a balanced development plan |
 | [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) | How mentoring evolves across a career, including the "Sliced Bread" case study |
-| [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) | The fuller version of that case study — how a mentored RTO tool became a 12-inventor, issued U.S. patent |
+| [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) | The fuller version of that case study — how a mentored Real Time Optimization(RTO) tool became a 12-inventor, issued U.S. patent |
 
 ---
 
