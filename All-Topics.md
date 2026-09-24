@@ -1,8 +1,8 @@
-_[← Wiki Home](./Home)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/)_
 
 # All Topics (A–Z)
 
-Every page on this wiki, in one alphabetical list, so you can jump straight to a topic without knowing which hub it lives under first. "The" is ignored for sorting (*The Job Hunt* sorts under **J**), the way a card catalog would.
+Every page on this wiki, in one alphabetical list, so you can jump straight to a topic without knowing which hub it lives under first. Leading articles ("The", "A") are ignored for sorting (The Job Hunt sorts under J, A World Without Email under W), the way a card catalog would.
 
 | Topic | Lives Under |
 |---|---|
@@ -16,7 +16,7 @@ Every page on this wiki, in one alphabetical list, so you can jump straight to a
 | [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) | Pop Culture Career Lessons |
 | [Emails Escalate Disputes](./Emails-Escalate-Disputes) | Workplace Communication |
 | [The Failed Expert](./The-Failed-Expert) | Pop Culture Career Lessons |
-| [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) | The Renaissance Engineer |
+| [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) | Mentoring Integration with Stage Development |
 | [FTE and Work Resourcing](./FTE-and-Work-Resourcing) | Above the Line |
 | [Han Shot First!](./Han-Shot-First) | Pop Culture Career Lessons |
 | [Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-IDIC) | Pop Culture Career Lessons |
@@ -25,8 +25,8 @@ Every page on this wiki, in one alphabetical list, so you can jump straight to a
 | [Like Tears in Rain](./Like-Tears-in-Rain) | Pop Culture Career Lessons |
 | [LinkedIn](./LinkedIn) | The Job Hunt |
 | [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) | The Renaissance Engineer |
-| [Mock Interview Practice](./Mock-Interview-Practice) | The Job Hunt |
-| [My Resume — A Worked Example](./My-Resume-A-Worked-Example) | The Job Hunt |
+| [Mock Interview Practice](./Mock-Interview-Practice) | Interview Prep |
+| [My Resume — A Worked Example](./My-Resume-A-Worked-Example) | Resumes |
 | [The Needs of the Many](./The-Needs-of-the-Many) | *(top-level hub)* |
 | [Only What You Take With You](./Only-What-You-Take-With-You) | Pop Culture Career Lessons |
 | [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) | *(top-level hub)* |
