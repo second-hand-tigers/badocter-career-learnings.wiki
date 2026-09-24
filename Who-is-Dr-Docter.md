@@ -105,7 +105,7 @@ hours of material if you want to go deeper. Worth looking up directly if
 this is new to you.)*
 
 **Suggested reading:** Keirsey, David. *Please Understand Me II*.
-Prometheus Nemesis Book Co., 1998. A detailed treatment of the KTI
+Prometheus Nemesis Book Co., 1998. A detailed treatment of the KTS
 (similar to MBTI) — knowing your type, your strengths and weaknesses, and
 how to approach the style preferences of others. If your university or
 employer offers a similar assessment tool, it's worth becoming familiar
