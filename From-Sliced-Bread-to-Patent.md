@@ -12,7 +12,7 @@ That pattern of calls left me with a completely reasonable, completely wrong imp
 
 ## Landing in Antwerp Without an Answer
 
-Then I took a two-year assignment to Antwerp as the on-site RTO Engineer, and the blind spot became visible within days of arriving — because [relocation breaks plateaus](./Technical-Career-Stages#relocations-as-a-plateau-breaker) whether you're ready for it or not. Two separate business teams came at me almost immediately, demanding an explanation for why the RTO application was pushing operations in a direction they didn't agree with.
+Then I took a multi-year assignment to Antwerp as the on-site RTO Engineer, and the blind spot became visible within days of arriving — because [relocation breaks plateaus](./Technical-Career-Stages#relocations-as-a-plateau-breaker) whether you're ready for it or not. Two separate business teams came at me almost immediately, demanding an explanation for why the RTO application was pushing operations in a direction they didn't agree with.
 
 It turned out the senior engineer I'd replaced had simply told them not to worry about it — the model took everything into account. He was senior and respected enough that they hadn't pushed back. I was new, early-career, and the nominal subject matter expert all at once, and they weren't the least bit afraid to press me for a real answer.
 
@@ -30,7 +30,7 @@ Getting an analysis report within an hour of every online case — sometimes wit
 
 ## From One Site to a Company-Wide Push
 
-JD and I presented these findings to ExxonMobil's annual in-company Advanced Control Application and Real Time Optimization (ACAP-RTO). The response was unanimous: deploy this as fast as possible, everywhere it applied.
+JD and I presented these findings at the in-company Advanced Control Application and Real Time Optimization (ACAP-RTO) annual meeting. The response was unanimous: deploy this as fast as possible, everywhere it applied.
 
 ## Fawley: The Peer Assist That Became a Plant Assignment
 
