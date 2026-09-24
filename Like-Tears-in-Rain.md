@@ -1,8 +1,6 @@
-_[← Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_<br>
-_[← Career Learnings Site](https://second-hand-tigers.github.io/badocter-career-learnings/)_<br>
-_[← badocter-career-learnings repo](../)_
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
-## Like Tears in Rain
+# Like Tears in Rain
 
 ### Blade Runner, film, 1982
 
@@ -19,6 +17,7 @@ In my last 4 years at ExxonMobil, I authored ~4000 GitHub issues and wiki pages 
 
 That case for action carries now into retirement as the motivating drive behind my volunteerism with Lamar University Engineering and the development of this very site.  Make your moments count.
 
+---
 
 ### References
 
@@ -26,4 +25,4 @@ That case for action carries now into retirement as the motivating drive behind 
 
 ---
 
-**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.  Film and television dialogue quoted for commentary remains the property of its rights holders and is not covered by this license.
