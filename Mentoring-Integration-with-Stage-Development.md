@@ -12,7 +12,7 @@ Lay my own career out through a mentoring lens rather than a job-duties lens, an
 
 | Period | Mentoring Received | Mentoring Provided |
 |---|---|---|
-| Student years (Cincinnati & Lehigh) | Research mentored by CG, AC, AC2, and JF; internships mentored by J.H. and S.L. (see [Communication & Marketing](./Communication-and-Marketing)) | Tutoring other students in calculus and probability/statistics; Tae Kwon Do assistant instructor |
+| Student years (Cincinnati & Lehigh) | Research mentored by CG, AC, AC2, and JF; internships mentored by J.H. and S.L. | Tutoring other students in calculus and probability/statistics; Tae Kwon Do assistant instructor |
 | First Research & Engineering stint (Florham Park, NJ) | Fundamental modeling upgrade project mentored by MH, MA, and HW; RTO modeling and remote support mentored by MA and BS | Supporting sites across North America and Europe |
 | Second Research & Engineering stint (Fairfax, VA) | RTO deployment and commissioning team member alongside JC, AC2, PH, and BB, across sites in North America, Europe, and Asia Pacific | First time mentoring site personnel directly on RTO (TT, VN); early R&D work on "Sliced Bread" with JD (see below); RTO basic course co-developed with JC |
 | Antwerp Refinery | On-site RTO support from LB, HT, and HL; RTO deployment mentored by H.F. | Extended "Sliced Bread" to a high-value prototype with JD; regional process control network rep for Plant #1 (AC2 again); rolled out "Sliced Bread" globally the following year with JD and MW |
