@@ -5,7 +5,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 ### Star Wars: The Empire Strikes Back, film, 1980
 
 During his training on Dagobah, Luke notices a dark opening in the swamp, thick with the dark side of the Force, and asks Yoda what's inside.
-[Youtube](https://youtu.be/_qiDuHCKSc8?si=K9WXLOi5Ro1WLV6M)
+([YouTube clip](https://youtu.be/_qiDuHCKSc8?si=K9WXLOi5Ro1WLV6M))
 > **LUKE:** What's in there?
 > <br>**YODA:** Only what you take with you.
 
