@@ -80,7 +80,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 *Skills associated with this role: Catalytic Reforming, Business Networking.*
 
 ### Real Time Optimization Engineer
-**Jun 2000 – Jun 2004 · 4 years 1 months** | ExxonMobil Research & Engineering, Fairfax, Virginia, United States
+**Jun 2000 – Jun 2004 · 4 years 1 month** | ExxonMobil Research & Engineering, Fairfax, Virginia, United States
 
 - RTO project lead and onsite commissioning lead (Gravenchon FCC)
 - Onsite RTO commissioning, 2nd (Altona FCC, Chiba FCC)
@@ -89,7 +89,7 @@ Roles are listed most recent first, matching the summary table on the bio page. 
 - Remote support for FCC and Crude Unit RTO applications
 
 ### Real Time Optimization Engineer
-**Sep 1998 – Jun 2000 · 1 years 10 month** | Exxon Research and Engineering, Florham Park, New Jersey, United States · On-site
+**Sep 1998 – Jun 2000 · 1 year 10 months** | Exxon Research and Engineering, Florham Park, New Jersey, United States · On-site
 
 - Crude Unit and FCC RTO project model development and validation
 - FCC reactor/regenerator kinetic modeler
