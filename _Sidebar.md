@@ -1,4 +1,5 @@
 **[← Learning Hub](https://second-hand-tigers.github.io/)**<br>
+**[← Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/)**<br>
 **[← Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/)**
 
 ---
