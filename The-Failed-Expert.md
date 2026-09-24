@@ -8,7 +8,7 @@ Dennis Nedry is Jurassic Park's chief systems engineer — he single-handedly wr
 
 He's also the film's clearest illustration of what happens when technical skill isn't paired with anything else. Rather than raising his frustration about pay and staffing as a legitimate business problem, he takes a bribe from a rival company to steal embryos, and sabotages the park's own security and power systems to cover his escape.
 
-The systems failure that follows — fences down, animals loose, people in danger — traces directly back to the one person who was the only one who fully understood how any of it worked, using that position for personal gain instead of institutional benefit.
+The systems failure that follows — fences down, animals loose, people in danger — traces directly back to the only person who fully understood how any of it worked, using that position for personal gain instead of institutional benefit.
 
 ### How it relates to my approach to life and career
 
@@ -20,7 +20,7 @@ I've watched a milder, non-criminal version of this pattern play out more than o
 
 ### References
 
-- https://en.wikipedia.org/wiki/Jurassic_Park_(film)
+- [https://en.wikipedia.org/wiki/Jurassic_Park_(film)](https://en.wikipedia.org/wiki/Jurassic_Park_(film))
 
 ---
 
