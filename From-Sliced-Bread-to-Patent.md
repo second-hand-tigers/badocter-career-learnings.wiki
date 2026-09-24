@@ -42,18 +42,18 @@ All the way through this, I kept working with JD and a growing list of others to
 
 That continued work eventually became **U.S. Patent 10,353,353 B2, "Hydrocarbon Processing Analysis"** ([full patent record](https://patents.google.com/patent/US10353353B2/en)), assigned to ExxonMobil Technology and Engineering Co. Twelve inventors are listed on it. None of us got there alone, and this is exactly the kind of credit that's easy to let get flattened into "I have a patent" — see [Credit Other Contributors](./Communication-and-Marketing#credit-other-contributors) — so here's the full list:
 
-- [Alison Cozad](https://patents.google.com/?inventor=Alison+Cozad)
+- Alison Cozad
 - William A. Docter
 - Joseph W. Evans
-- [Narendranath Y. Gaitonde](https://patents.google.com/?inventor=Narendranath+Y.+Gaitonde)
-- [John M. Righi](https://patents.google.com/?inventor=John+M.+Righi)
+- Narendranath Y. Gaitonde
+- John M. Righi
 - John D. Terry
 - Kenneth H. Tyner
-- [David S. Bergeson](https://patents.google.com/?inventor=David+S.+Bergeson)
-- [Henry F. Demena](https://patents.google.com/?inventor=Henry+F.+Demena)
+- David S. Bergeson
+- Henry F. Demena
 - Katherine L. Weiger
-- [Douglas B. Doughty](https://patents.google.com/?inventor=Douglas+B.+Doughty)
-- [Anthony M. Ciravolo](https://patents.google.com/?inventor=Anthony+M.+Ciravolo)
+- Douglas B. Doughty
+- Anthony M. Ciravolo
 
 This is the patent already listed among the [Contributions I Am Most Proud Of](./Who-is-Dr-Docter#contributions-i-am-most-proud-of) on the bio page — that line has always pointed here, now there's a "here" to point to.
 
@@ -67,7 +67,7 @@ This one story ends up touching almost every idea already on this wiki, which is
 - **[Relocations break plateaus](./Technical-Career-Stages#relocations-as-a-plateau-breaker)** — the Antwerp move is the plateau-breaker in this story, not a coincidence alongside it.
 - **[Where Programs of Change Fail](./Communication-and-Marketing#where-programs-of-change-fail)** — the deployment only spread company-wide after a genuine sense of urgency (two business teams, demanding answers I couldn't give fast enough) existed to justify it. Kotter's point about urgency preceding the plan shows up here in the wild, not just as a citation.
 - **[Mentoring runs both directions](./Mentoring-Integration-with-Stage-Development#mentoring-runs-both-directions-the-whole-way-through)** — JD had the technical depth and years of context; I had the site-level visibility and urgency he couldn't see from Central Engineering. Neither of us gets to the patent alone.
-- **[Credit other contributors](./Communication-and-Marketing#credit-other-contributors)** — twelve names on the patent, not one.  In project closeout decks, put an Acknowledgements slide in it that lists everyone who contributed to the teams success, regardless of how large or small they played.  It is appreciated and goes a long way toward building trust and interest in working with you in the future. 
+- **[Credit other contributors](./Communication-and-Marketing#credit-other-contributors)** — twelve names on the patent, not one.  In project closeout decks, put an Acknowledgements slide in it that lists everyone who contributed to the team's success, regardless of how large or small a part they played.  It is appreciated and goes a long way toward building trust and interest in working with you in the future. 
 
 ---
 
