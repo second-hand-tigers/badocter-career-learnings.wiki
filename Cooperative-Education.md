@@ -10,10 +10,10 @@ Many high school students that are good at physics, math, and chemistry apply fo
 
 | Has Aptitude + Interest | Stereotypically Applies to College Program | Stereotypical Senior Design Group Project | Employment Prospects |
 |---|---|---|---|
-| physics + math + chemistry | chemical engineering | Process design for petrochemical complex major unit (e.g., Crude Oil Distillation, Steam Cracker) | Great |
+| physics + math + chemistry | chemical engineering | Process design for a refinery or petrochemical complex unit (e.g., crude distillation, steam cracker) | Great |
 | physics + math + auto mechanic enthusiast | mechanical engineering | Baja SAE and Formula SAE race cars | Great |
 | physics + math + programming/robotics | computer engineering | Embedded systems, processors, and autonomous devices | Great |
-| physics + math + Electronics tinkering / Arduino / ham radio | electrical engineering | Solar inverter or smart-grid power system | Great |
+| physics + math + electronics tinkering / Arduino / ham radio | electrical engineering | Solar inverter or smart-grid power system | Great |
 | physics + math + pilot/model rocketry | aerospace engineering | Design, build, and fly a UAV or high-power rocket | Great |
 | physics + math + building things | civil engineering | Site development plan for a local client — grading, drainage, and parking | Great |
 
