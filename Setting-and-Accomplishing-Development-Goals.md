@@ -54,6 +54,16 @@ A few rules of thumb for turning this into an actual plan rather than a list of 
 
 See [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) for more on finding and working with mentors as your own stage in a career progresses.
 
+## The Short Version (LinkedIn Carousel)
+
+The key points of this page in 11 slides — click the image to open the PDF.
+
+<p align="center">
+  <a href="https://github.com/user-attachments/files/32658034/setting-and-accomplishing-development-goals-carousel.pdf">
+    <img width="700" alt="Preview grid of the 11-slide carousel summarizing the LBIT development framework and the lessons behind it" src="https://github.com/user-attachments/assets/f699d4e1-41e3-4817-b23e-6ce0b91168af" />
+  </a>
+</p>
+
 ---
 
 _Source: ["Engineering Career Development and Fostering a Mentoring Culture"](https://vimeo.com/529727455) (video), keynote address, American Institute of Chemical Engineers (AIChE) Southwest Student Regional Conference, 2021_
