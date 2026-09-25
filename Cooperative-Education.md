@@ -10,12 +10,12 @@ Many high school students that are good at physics, math, and chemistry apply fo
 
 | Has Aptitude + Interest | Stereotypically Applies to College Program | Stereotypical Senior Design Group Project | Employment Prospects |
 |---|---|---|---|
-| physics + math + chemistry | chemical engineering | Major Unit in a Refinery | Great |
-| physics + math + auto mechanic enthusiast | mechanical engineering | Baja Race Car | Great |
-| physics + math + programming | computer engineering | Automation System and programming for NASA rovers | Great |
-| physics + math + droid building/robot wars | electrical engineering | Robot lander for NASA Moon or Mars mission | Great |
-| physics + math + pilot/model rocketry | aerospace engineering | flight control actuators for rocket | Great |
-| physics + math + DIY/woodworking | civil engineering | design of a local drainage project | Great |
+| physics + math + chemistry | chemical engineering | Process design for petrochemical complex major unit (e.g., Crude Oil Distillation, Steam Cracker) | Great |
+| physics + math + auto mechanic enthusiast | mechanical engineering | Baja SAE and Formula SAE race cars | Great |
+| physics + math + programming/robotics | computer engineering | Embedded systems, processors, and autonomous devices | Great |
+| physics + math + Electronics tinkering / Arduino / ham radio | electrical engineering | Solar inverter or smart-grid power system | Great |
+| physics + math + pilot/model rocketry | aerospace engineering | Design, build, and fly a UAV or high-power rocket | Great |
+| physics + math + building things | civil engineering | Site development plan for a local client — grading, drainage, and parking | Great |
 
 The common thread for most engineering applicants is aptitude in physics and math, plus Glassdoor data showing what engineers earn right out of college and the many reports of high workforce demand.  But does the prospective student really understand what engineering careers actually look like and the kind of work they will actually be doing?  For me, I really did not know, and in the first year of college I can't say I enjoyed some of the courses I had to take, like the legendary "Physics for Engineers" flunk-out course that had "converted" roughly 70% of the engineering majors to business majors by the end of the second semester.  Some of the hard courses I could do and get good grades with a lot of hard work, but I could not see the connection to the job they were the setup for.
 
