@@ -23,7 +23,7 @@ You do not need to explicitly list all four dimensions on every item that you pu
 - Black Belt and Assistant Instructor at Hong Kong Kim's Black Belt Academy leading youth classes to teach technique, improve health, build confidence, resilience, and teamwork.
   - Strong - the "what" (Technical), the "with who" (students, Interpersonal), plus the "why" (develop them on multiple dimensions, Business dimension).  Teaching others across all three of those dimensions is itself a demonstration of Leadership.
 
-This example is real and I was a Taekwondo student in my college years, and leading those classes may explain why I can project my voice with energy to the back of an auditorium without need of a microphone.  The tenets Grandmaster Kim lists on his own website touch all four LBIT dimensions, _[Tenets of Taekwondo](https://www.hkkimacademy.com/tenets-of-taekwondo)_](https://www.hkkimacademy.com/tenets-of-taekwondo), so the concepts I am teaching in this wiki now, I was being taught then by one of many mentors across my life.
+This example is real and I was a Taekwondo student in my college years, and leading those classes may explain why I can project my voice with energy to the back of an auditorium without need of a microphone.  The tenets Grandmaster Kim lists on his own website touch all four LBIT dimensions, _[Tenets of Taekwondo](https://www.hkkimacademy.com/tenets-of-taekwondo)_, so the concepts I am teaching in this wiki now, I was being taught then by one of many mentors across my life.
 
 ### Example 2 - The Arts
 
