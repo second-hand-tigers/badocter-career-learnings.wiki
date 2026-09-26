@@ -69,7 +69,7 @@ The reality is we were just a typical random group of neighborhood kids.  Any gr
 
 ## That does not mean elimination of downtime
 
-The preceding section is not meant to imply there should be no alone time, but that it must be in balance with development.  I have played video games and used social media recreationally ever since they were invented, and I still do.  Play and downtime are necessary to re-energize and maintain peak performance as discussed in _[Stress Management & Resilience](./Stress-Management-and-Resilience).   Introverts who are consistently denied alone time will burn out.  Play and downtime are not something to be eliminated, but critical contributors to effective development; they just need to be in balance!
+The preceding section is not meant to imply there should be no alone time, but that it must be in balance with development.  I have played video games and used social media recreationally ever since they were invented, and I still do.  Play and downtime are necessary to re-energize and maintain peak performance as discussed in _[Stress Management & Resilience](./Stress-Management-and-Resilience)_.   Introverts who are consistently denied alone time will burn out.  Play and downtime are not something to be eliminated, but critical contributors to effective development; they just need to be in balance!
 
 ---
 
