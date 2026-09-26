@@ -25,6 +25,7 @@ None of that was planned. All of it mattered. The Air Products internship is the
 - **Be professional with everyone, not just people who can hire you today.** Anyone you interact with is a potential future employment decision maker, and the relationship network gets denser as you gain experience. You may be 1-3 connections away from anyone in your discipline in industry. Don't burn bridges.
 - **Landing the job is the beginning of the interview, not the end of it.** You'll be evaluated many more times over the course of your career than you were during the hiring process.
 - **Present, present, present.** Visibility compounds.
+- **Building Your Network** is a lifetime habit to commit to.  Establishing relationships with teachers and coaches in high school can open up college opportunities that are most in-line with you interests and aptitudes, some of which you didn't know existed.  The same applies for college connections leading to employment or grad school, and each of those networks leading to the next assignment opportunity or promotion in the workplace.  Don't ever stop networking!
 
 ---
 
