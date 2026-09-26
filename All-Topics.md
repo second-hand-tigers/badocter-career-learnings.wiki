@@ -11,10 +11,12 @@ Every page on this wiki, in one alphabetical list, so you can jump straight to a
 | [Building Your Network](./Building-Your-Network) | The Job Hunt |
 | [Challenge Your Preconceptions or They Will Challenge You](./Challenge-Your-Preconceptions-or-They-Will-Challenge-You) | Pop Culture Career Lessons |
 | [Communication & Marketing](./Communication-and-Marketing) | Workplace Communication |
-| [Considerations for Grad School](./Considerations-for-Grad-School) | *(top-level)* |
+| [Considerations for Grad School](./Considerations-for-Grad-School) | Making the Most of College |
+| [Cooperative Education](./Cooperative-Education) | Making the Most of College |
 | [Dr. Docter's Career Timeline](./Career-Timeline) | *(top-level)* |
 | [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) | Pop Culture Career Lessons |
 | [Emails Escalate Disputes](./Emails-Escalate-Disputes) | Workplace Communication |
+| [Extracurriculars](./Extracurriculars) | Making the Most of College |
 | [The Failed Expert](./The-Failed-Expert) | Pop Culture Career Lessons |
 | [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) | Mentoring Integration with Stage Development |
 | [FTE and Work Resourcing](./FTE-and-Work-Resourcing) | Above the Line |
@@ -24,6 +26,7 @@ Every page on this wiki, in one alphabetical list, so you can jump straight to a
 | [The Job Hunt](./Job-Hunt) | *(top-level hub)* |
 | [Like Tears in Rain](./Like-Tears-in-Rain) | Pop Culture Career Lessons |
 | [LinkedIn](./LinkedIn) | The Job Hunt |
+| [Making the Most of College](./Making-the-Most-of-College) | *(top-level hub)* |
 | [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) | The Renaissance Engineer |
 | [Mock Interview Practice](./Mock-Interview-Practice) | Interview Prep |
 | [My Resume — A Worked Example](./My-Resume-A-Worked-Example) | Resumes |
