@@ -21,7 +21,7 @@ If you wait until senior year to think about these, most of the options are alre
 | Freshman (in college) | Find out what co-op and internship programs your school offers and what it takes to qualify; get to know the faculty in the classes you enjoy most; carry your high school extracurricular into college, or commit to a new one with room to grow across all four LBIT dimensions to showcase your growth to employers |
 | Sophomore | Start co-op as early as you're eligible to get clarity on the career you are pursuing and add domain-specific work experience to your resume; let what you see on the job guide your elective choices |
 | Junior | Keep co-oping; consider an undergrad research project; take on a real leadership role in your extracurricular; start weighing whether grad school fits the career you want |
-| Senior | Grad school applications, or [The Job Hunt](./Job-Hunt) |
+| Senior | [Grad school applications](https://github.com/second-hand-tigers/badocter-career-learnings/wiki/Considerations-for-Grad-School), or [The Job Hunt](./Job-Hunt) |
 | Graduate School | Network with the company reps funding your group's research and give presentations every chance you get |
 
 When you're ready to turn this experience into a job offer, [The Job Hunt](./Job-Hunt) picks up where this hub leaves off.
