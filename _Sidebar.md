@@ -6,6 +6,7 @@
 
 ### Where to Start
 
+- [Making the Most of College](https://github.com/second-hand-tigers/badocter-career-learnings/wiki/Making-the-Most-of-College)
 - [The Job Hunt](https://github.com/second-hand-tigers/badocter-career-learnings/wiki/Job-Hunt)
 - [The Renaissance Engineer](https://github.com/second-hand-tigers/badocter-career-learnings/wiki/The-Renaissance-Engineer)
 - [The Needs of the Many](https://github.com/second-hand-tigers/badocter-career-learnings/wiki/The-Needs-of-the-Many)
@@ -14,7 +15,6 @@
 ### Other Topics
 
 - [Above the Line](https://github.com/second-hand-tigers/badocter-career-learnings/wiki/Work-Life-Balance)
-- [Considerations for Grad School](https://github.com/second-hand-tigers/badocter-career-learnings/wiki/Considerations-for-Grad-School)
 - [Pop Culture Career Lessons](https://github.com/second-hand-tigers/badocter-career-learnings/wiki/Pop-Culture-Career-Lessons)
 
 ### About the Author
