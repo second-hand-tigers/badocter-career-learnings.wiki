@@ -5,7 +5,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 Extracurriculars are an area where there is much confusion in the public concerning what employers and college admissions staff are looking for, and it has left many students, parents and even some educators with the misconception that their application or resume must show as many activities as possible in order to secure an offer of employment or admissions.  Having screened hundreds if not thousands of resumes, I can answer definitively that quality always beats quantity with regards to extracurriculars, and in a very real sense listing low-quality activities can be an interview trap.
 
 ## What the resume screener is looking for
-The topic of resumes is discussed at length in [_[Resumes](https://claude.ai/chat/Resumes)_](./Resumes), which for this page distills down to assessing at a glance if the applicant has demonstrated capability in all four performance dimensions:  Leadership, Business, Interpersonal, and Technical (LBIT).
+The topic of resumes is discussed at length in _[Resumes](./Resumes), which for this page distills down to assessing at a glance if the applicant has demonstrated capability in all four performance dimensions:  Leadership, Business, Interpersonal, and Technical (LBIT).
 
 - **Technical**: What **you** did
 - **Business**: Why it mattered and the value **you** delivered
@@ -23,7 +23,7 @@ You do not need to explicitly list all four dimensions on every item that you pu
 - Black Belt and Assistant Instructor at Hong Kong Kim's Black Belt Academy leading youth classes to teach technique, improve health, build confidence, resilience, and teamwork.
   - Strong - the "what" (Technical), the "with who" (students, Interpersonal), plus the "why" (develop them on multiple dimensions, Business dimension).  Teaching others across all three of those dimensions is itself a demonstration of Leadership.
 
-This example is real and I was a Taekwondo student in my college years, and leading those classes may explain why I can project my voice with energy to the back of an auditorium without need of a microphone.  The tenets Grandmaster Kim lists on his own website touch all four LBIT dimensions, [_[Tenets of Taekwondo](https://www.hkkimacademy.com/tenets-of-taekwondo)_](https://www.hkkimacademy.com/tenets-of-taekwondo), so the concepts I am teaching in this wiki now, I was being taught then by one of many mentors across my life.
+This example is real and I was a Taekwondo student in my college years, and leading those classes may explain why I can project my voice with energy to the back of an auditorium without need of a microphone.  The tenets Grandmaster Kim lists on his own website touch all four LBIT dimensions, _[Tenets of Taekwondo](https://www.hkkimacademy.com/tenets-of-taekwondo)_](https://www.hkkimacademy.com/tenets-of-taekwondo), so the concepts I am teaching in this wiki now, I was being taught then by one of many mentors across my life.
 
 ### Example 2 - The Arts
 
@@ -38,7 +38,7 @@ Every item you put on your application or resume is fair game for an interviewer
 
 ## Cultivate growth in your current activities
 
-[_[Setting and Accomplishing Development Goals](https://claude.ai/chat/Setting-and-Accomplishing-Development-Goals)_](./Setting-and-Accomplishing-Development-Goals) is covered at length on its own page.   The short version for this page is that you should write down one or two things you will do in the next year (or quarter, or semester) to develop each of the four LBIT dimensions.  This will ensure you are developing as a well rounded individual as well as positioning you to easily write a strong admissions form or resume entry or essay.  Keep your old plans with notes on what you ended up doing  — done over a few years in a single activity, those plans and implementation notes will provide more than enough material to write an essay as some applications require.
+_[Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) is covered at length on its own page.   The short version for this page is that you should write down one or two things you will do in the next year (or quarter, or semester) to develop each of the four LBIT dimensions.  This will ensure you are developing as a well rounded individual as well as positioning you to easily write a strong admissions form or resume entry or essay.  Keep your old plans with notes on what you ended up doing  — done over a few years in a single activity, those plans and implementation notes will provide more than enough material to write an essay as some applications require.
 
 ## Scouting has broad recognition
 
@@ -55,7 +55,7 @@ Many activities and clubs can support a development through-line as rich as that
 
 ## What about a part-time job?
 
-Part-time jobs for students are usually not a substitute for a group activity, and they are not an excuse to skip one. I worked part-time from age 16 through college (in fact to pay for the first year of college until co-op jobs started in second year). For most students there are enough hours for school, a job, and one quality activity; the key enablers are goal-setting and disciplined time management. There are real exceptions, such as a student who is the family's main breadwinner or who works a family farm where the work never ends. If that's you, your job is your extracurricular: apply the same LBIT lens to it.  There are 24 hours in a day. Sleep 8, spend 8 on school or work, and you still have 8 left. For most students, "not enough time" is a time-management problem, not a time problem. Arnold Schwarzenegger makes this case in _Be Useful: Seven Tools for Life_; for the motivational version, see [_[The speech that broke the internet](https://www.youtube.com/watch?v=u_ktRTWMX3M)_](https://www.youtube.com/watch?v=u_ktRTWMX3M) (compilation of his talks; mild language).
+Part-time jobs for students are usually not a substitute for a group activity, and they are not an excuse to skip one. I worked part-time from age 16 through college (in fact to pay for the first year of college until co-op jobs started in second year). For most students there are enough hours for school, a job, and one quality activity; the key enablers are goal-setting and disciplined time management. There are real exceptions, such as a student who is the family's main breadwinner or who works a family farm where the work never ends. If that's you, your job is your extracurricular: apply the same LBIT lens to it.  There are 24 hours in a day. Sleep 8, spend 8 on school or work, and you still have 8 left. For most students, "not enough time" is a time-management problem, not a time problem. Arnold Schwarzenegger makes this case in _Be Useful: Seven Tools for Life_; for the motivational version, see _[The speech that broke the internet](https://www.youtube.com/watch?v=u_ktRTWMX3M) (compilation of his talks; mild language).
 
 ## Helicopter Parenting Undermines Quality
 
@@ -67,7 +67,7 @@ The reality is we were just a typical random group of neighborhood kids.  Any gr
 
 ## That does not mean elimination of downtime
 
-The preceding section is not meant to imply there should be no alone time, but that it must be in balance with development.  I have played video games and used social media recreationally ever since they were invented, and I still do.  Play and downtime are necessary to re-energize and maintain peak performance as discussed in [_[Stress Management & Resilience](https://claude.ai/chat/Stress-Management-and-Resilience)_](./Stress-Management-and-Resilience).   Introverts who are consistently denied alone time will burn out.  Play and downtime are not something to be eliminated, but critical contributors to effective development; they just need to be in balance!
+The preceding section is not meant to imply there should be no alone time, but that it must be in balance with development.  I have played video games and used social media recreationally ever since they were invented, and I still do.  Play and downtime are necessary to re-energize and maintain peak performance as discussed in _[Stress Management & Resilience](./Stress-Management-and-Resilience).   Introverts who are consistently denied alone time will burn out.  Play and downtime are not something to be eliminated, but critical contributors to effective development; they just need to be in balance!
 
 ---
 
