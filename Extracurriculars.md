@@ -38,7 +38,7 @@ Every item you put on your application or resume is fair game for an interviewer
 
 ## Cultivate growth in your current activities
 
-_[Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) is covered at length on its own page.   The short version for this page is that you should write down one or two things you will do in the next year (or quarter, or semester) to develop each of the four LBIT dimensions.  This will ensure you are developing as a well rounded individual as well as positioning you to easily write a strong admissions form or resume entry or essay.  Keep your old plans with notes on what you ended up doing  — done over a few years in a single activity, those plans and implementation notes will provide more than enough material to write an essay as some applications require.
+_[Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals)_ is covered at length on its own page.   The short version for this page is that you should write down one or two things you will do in the next year (or quarter, or semester) to develop each of the four LBIT dimensions.  This will ensure you are developing as a well rounded individual as well as positioning you to easily write a strong admissions form or resume entry or essay.  Keep your old plans with notes on what you ended up doing  — done over a few years in a single activity, those plans and implementation notes will provide more than enough material to write an essay as some applications require.
 
 ## Scouting has broad recognition
 
