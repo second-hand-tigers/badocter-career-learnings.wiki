@@ -48,7 +48,7 @@ Rather than picking one track, consider taking assignments in both over a career
 
 ## Stage 3 and 4, Applied as a Volunteer
 
-Second-Hand Tigers is a volunteer initiative I started, not an employment relationship — but the stage model doesn't require a paycheck to apply, and this initiative is a live blend of Stage 3 and Stage 4 at once.
+Second-Hand Tigers is a volunteer initiative I started, not an employment relationship — but the career stage model doesn't require a paycheck to apply, and this initiative is a live blend of Stage 3 and Stage 4 at once.
 
 Developing soft-skill and career-development material for university students and early-career engineers is Stage 3 Expert-level work — mentoring, scaled to a classroom instead of a direct-report team, and only credible because it draws on the same broad technical and business expertise built up across the roles before it.
 
