@@ -9,6 +9,7 @@ If you wait until senior year to think about these, most of the options are alre
 | Page | Description |
 |---|---|
 | [Extracurriculars](./Extracurriculars) | Why one activity with a long through-line across all four LBIT dimensions beats a long list — and how low-quality entries become interview traps |
+| [Getting Graded on Group Projects is Fair](./Getting-Graded-on-Group-Projects-is-Fair) | Why group grades are the cheapest way to learn the teamwork lessons employers will judge you on — and how to practice teamwork in and out of class |
 | [Cooperative Education](./Cooperative-Education) | Why real work experience during school is the best way to find out what engineering jobs actually look like — and how it shaped my entire career |
 | [Considerations for Grad School](./Considerations-for-Grad-School) | Funding, choosing a doctoral path, and the transferable skills graduate work develops |
 | **Undergrad Research** (coming soon) | Working with faculty on real research while still in school |
@@ -21,7 +22,7 @@ If you wait until senior year to think about these, most of the options are alre
 | Freshman (in college) | Find out what co-op and internship programs your school offers and what it takes to qualify; get to know the faculty in the classes you enjoy most; carry your high school extracurricular into college, or commit to a new one with room to grow across all four LBIT dimensions to showcase your growth to employers |
 | Sophomore | Start co-op as early as you're eligible to get clarity on the career you are pursuing and add domain-specific work experience to your resume; let what you see on the job guide your elective choices |
 | Junior | Keep co-oping; consider an undergrad research project; take on a real leadership role in your extracurricular; start weighing whether grad school fits the career you want |
-| Senior | [Grad school applications](https://github.com/second-hand-tigers/badocter-career-learnings/wiki/Considerations-for-Grad-School), or [The Job Hunt](./Job-Hunt) |
+| Senior | Treat your capstone as teamwork practice, not just a grade ([Getting Graded on Group Projects is Fair](./Getting-Graded-on-Group-Projects-is-Fair)); [Grad school applications](https://github.com/second-hand-tigers/badocter-career-learnings/wiki/Considerations-for-Grad-School), or [The Job Hunt](./Job-Hunt) |
 | Graduate School | Network with the company reps funding your group's research and give presentations every chance you get |
 
 When you're ready to turn this experience into a job offer, [The Job Hunt](./Job-Hunt) picks up where this hub leaves off.
