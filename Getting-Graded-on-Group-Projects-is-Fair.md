@@ -46,14 +46,15 @@ The other part of stage 4 is ensuring institutionalization of the learnings acro
 
 ---
 
-_Related: [Making the Most of College](./Making-the-Most-of-College) · [Extracurriculars](./Extracurriculars) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Technical Career Stages](./Technical-Career-Stages)_
+### References
 
----
-
-**Sources:**
 - Kahneman, D. (2011). _Thinking, Fast and Slow_. New York: Farrar, Straus and Giroux.
 - CD Projekt Red (2015). _The Witcher 3: Wild Hunt_. Scene: "Little Ciri and Geralt in Kaer Morhen: Young Lady in Training." [YouTube](https://www.youtube.com/watch?v=g1sk8KesUN8)
 
 ---
 
-**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
+_Related: [Making the Most of College](./Making-the-Most-of-College) · [Extracurriculars](./Extracurriculars) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Technical Career Stages](./Technical-Career-Stages)_
+
+---
+
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made. Video game dialogue quoted for commentary remains the property of its rights holders and is not covered by this license.
