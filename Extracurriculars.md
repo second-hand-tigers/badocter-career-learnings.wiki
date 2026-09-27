@@ -73,7 +73,7 @@ The preceding section is not meant to imply there should be no alone time, but t
 
 ---
 
-_Related: [Making the Most of College](./Making-the-Most-of-College) · [Resumes](./Resumes) · [Interview Prep](./Interview-Prep) · [Mock Interview Practice](./Mock-Interview-Practice) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Cooperative Education](./Cooperative-Education) · [The Rest of the Speech](./The-Rest-of-the-Speech) · [Stress Management & Resilience](./Stress-Management-and-Resilience)_
+_Related: [Making the Most of College](./Making-the-Most-of-College) · [Getting Graded on Group Projects is Fair](./Getting-Graded-on-Group-Projects-is-Fair) · [Resumes](./Resumes) · [Interview Prep](./Interview-Prep) · [Mock Interview Practice](./Mock-Interview-Practice) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Cooperative Education](./Cooperative-Education) · [The Rest of the Speech](./The-Rest-of-the-Speech) · [Stress Management & Resilience](./Stress-Management-and-Resilience)_
 
 ---
 
