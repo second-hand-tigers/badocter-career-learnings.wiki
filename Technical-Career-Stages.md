@@ -11,7 +11,7 @@ A shared vocabulary for talking about where you are in a technical career — an
 | **1. Apprentice** | 1-2 yrs | Learning the Business | Training in tools, skills, work processes, and job-specific theory. Tasks within a project, under the direction of a Stage 2-3 colleague. |
 | **2. Colleague** | 5-10+ yrs | Implementing | Competent at standard application and troubleshooting in your own discipline. Leading and contributing to standard, predefined-scope projects. Onboarding and training Stage 1. |
 | **3. Expert** | 10+ yrs | Leadership / Mentoring | Defining projects and initiatives (scope, benefit, cost, time). Advanced application and troubleshooting. Leading new-technology pilots and commercialization. Mentoring Stage 1-2 through coaching, 1-on-1s, and shadowing/delegating. Owning Individual Development Plans of others. |
-| **4. Sponsor** | — | Strategic Vision, Regional/Global Influence | Developing and promoting the 1- and 5-year strategic plan. Driving emerging technologies to commercialization. Promoting regional/global development programs and discipline health. |
+| **4. Sponsor** | — | Strategic Vision, Regional/Global Influence | Developing and promoting the 1- and 5-year strategic plan. Driving emerging innovations to commercialization. Promoting regional/global development programs and discipline health. |
 
 The jump from Colleague to Expert is where the role's responsibilities with a significant non-technical component start to dominate — and where a lot of very technically strong engineers get stuck without realizing it (see below).
 
