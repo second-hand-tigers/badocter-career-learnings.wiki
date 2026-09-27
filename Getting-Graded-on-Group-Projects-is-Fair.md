@@ -1,3 +1,5 @@
+_[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [Making the Most of College](./Making-the-Most-of-College)_
+
 # Getting Graded on Group Projects is Fair
 
 **Two companies turned me down after internships, not for my technical skills but for how I worked with the team. Group grades are the cheapest version of that lesson you will ever get. Take them seriously.**
@@ -10,7 +12,7 @@ For my part as a student, and as an introvert according to any of the [personali
 
 ## Why getting assessed for group performance is fair
 
-The previous section establishes the case for urgency: I got rejected for employment by two companies because I had poor interpersonal skills and did not engage with the team.  Getting job offer rejections is real grading that has professional as well as economic impacts.  That rejection hurts more than any bad grade I ever got in school, and for someone who manages to land a job only to be rated as a poor performer in the team environment and gets fired, that feels even worse since we feel the loss of something significantly more than not having had it in the first place -- called loss aversion (see Kahneman, _Thinking Fast and Slow_).  
+The previous section establishes the case for urgency: I got rejected for employment by two companies because I had poor interpersonal skills and did not engage with the team.  Getting job offer rejections is real grading that has professional as well as economic impacts.  That rejection hurts more than any bad grade I ever got in school, and for someone who manages to land a job only to be rated as a poor performer in the team environment and gets fired, that feels even worse since we feel the loss of something significantly more than not having had it in the first place -- called loss aversion (see Kahneman, _Thinking, Fast and Slow_).  
 
 It is infinitely preferable to learn these lessons by "failing small" in school group activities and getting feedback from mentors to correct the attitude and behaviors that can help avoid "failing big" on job performance later.  Your mentors are doing you a favor when they challenge you with activities that require teamwork to succeed so that you have the skill set developed by the time you enter the workforce.  The favor is even bigger than you think since failing someone and giving candid feedback itself is a challenge -- the mentee and/or their parents are often resistant to the feedback.  I once argued with my own boss during a performance review when given candid constructive feedback (see _[I Learned this one the Hard Way](https://github.com/second-hand-tigers/badocter-career-learnings/wiki/Setting-and-Accomplishing-Development-Goals#i-learned-this-one-the-hard-way)_).  
 
@@ -42,4 +44,16 @@ My goal is to teach students the skills they most need to improve beyond the cur
 
 The other part of stage 4 is ensuring institutionalization of the learnings across generations.  There is already a succession plan in place with a named and fully onboarded backup to take over when I become unable to continue, and some day they will name and pass my contributions as well as their own and those of perhaps many others to their successor.  Health and integrity of the succession plan pipeline is the group activity that will keep this initiative going and evolving to meet the needs of tomorrow.  
 
+---
 
+_Related: [Making the Most of College](./Making-the-Most-of-College) · [Extracurriculars](./Extracurriculars) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Technical Career Stages](./Technical-Career-Stages)_
+
+---
+
+**Sources:**
+- Kahneman, D. (2011). _Thinking, Fast and Slow_. New York: Farrar, Straus and Giroux.
+- CD Projekt Red (2015). _The Witcher 3: Wild Hunt_. Scene: "Little Ciri and Geralt in Kaer Morhen: Young Lady in Training." [YouTube](https://www.youtube.com/watch?v=g1sk8KesUN8)
+
+---
+
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.
