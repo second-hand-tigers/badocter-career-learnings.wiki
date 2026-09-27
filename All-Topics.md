@@ -20,6 +20,7 @@ Every page on this wiki, in one alphabetical list, so you can jump straight to a
 | [The Failed Expert](./The-Failed-Expert) | Pop Culture Career Lessons |
 | [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) | Mentoring Integration with Stage Development |
 | [FTE and Work Resourcing](./FTE-and-Work-Resourcing) | Above the Line |
+| [Getting Graded on Group Projects is Fair](./Getting-Graded-on-Group-Projects-is-Fair) | Making the Most of College |
 | [Han Shot First!](./Han-Shot-First) | Pop Culture Career Lessons |
 | [Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-IDIC) | Pop Culture Career Lessons |
 | [Interview Prep](./Interview-Prep) | The Job Hunt |
