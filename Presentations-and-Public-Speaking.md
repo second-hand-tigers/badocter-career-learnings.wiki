@@ -69,4 +69,4 @@ _Related: [Workplace Communication](./Workplace-Communication) · [Bottom Line U
 
 ---
 
-**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made. Third-party images and documents are the property of their respective owners and are not covered by this license.
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made. Third-party images and documents are the property of their respective owners and are not covered by this license. The Second-Hand Tigers logo is not covered by this license. All rights in it are reserved.
