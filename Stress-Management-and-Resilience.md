@@ -30,19 +30,11 @@ Exercise has the added benefit of real physical health effects, but it isn't acc
 
 Day-to-day happens. The plan is a plan, not a guarantee, and pretending otherwise is its own source of stress.
 
-<p align="center">
-  <img width="800" alt="A Matrix red-pill-blue-pill meme: one hand offers a red pill labeled 'Start New Project,' the other a blue pill labeled 'Work on Current Projects.' Neo hesitates, then Morpheus asks, 'Did you just take both pills?'" src="https://github.com/user-attachments/assets/3f27b011-ce08-472a-9bf5-456faaffb9fc"/>
-</p>
-
 That FTE math isn't just a rule of thumb — it's the difference between a defensible plan and a plan that quietly assumes everyone works evenings and weekends to make the numbers add up. Chronic over-commitment is one of the most direct paths from "manageable stress" to burnout and regretted attrition, which is why resource planning is worth treating as seriously as any other stress-management skill. See [FTE and Work Resourcing](./FTE-and-Work-Resourcing) for the full framework and a worked example.
 
 ## Downtime
 
 Truly getting away from work is what actually lets you recharge. If you're still on call, still checking email, still dialing into meetings on vacation, it is not a vacation — it just looks like one on the calendar.
-
-<p align="center">
-  <img width="500" alt="A Kermit the Frog meme captioned 'Me waiting for my phone to stop ringing because I don't use it for that,' with Kermit staring at a ringing phone he has no intention of answering" src="https://github.com/user-attachments/assets/2b3c85ad-e07a-4314-bff3-5dc92b7c6cc9" />
-</p>
 
 From the corporate side, vacation is part of your compensation package specifically because it retains employees and reduces the performance drops that come from burnout. It's also worth seeing your own vacation as an opportunity for someone else to develop: your time away is when a backfill gets to stretch into your role. If there's genuinely nobody capable of covering for you, that's not a compliment to how essential you are — it's a succession-plan vulnerability, and it is line management's responsibility to address it (see the mentoring-and-succession theme running through [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)).
 
