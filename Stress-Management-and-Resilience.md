@@ -16,10 +16,6 @@ Both work the same underlying trick: they force you to let go of the day-to-day 
 
 Exercise has the added benefit of real physical health effects, but it isn't accessible every minute of the day. Meditation can be done anywhere and doesn't need to take long to help. Use both — they're not competing strategies.
 
-<p align="center">
-  <img width="500" alt="Bill Docter at the World Indoor Rowing Championships, seated on a Concept2 rowing ergometer mid-race in a long row of competitors" src="https://github.com/user-attachments/assets/ebd255ff-3edb-47f3-a59a-d7dda94be8f8" />
-</p>
-
 ## Work Management and Prioritization
 
 - **Be realistic about what actually fits** in a tactical plan — know what's above the line and what's below it.
