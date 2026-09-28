@@ -5,12 +5,11 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 ### Star Trek: Enterprise, "Strange New World", television, 2001
 
 At the onset of the series, the chief engineer Trip Tucker, a human, and the Vulcan science officer, T'Pol, have a tense, openly and mutually disrespectful working relationship. ([ST:ENT: Broken Bow (pilot) excerpt](https://youtu.be/Vrw03N8LnNs?si=3uCywFbdlEeyHlat))
-A bit later in the season, their relationship has noticeably improved, behaving as professionals and already having earned a level of mutual trust. On an away team mission, all come under the influence of a hallucinogen in the environment that leads to paranoid and agitated behavior, during which Trip rants about his distrust of T'Pol and threatens to kill her. After the team is rescued and given the antidote, Trip apologizes to T'Pol:
-> **TUCKER:** Look, I know I kind of shot my mouth off last night.
-> <br>**T'POL:** You were under the influence of the pollen. We all were.
-> <br>**TUCKER:** Challenge your preconceptions or they'll challenge you.
+A bit later in the season, their relationship has noticeably improved, behaving as professionals and already having earned a level of mutual trust. On an away team mission, all come under the influence of a hallucinogen in the environment that leads to paranoid and agitated behavior, during which Trip rants about his distrust of T'Pol and threatens to kill her. After the team is rescued and given the antidote, Trip apologizes to T'Pol and then delves deeper about the prejudices that surfaced during his hallucinations
+
+> **TUCKER:** Challenge your preconceptions or they'll challenge you.
 > <br>**T'POL:** Commander?
-> <br>**TUCKER:** That's something Mister Velik used to say. Tenth grade biology class. He was a Vulcan scientist who came to teach us about life on other worlds. I'd never seen a Vulcan before, not up close. He scared the hell out of me.
+> <br>**TUCKER:** That's something Mister Velik used to say. Tenth grade biology class. He was a Vulcan scientist who came to teach us about life on other worlds. I'd never seen a Vulcan before...
 > <br>**T'POL:** Perhaps it's not too late to follow his advice.
 
 Their relationship evolves over the show's 4 seasons into one of absolute trust, and by the end they talk to each other like a married couple. In "Terra Prime" — the next-to-last episode of the series — Trip and T'Pol sit together holding hands in private, having just lost their daughter, Elizabeth, to a genetic disorder. ([ST:ENT: "Terra Prime" ending](https://youtu.be/nnXXc8gRw7s?si=_b0rjHIMIZRukhq5&t=163))
