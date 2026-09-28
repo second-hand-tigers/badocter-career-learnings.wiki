@@ -4,7 +4,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 ### Star Wars: A New Hope, film, 1977
 
-In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table, blaster already drawn, to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — first offering the money he owes, then an excuse:
+In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — first offering the money he owes, then an excuse:
 
 > **GREEDO (subtitled Huttese):** Going somewhere, Solo?
 > <br>**HAN:** Yes... I was just going to see [Jabba]... I've got his money.
