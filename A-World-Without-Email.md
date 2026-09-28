@@ -58,7 +58,7 @@ If you get stuck past what these cover, an AI assistant open in a second browser
 
 ## Acknowledgements
 
-None of the above would have happened on my own initiative. A big thanks to Yunfei Chu, Brett Stewart, and Alan Wang for introducing me to GitHub several years ago and getting me up to speed on its base features.
+None of the above would have happened on my own initiative. A big thanks to YC, BS, and AW for introducing me to GitHub several years ago and getting me up to speed on its base features.
 
 ---
 
