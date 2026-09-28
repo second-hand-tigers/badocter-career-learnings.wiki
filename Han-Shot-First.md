@@ -7,16 +7,12 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table, blaster already drawn, to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — first offering the money he owes, then an excuse:
 
 > **GREEDO (subtitled Huttese):** Going somewhere, Solo?
-> <br>**HAN:** Yes, Greedo. As a matter of fact, I was just going to see your boss. Tell Jabba that I've got his money.
-> <br>**GREEDO:** It's too late. You should've paid him when you had the chance. Jabba's put a price on your head so large that every bounty hunter in the galaxy will be looking for you. I'm lucky I found you first.
-> <br>**HAN:** Yeah, but this time I've got the money.
-> <br>**GREEDO:** If you give it to me, I might forget that I found you.
-> <br>**HAN:** I don't have it with me. Tell Jabba—
-> <br>**GREEDO:** Jabba's through with you. He has no time for smugglers who drop their shipments at the first sign of an Imperial cruiser.
-> <br>**HAN:** Even I get boarded sometimes. Did you think I had a choice?
+> <br>**HAN:** Yes... I was just going to see [Jabba]... I've got his money.
+> <br>**GREEDO:** It's too late. You should've paid him [before].
+> <br>**HAN:** but ... I've got the money...
 > <br>**GREEDO:** You can tell that to Jabba. He may only take your ship.
 > <br>**HAN:** Over my dead body.
-> <br>**GREEDO:** That's the idea. I've been looking forward to this for a long time.
+> <br>**GREEDO:** That's the idea. I've been looking forward to this...
 > <br>**HAN:** Yes, I'll bet you have.
 
 At that last line, Han fires the blaster he's quietly drawn under the table during the conversation, killing Greedo before Greedo gets off a shot. Han flips the bartender a coin on his way out: "Sorry about the mess."
