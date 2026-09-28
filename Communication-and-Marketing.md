@@ -26,13 +26,9 @@ Same mathematical result, different story. Choose your words carefully — good 
 
 ## Communicating a Vision Is Not Easy
 
-Even when everyone involved is acting in good faith, a single idea can get quietly reinterpreted at every handoff — between the people who want it, the people who approve it, the people who fund it, the people who design it, the people who build it, and the people who inspect, document, and bill it. The classic "tree swing" cartoon captures this better than any bullet list could:
+Even when everyone involved is acting in good faith, a single idea can get quietly reinterpreted at every handoff — between the people who want it, the people who approve it, the people who fund it, the people who design it, the people who build it, and the people who inspect, document, and bill it. After a few handoffs, the initiative may have little resemblance to what it started as and may not even meet the functional requirements originally intended.  Nobody in that chain is malicious or even incompetent. Each handoff is a legitimate translation of the vision into that function's own language — engineering, procurement, risk, finance — and each translation loses or distorts something if the vision was never communicated clearly and consistently to begin with. The classic "tree swing" cartoon captures this better than any bullet list could (see _[Wikipedia: Tree Swing Cartoon](https://en.wikipedia.org/wiki/Tree_swing_cartoon)_)
 
-<p align="center">
-  <img width="700" alt="A comic strip of a tree, showing how a simple request for a swing gets reinterpreted at every handoff — from what the group lead wanted, to how it was pitched to management, scoped, funded, designed, estimated, built, inspected, documented, and billed — ending in something unrecognizable from the original request" src="https://github.com/user-attachments/assets/799965dd-b719-4415-93fb-d8ab02c13ffa" />
-</p>
-
-Nobody in that chain is malicious or even incompetent. Each handoff is a legitimate translation of the vision into that function's own language — engineering, procurement, risk, finance — and each translation loses or distorts something if the vision was never communicated clearly and consistently to begin with. That's the whole argument for treating communication as a first-class skill instead of an afterthought: distortion is the default outcome, not a failure mode you can assume away.
+That's the whole argument for treating communication as a first-class skill instead of an afterthought: distortion is the default outcome, not a failure mode you can assume away.
 
 ## Where Programs of Change Fail
 
@@ -60,4 +56,4 @@ _Related: [Workplace Communication](./Workplace-Communication) · [Building Your
 
 ---
 
-**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made.  Meme images and other third-party images are the property of their respective owners and are not covered by this license. The Second-Hand Tigers logo is not covered by this license. All rights in it are reserved.
+**License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made. The Second-Hand Tigers logo is not covered by this license. All rights in it are reserved.
