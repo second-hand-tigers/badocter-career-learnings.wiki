@@ -10,6 +10,7 @@ If you wait until senior year to think about these, most of the options are alre
 |---|---|
 | [Extracurriculars](./Extracurriculars) | Why one activity with a long through-line across all four LBIT dimensions beats a long list — and how low-quality entries become interview traps |
 | [Getting Graded on Group Projects is Fair](./Getting-Graded-on-Group-Projects-is-Fair) | Why group grades are the cheapest way to learn the teamwork lessons employers will judge you on — and how to practice teamwork in and out of class |
+| [Teammates or Competitors](./Teammates-or-Competitors) | Why chasing class rank by working alone is the wrong strategy — and how the lone-wolf habits it builds follow you into your career |
 | [Cooperative Education](./Cooperative-Education) | Why real work experience during school is the best way to find out what engineering jobs actually look like — and how it shaped my entire career |
 | [Considerations for Grad School](./Considerations-for-Grad-School) | Funding, choosing a doctoral path, and the transferable skills graduate work develops |
 | **Undergrad Research** (coming soon) | Working with faculty on real research while still in school |
