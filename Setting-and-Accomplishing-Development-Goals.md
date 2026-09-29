@@ -25,6 +25,8 @@ The lesson didn't fully land. In grad school, interning at a different company, 
 
 It took becoming a first-line supervisor myself (Group Lead, in ExxonMobil's terms) to really see it from the other side: looking back, I wouldn't have hired the co-op version of myself — technically gifted, but a lone wolf who didn't work well with a team. What actually fixed it was ExxonMobil's development-planning process, built around all four LBIT dimensions: a clear statement of what I was accountable for developing in every dimension each cycle, and candid feedback at regular intervals — not just once a year at review time.
 
+_The fuller version of this story, including where the lone-wolf habit actually started, is its own page: [Teammates or Competitors](./Teammates-or-Competitors)._
+
 ## Where to Build Each Dimension
 
 Good news: you don't need a job to start developing any of these. A lot of what's already available to you as a student maps directly onto one or more dimensions:
@@ -68,8 +70,7 @@ The key points of this page in 11 slides — click the image to open the PDF.
 
 _Source: ["Engineering Career Development and Fostering a Mentoring Culture"](https://vimeo.com/529727455) (video), keynote address, American Institute of Chemical Engineers (AIChE) Southwest Student Regional Conference, 2021_
 
-_Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
-
+_Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Teammates or Competitors](./Teammates-or-Competitors) · [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
 ---
 
 **License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made. The Second-Hand Tigers logo is not covered by this license. All rights in it are reserved.
