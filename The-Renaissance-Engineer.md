@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # The Renaissance Engineer
 
-Your career is more than a growing pile of technical skill. These pages give you two ways to track and drive the rest: the four-stage career model and the Leadership, Business, Interpersonal, and Technical (LBIT) development framework. They also show how mentoring carries that development from stage to stage, using the story of one mentored tool that became a company-wide standard and then a patent.
+Your career is more than a growing pile of technical skill. These pages give you two ways to track and drive the rest: the four-stage career model and the Leadership, Business, Interpersonal, and Technical (LBIT) development framework. They also show what it costs when the non-technical dimensions are neglected, using my own lone-wolf habit and how it got corrected, and how mentoring carries development from stage to stage, using the story of one mentored tool that became a company-wide standard and then a patent.
 
 | Page | Description |
 |---|---|
