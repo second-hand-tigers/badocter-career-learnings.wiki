@@ -71,6 +71,7 @@ The key points of this page in 11 slides — click the image to open the PDF.
 _Source: ["Engineering Career Development and Fostering a Mentoring Culture"](https://vimeo.com/529727455) (video), keynote address, American Institute of Chemical Engineers (AIChE) Southwest Student Regional Conference, 2021_
 
 _Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Teammates or Competitors](./Teammates-or-Competitors) · [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
+
 ---
 
 **License:** © 2026 William Docter. This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute, remix, and build upon this material, including for commercial purposes, provided you give appropriate credit to William Docter and indicate if changes were made. The Second-Hand Tigers logo is not covered by this license. All rights in it are reserved.
