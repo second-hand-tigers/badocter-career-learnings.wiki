@@ -41,6 +41,7 @@ Every page on this wiki, in one alphabetical list, so you can jump straight to a
 | [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) | The Renaissance Engineer |
 | [Stress Management & Resilience](./Stress-Management-and-Resilience) | Above the Line |
 | [Taming Captain Subtext](./Taming-Captain-Subtext) | Workplace Communication |
+| [Teammates or Competitors](./Teammates-or-Competitors) | The Renaissance Engineer |
 | [Technical Career Stages](./Technical-Career-Stages) | The Renaissance Engineer |
 | [Who is Dr. Docter?](./Who-is-Dr-Docter) | *(top-level)* |
 | [Workplace Communication](./Workplace-Communication) | *(top-level hub)* |
