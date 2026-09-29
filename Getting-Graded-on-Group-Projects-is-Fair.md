@@ -53,7 +53,7 @@ The other part of stage 4 is ensuring institutionalization of the learnings acro
 
 ---
 
-_Related: [Making the Most of College](./Making-the-Most-of-College) · [Extracurriculars](./Extracurriculars) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Technical Career Stages](./Technical-Career-Stages)_
+_Related: [Making the Most of College](./Making-the-Most-of-College) · [Teammates or Competitors](./Teammates-or-Competitors) · [Extracurriculars](./Extracurriculars) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Technical Career Stages](./Technical-Career-Stages)_
 
 ---
 
