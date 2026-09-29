@@ -8,6 +8,7 @@ Your career is more than a growing pile of technical skill. These pages give you
 |---|---|
 | [Technical Career Stages](./Technical-Career-Stages) | The Apprentice → Colleague → Expert → Sponsor model |
 | [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) | The LBIT framework, and building a balanced development plan |
+| [Teammates or Competitors](./Teammates-or-Competitors) | The story behind the LBIT framework — how treating classmates as competition built a lone-wolf habit, and how feedback and balanced development plans corrected it |
 | [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) | How mentoring evolves across a career, including the "Sliced Bread" case study |
 | [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) | The fuller version of that case study — how a mentored Real Time Optimization (RTO) tool became a 12-inventor, issued U.S. patent |
 
