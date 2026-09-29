@@ -2,9 +2,9 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Making the Most of College
 
-**Don't let your schooling interfere with your education. The choices you make as a freshman and sophomore — co-op, electives, extracurriculars, undergrad research, whether to aim for grad school — shape your career long before the job hunt starts.**
+**Don't let your schooling interfere with your education. The choices you make in high school and your first years of college — which activity you commit to, how you work with your classmates, whether to co-op, whether to aim for grad school — shape your career long before the job hunt starts.**
 
-If you wait until senior year to think about these, most of the options are already gone. Co-op works best when it starts early in your second year, which means you need to be looking into it as a freshman.
+If you wait until senior year to think about these, most of the options are already gone. Co-op works best when it starts early in your second year, which means you need to be looking into it as a freshman, and the teamwork habits employers judge you on take years to build, so start now.
 
 | Page | Description |
 |---|---|
