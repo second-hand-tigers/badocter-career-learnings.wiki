@@ -18,7 +18,7 @@ If you wait until senior year to think about these, most of the options are alre
 
 | Year | What to be doing |
 |---|---|
-| High School | Commit to one extracurricular with room to grow across all four LBIT dimensions and showcase your growth in college applications.  Start _[Building Your Network](./Building-Your-Network)_ now and never stop |
+| High School | Commit to one extracurricular with room to grow across all four LBIT dimensions and showcase your growth in college applications.  Treat classmates as _[teammates, not competitors](./Teammates-or-Competitors)_.  Start _[Building Your Network](./Building-Your-Network)_ now and never stop |
 | Freshman (in college) | Find out what co-op and internship programs your school offers and what it takes to qualify; get to know the faculty in the classes you enjoy most; carry your high school extracurricular into college, or commit to a new one with room to grow across all four LBIT dimensions to showcase your growth to employers |
 | Sophomore | Start co-op as early as you're eligible to get clarity on the career you are pursuing and add domain-specific work experience to your resume; let what you see on the job guide your elective choices |
 | Junior | Keep co-oping; consider an undergrad research project; take on a real leadership role in your extracurricular; start weighing whether grad school fits the career you want |
