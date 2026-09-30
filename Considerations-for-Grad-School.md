@@ -30,7 +30,7 @@ These map cleanly onto the [Leadership, Business, Interpersonal, and Technical (
 
 ## It's a Myth That a Doctoral Degree Pigeon-Holes Your Career
 
-Demand for data-analytic skills is increasing at every level of research and manufacturing, and PhDs are showing up at manufacturing sites in increasing numbers — not just in research centers, which is where the "pigeon-holed" stereotype assumes they stay.
+Demand for data-analytic skills is increasing at every level of research and manufacturing, and PhDs are showing up at manufacturing sites in increasing numbers — not just in research centers and not just in the field of study they started in, which is where the "pigeon-holed" stereotype assumes they stay.
 
 My own [Career Timeline](./Career-Timeline) is the counter-example: a PhD in a genuinely narrow academic subfield — reduced-order dynamic modeling and subspace identification for separation processes — turned into a 27-year career spanning global manufacturing sites (Beaumont, Fawley, Antwerp) at least as much as research environments. The degree didn't lock me into one lab studying one class of problem forever. It was the foundation the rest of the career got built on top of.
 
