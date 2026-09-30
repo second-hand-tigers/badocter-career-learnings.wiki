@@ -20,11 +20,12 @@ If you're responsible for other people's growth and workload, this page gathers 
 | [Full Time Equivalent (FTE) and Work Resourcing](./FTE-and-Work-Resourcing) | Defending a realistic team workload with real staffing-ratio math, instead of quietly asking people to cover the gap with evenings and weekends |
 | [Above the Line](./Work-Life-Balance) | Personal resilience and workload, paired — worth knowing both to model it yourself and to recognize when someone on your team is over the line |
 
-## Continuity
+## Organizational Continuity
 
 | Page | Description |
 |---|---|
-| [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) | Building a role, and a reputation, that survives you handing it off |
+| [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) | Building a role, and a reputation, that survives you handing it off — and keeping the succession list current as people grow, stall, and rotate in and out |
+| [The Failed Expert](./The-Failed-Expert) | The cautionary flip side — what happens when one indispensable person never documents the system or trains a backup |
 
 ## Leading the Conversation
 
