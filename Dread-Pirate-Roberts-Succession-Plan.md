@@ -31,10 +31,11 @@ Having been in a role where I was managing the succession plan pipeline for a se
 ### References
 
 - [https://en.wikipedia.org/wiki/The_Princess_Bride_(film)](https://en.wikipedia.org/wiki/The_Princess_Bride_(film))
+- [Dwight D. Eisenhower — Wikiquote](https://en.wikiquote.org/wiki/Dwight_D._Eisenhower) — "Plans are worthless, but planning is everything" (1957)
 
 ---
 
-_Related: [Technical Career Stages](./Technical-Career-Stages) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_
+_Related: [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [The Needs of the Many](./The-Needs-of-the-Many) · [The Failed Expert](./The-Failed-Expert) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
 
 ---
 
