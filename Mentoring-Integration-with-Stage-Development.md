@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Mentoring Integration with Stage Development
 
-Mentoring isn't a nice-to-have layered on top of the [Technical Career Stages](./Technical-Career-Stages) model — it's built into how the model actually works. Nobody just ages from Apprentice to Colleague to Expert to Sponsor. Every transition happens because a specific set of developmental experiences, assignments, and mentoring relationships positioned that person for the next stage. Corporate succession planning depends on a strong mentoring culture the same way it depends on any other kind of institutionalized knowledge — which is also why [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) treats mentoring as a Business-dimension activity, not just an Interpersonal one.
+Mentoring isn't a nice-to-have layered on top of the [Technical Career Stages](./Technical-Career-Stages) model — it's built into how the model actually works. Nobody just ages from Apprentice to Colleague to Expert to Sponsor. Every transition happens because a specific set of developmental experiences, assignments, and mentoring relationships positioned that person for the next stage. [Corporate succession planning](./Dread-Pirate-Roberts-Succession-Plan) depends on a strong mentoring culture the same way it depends on any other kind of institutionalized knowledge — which is also why [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) treats mentoring as a Business-dimension activity, not just an Interpersonal one.
 
 Continuous development is expected at every stage, including the top. If anything, mentoring competency matters *more* as your reach grows, not less — the audience for your mentoring gets larger (your own team, then other disciplines, then regional and global peers) even as day-to-day hands-on coaching often becomes a smaller fraction of your time.
 
@@ -59,7 +59,7 @@ I'm an introvert by type (see [Personality & Working Style](./Who-is-Dr-Docter#p
 
 ---
 
-_Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Technical Career Stages](./Technical-Career-Stages) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) · [Communication & Marketing](./Communication-and-Marketing) · [Career Timeline](./Career-Timeline)_
+_Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Technical Career Stages](./Technical-Career-Stages) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) · [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) · [Communication & Marketing](./Communication-and-Marketing) · [Career Timeline](./Career-Timeline)_
 
 ---
 
