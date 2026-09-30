@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Technical Career Stages
 
-A shared vocabulary for talking about where you are in a technical career — and a warning that the later stages are less about technical skill than most engineers expect.
+**A shared vocabulary for talking about where you are in a technical career — and a warning that the later stages are less about technical skill than most engineers expect.**
 
 ## The Four-Stage Model
 
