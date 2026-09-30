@@ -10,7 +10,7 @@ In *The Princess Bride*, "the Dread Pirate Roberts" isn't one person — it's a 
 
 > [Revealing the truth to Buttercup](https://youtu.be/aHZGqBVBCRw?si=OeDwY8IkhLQb02TK&t=19), Westley explains that the actual, original Dread Pirate Roberts has been retired for years, "living like a king in Patagonia" — the name has simply outlived him.
 
-Every ship that surrendered to "Roberts" over those years surrendered to the reputation, not to any specific individual behind it — and that reputation only survived because someone deliberately planned for it to.  Each handoff was staged the same way: the current Roberts identified and mentored his intended successor in all the skills of the trade, the old crew was let go, a new crew was hired, and the retiring Roberts stayed aboard as first mate for a time, calling his successor "Roberts" until the new crew never doubted it.
+Every ship that surrendered to "Roberts" over those years surrendered to the reputation, not to any specific individual behind it — and that reputation only survived because someone deliberately planned for it to.  Each handoff was staged the same way: the current Roberts identified and mentored his intended successor in all the skills of the trade for years, the old crew was let go, a new crew was hired, and the retiring Roberts stayed aboard as first mate for a time, calling his successor "Roberts" until the new crew never doubted it.
 
 ### How it relates to my approach to life and career
 
