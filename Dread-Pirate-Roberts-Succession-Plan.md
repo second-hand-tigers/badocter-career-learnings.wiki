@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Dread Pirate Roberts Succession Plan
 
-**Every role we play is temporary, while a business can run more than a hundred years. Its prosperity, and that of each individual inheriting a role, relies on deliberate succession planning, passing critical Leadership, Business, Interpersonal, and Technical competencies from each generation to the next, so that they become the mentors of tomorrow.**
+**Every role we play is temporary, while a business can run more than a hundred years. Its prosperity, and that of each individual inheriting a role, relies on deliberate succession planning: passing critical Leadership, Business, Interpersonal, and Technical (LBIT) competencies from each generation to the next, so that each becomes the mentors of tomorrow.**
 
 ### The Princess Bride, film, 1987
 
