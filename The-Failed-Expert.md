@@ -24,7 +24,7 @@ I've watched a milder, non-criminal version of this pattern play out more than o
 
 ---
 
-_Related: [Technical Career Stages](./Technical-Career-Stages) · [Stress Management & Resilience](./Stress-Management-and-Resilience) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_
+_Related: [Technical Career Stages](./Technical-Career-Stages) · [Stress Management & Resilience](./Stress-Management-and-Resilience) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan)_
 
 ---
 
