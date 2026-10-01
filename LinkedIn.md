@@ -2,11 +2,9 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # LinkedIn
 
-[Resumes](./Resumes) and [Interview Prep](./Interview-Prep) are both about documents and moments an interviewer sees once. Your LinkedIn profile is different — it's public, it's ongoing, and it's very likely the second thing anyone on an interview team looks at after they read your resume. That makes it worth treating with the same care, and it cuts both ways: I've been on the candidate side of this and, for a lot longer, on the interviewer side.
+[Resumes](./Resumes) and [Interview Prep](./Interview-Prep) are both about documents and moments an interviewer sees once. Your LinkedIn profile is different — it's public, it's ongoing, and it's very likely the second thing anyone on an interview team looks at after they read your resume. That makes it worth treating with the same care, and it cuts both ways: I've been on the candidate side of this and, for a lot longer, on the interviewer side.  Every student should have a LinkedIn profile set up before they need one, not the week before a career fair.
 
-## Setting Up Your Profile
-
-Every student should have a LinkedIn profile set up before they need one, not the week before a career fair.
+## How Interviewers Read Your Profile.
 
 - **The same rule that applies to your resume applies here.** Every entry on your profile is a potential lead-in for the same kind of [probing questions](./Interview-Prep#answering-across-the-four-lbit-dimensions-live) an interviewer would ask off your resume — probing across all four [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) dimensions — so be ready for it. As an interviewer, if I could find a candidate's LinkedIn profile, I always reviewed it. I'd print it out and go through it exactly like I did the resume, looking for items worth asking about from an LBIT perspective.
 - **Any skill you've listed is fair game for a probe.** If your profile says you know something, be ready to speak to it — don't list a skill you can't back up in the room.
