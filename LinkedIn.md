@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # LinkedIn
 
-**LinkedIn profiles are the public professional presence for both job applicants and employers. Both sides reach for those profiles to provide clarity during the recruitment process.  Every student, job applicant, and interviewer needs a LinkedIn account and an effective profile set up long before they need one, not the week before you apply for a position or open a job requisition. **
+**LinkedIn profiles are the public professional presence for both job applicants and employers. Both sides reach for those profiles to provide clarity during the recruitment process.  Every student, job applicant, and interviewer needs a LinkedIn account and an effective profile set up long before they need one, not the week before you apply for a position or open a job requisition.**
 
 [Resumes](./Resumes) is about the document the interviewer sees only during the candidate screening process, and it communicates information in only one direction: applicant --> interviewer. LinkedIn profiles are different — they're public, ongoing, and information is being exchanged in both directions.
 - Job applicants are looking at employer LinkedIn profiles to learn about the team they are trying to join and learn about the interviewers they will be across the table from.  It is likely the thing applicants will immediately lookup after reading the job requisition posted by the hiring manager.  If the job requisition is posted on LinkedIn, the hiring manager's profile page is one mouse-click away.
