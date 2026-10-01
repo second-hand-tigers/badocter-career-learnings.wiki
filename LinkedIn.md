@@ -14,7 +14,7 @@ Every student should have a LinkedIn profile set up before they need one, not th
 
 ## A Before-and-After Example, From My Own Profile
 
-Talk is easy; here's what the LBIT rule above actually looks like applied to a real entry, not a hypothetical one. This is one of my own ExxonMobil positions, exactly as it read on my profile before I did anything to it:
+Here's what the LBIT rule above actually looks like applied to a real entry, not a hypothetical one. This is one of my own ExxonMobil positions, exactly as it read on my profile before I reframed it terms of LBIT:
 
 > **Principal Process Control Engineer** | Jan 2023 – Aug 2025 | Beaumont, Texas<br>
 > Beaumont Complex RTO/DMC fleet value capture and improvement lead<br>
@@ -22,7 +22,7 @@ Talk is easy; here's what the LBIT rule above actually looks like applied to a r
 > Mentoring, people development, succession planning<br>
 > Strategic and tactical asset support & resourcing
 
-That's a duty list — it tells a reader what I was responsible for, not what happened because of it. No outcomes, no numbers, and RTO/DMC means nothing to anyone outside the company. Here's the same role rewritten as LBIT-narrative bullets:
+That's a duty list — it tells a reader what I was responsible for, not what happened because of it. No outcomes, no numbers, and RTO/DMC means nothing to a reader who is outside of process control. Here's the same role rewritten as LBIT-narrative bullets:
 
 > **Principal Process Control Engineer** | Jan 2023 – Aug 2025 | Beaumont, Texas
 > - Led fleet-wide value capture and improvement across the Beaumont Complex's real-time optimization (RTO) and Dynamic Matrix Control (DMC) portfolio, with the team contributing to a sustained fleet value capture exceeding $100MM/yr. *(Business, Leadership, Technical)*
@@ -62,7 +62,7 @@ For years, my own LinkedIn profile was a single stub: "RTO Engineer, 24 years." 
 
 I updated the profile that same evening, breaking the one stub out into the actual assignments behind it, and messaged the candidate to take another look and let me know if it was better. I went on to recommend hiring that person to the management committee. Asking me something that direct took real nerve, and I read it as a sign of exactly the kind of person worth having on a team: someone who will tell you what you need to hear, not just what you'd rather hear — the same instinct behind [not going looking for external blame when the problem is closer to home](./Only-What-You-Take-With-You).
 
-The practical version of the lesson: your own profile is read by exactly the same people you're coaching everyone else to keep an eye on theirs. If you're asking candidates to make their LBIT dimensions visible on a resume, an out-of-date or nearly-blank profile of your own is a poor advertisement for taking the same advice seriously — and the same rule applies to the substance, not just the existence, of what you write. The items in your own career history should cover the LBIT dimensions too, showing you're not just a toolbox of technical skills but someone who delivers business value and shows up as part of a larger team.
+Candidates read your profile the same way you read theirs. If you're expecting candidates to make their LBIT dimensions visible on a resume, an out-of-date or nearly-blank profile of your own is a poor example for them to mirror -- students will be looking for information about potential employers, but they are also looking for examples of what professional profiles look like and frame their profiles similarly. The same rule applies to the substance, not just the existence, of what you write. The items in your own career history should cover the LBIT dimensions, showing you're not just a toolbox of technical skills but someone who delivers business value and shows up as part of a larger team.
 
 ---
 
