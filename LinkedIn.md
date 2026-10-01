@@ -6,7 +6,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 [Resumes](./Resumes) is about the document the interviewer sees only during the candidate screening process, and it communicates information in only one direction: applicant → interviewer. LinkedIn profiles are different — they're public, ongoing, and information is being exchanged in both directions.
 - Job applicants are looking at the hiring team's profiles to learn about the team they are trying to join and learn about the interviewers they will be across the table from.  It is likely the thing applicants will immediately look up after reading the job requisition posted by the hiring manager.  If the job requisition is posted on LinkedIn, the hiring manager's profile page is often one click away.
-- Hiring managers and interviewers will look up the LinkedIn profiles of the candidates that look most promising during the application/resume screening to see if there is any additional information that can help during candidate selection
+- Hiring managers and interviewers will look up the LinkedIn profiles of the candidates that look most promising during the application/resume screening to see if there is any additional information that can help during candidate selection.
 
 I've been on the candidate side of this and, for a lot longer, on the interviewer side. 
 
