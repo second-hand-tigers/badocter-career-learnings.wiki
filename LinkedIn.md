@@ -31,7 +31,7 @@ That's a duty list — it tells a reader what I was responsible for, not what ha
 > - Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans — one of whom took over this role directly as I moved to my next assignment in central engineering. *(Interpersonal, Leadership)*
 > - Balanced strategic and tactical resourcing across the asset base, prioritizing across [X] concurrent units and projects. *(Business, Leadership)*
 
-Same role, same facts — the difference is entirely in whether the reader can tell what happened and why it mattered. The `$100MM/yr` figure there is real and already public on this wiki (see [Who is Dr. Docter?](./Who-is-Dr-Docter#contributions-i-am-most-proud-of)); the bracketed `[X]` is a placeholder for a number I'm not putting on a public page, standing in for wherever your own real figure would go. My full profile, rewritten this way across every role, is its own worked example: [My Resume — A Worked Example](./My-Resume-A-Worked-Example).
+Same role, same facts — the difference is entirely in whether the reader can tell what happened and why it mattered. The $100MM/yr figure there is real and already public on this wiki (see [Who is Dr. Docter?](./Who-is-Dr-Docter#contributions-i-am-most-proud-of)); the bracketed [X] is a placeholder for a number I'm not putting on a public page, standing in for wherever your own real figure would go. My full profile, rewritten this way across every role, is its own worked example: [My Resume — A Worked Example](./My-Resume-A-Worked-Example).
 
 ## Connecting With Your Interview Team
 
