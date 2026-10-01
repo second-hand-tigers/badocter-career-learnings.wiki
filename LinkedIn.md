@@ -7,7 +7,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 ## How Interviewers Read Your Profile
 
 - **The same rule that applies to your resume applies here.** Every entry on your profile is a potential lead-in for the same kind of [probing questions](./Interview-Prep#answering-across-the-four-lbit-dimensions-live) an interviewer would ask off your resume — probing across all four [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) dimensions — so be ready for it. As an interviewer, if I could find a candidate's LinkedIn profile, I always reviewed it. I'd print it out and go through it exactly like I did the resume, looking for items worth asking about from an LBIT perspective.
-- **Any skill you've listed is fair game for a probe, and endorsements don't confirm competency.** I never paid much attention to skill endorsements: I don't know who made them or on what basis. If I wanted to actually test whether a listed skill was real, I did it the same way as everything else on the profile: an LBIT probe during the interview. Don't list a skill you can't back up in the room with an LBIT narrative.
+- **Any skill you've listed is fair game for a probe, and endorsements don't confirm competency.** I never paid much attention to skill endorsements since I don't know who made them or on what basis. If I wanted to actually test whether a listed skill was real, I did it the same way as everything else on the profile: an LBIT probe during the interview. Don't list a skill you can't back up in the room with an LBIT narrative.
 
 ## A Before-and-After Example, From My Own Profile
 
