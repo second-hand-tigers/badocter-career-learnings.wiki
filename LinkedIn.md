@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # LinkedIn
 
-[Resumes](./Resumes) and [Interview Prep](./Interview-Prep) are both about documents and moments an interviewer sees once. Your LinkedIn profile is different — it's public, it's ongoing, and it's very likely the second thing anyone on an interview team looks at after they read your resume. That makes it worth treating with the same care, and it cuts both ways: I've been on the candidate side of this and, for a lot longer, on the interviewer side. Every student should have a LinkedIn profile set up before they need one, not the week before a career fair.
+[Resumes](./Resumes) and [Interview Prep](./Interview-Prep) are both about documents and moments an interviewer sees once. Your LinkedIn profile is different — it's public, it's ongoing, and it's very likely the second thing anyone on an interview team looks at after they read your resume. That makes it worth treating with the same care, and it cuts both ways: I've been on the candidate side of this and, for a lot longer, on the interviewer side. Every student, job applicant, and interviewer should have a LinkedIn profile set up long before they need one, not the week before a career fair.
 
 ## How Interviewers Read Your Profile
 
