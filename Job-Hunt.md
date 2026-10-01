@@ -9,7 +9,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 | [Building Your Network](./Building-Your-Network) | Building relationships before you need them, and using that network to actually land an offer |
 | [Resumes](./Resumes) | Writing resume bullets that already signal all four [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) dimensions, not just Technical |
 | [My Resume — A Worked Example](./My-Resume-A-Worked-Example) | My own career, run through that same formula in full — both the one-page version and the full career version, for comparison |
-| [LinkedIn](./LinkedIn) | Setting up your profile, connecting with your interview team and your network early, keeping posts professional, and keeping your own profile current once you're the one interviewing |
+| [LinkedIn](./LinkedIn) | How applicants and hiring teams size each other up, how interviewers read your profile, building your network early, preparing for your interview team, keeping posts professional, and keeping your own profile current once you're the one interviewing |
 | [Interview Prep](./Interview-Prep) | What your interviewer is actually doing with a script, and how to answer across LBIT live in the room |
 | [Mock Interview Practice](./Mock-Interview-Practice) | A game to actually rehearse LBIT probing with a partner before it counts |
 
