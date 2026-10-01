@@ -30,6 +30,10 @@ That's a duty list — it tells a reader what I was responsible for, not what ha
 
 Same role, same facts — the difference is entirely in whether the reader can tell what happened and why it mattered. The $100MM/yr figure there is real and already public on this wiki (see [Who is Dr. Docter?](./Who-is-Dr-Docter#contributions-i-am-most-proud-of)); the bracketed [X] is a placeholder for a number I'm not putting on a public page, standing in for wherever your own real figure would go. My full profile, rewritten this way across every role, is its own worked example: [My Resume — A Worked Example](./My-Resume-A-Worked-Example).
 
+## Building Your Network Before You Need It
+
+- **Start connecting to professionals at companies and in the field you're interested in well before you're actively job hunting.** A network built the week you need it is a much thinner one than a network built over the years leading up to it — the same point [Building Your Network](./Building-Your-Network#start-building-your-network-now) makes about building relationships generally. Connecting and following early keeps your finger on the pulse of what professionals in your field are working on and talking about, so by the time you start interviewing, you're already familiar with the issues and vocabulary instead of cramming them the night before.
+
 ## Connecting With Your Interview Team
 
 Once you know who's on your interview panel, treat their profiles as homework, not just curiosity.
@@ -41,11 +45,6 @@ Once you know who's on your interview panel, treat their profiles as homework, n
   - Review team member profiles to learn about the team's roles and career paths.
   - While interviewers and hiring managers may see their own LinkedIn profiles as corporate assets with respect to recruiting and connection requests, their team members may not. A "follow" is safer than a connection request.
 - **Identify at least one question specific to each interviewer** — something drawn from their actual background, not a generic question you'd ask anyone. If you can come up with two or three per person, even better: interviewers often cover some of that ground themselves when they introduce who they are, and you don't want your one prepared question to already be answered before you get to ask it.
-
-## Building Your Network Before You Need It
-
-- **Start connecting to professionals at companies and in the field you're interested in well before you're actively job hunting.** A network built the week you need it is a much thinner one than a network built over the years leading up to it — the same point [Building Your Network](./Building-Your-Network#start-building-your-network-now) makes about building relationships generally. Connecting and following early keeps your finger on the pulse of what professionals in your field are working on and talking about, so by the time you start interviewing, you're already familiar with the issues and vocabulary instead of cramming them the night before.
-- **On the receiving end of that, here's how I've always handled it as an interviewer:** I generally accept connection requests from students whose field of study is the same as or related to mine — engineering, broadly. I read a blind request like that as a student doing due diligence, proactively researching potential employers in the field they're trying to break into, not as a stranger with no reason to be in touch.
 
 ## Keep Posts Focused on Professional Topics
 
