@@ -37,7 +37,8 @@ Once you know who's on your interview panel, treat their profiles as homework, n
 - **Connect with your interviewers as soon as you know who they are.** A connection request sent before the interview signals that you're proactively researching the people you're about to sit across from, not scrambling to figure out who they are on your way in.
   - I accepted connection requests from applicants and candidates, and from students generally, not just people we'd already contacted to set up an interview. They're doing their due diligence to prepare, and if I weren't open to that, it would raise the question of why I had a LinkedIn profile as an interviewer at all.
   - Some interviewers don't use LinkedIn regularly, and some hold candidate requests until after a hiring decision, so don't read anything into a pending request.
-- **Once you're connected, look through their connections list for their team members and reach out to them too.** It's the same signal one level deeper — it shows you're researching the actual team and role, not just the individual names on your interview schedule.
+- **Once you're connected with the interviewers, look through their connections list for their team members and review their profiles to learn about the team and their role, but don't make a connection request.**
+  - While interviewers and hiring managers may see their own LinkedIn profiles as corporate assets with respect to recruiting, their team members may not. A "follow" is safer than a connection request.
 - **Identify at least one question specific to each interviewer** — something drawn from their actual background, not a generic question you'd ask anyone. If you can come up with two or three per person, even better: interviewers often cover some of that ground themselves when they introduce who they are, and you don't want your one prepared question to already be answered before you get to ask it.
 
 ## Building Your Network Before You Need It
