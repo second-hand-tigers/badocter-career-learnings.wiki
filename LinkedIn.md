@@ -19,14 +19,14 @@ Here's what the LBIT rule above actually looks like applied to a real entry, not
 > Mentoring, people development, succession planning<br>
 > Strategic and tactical asset support & resourcing
 
-That's a duty list — it tells a reader what I was responsible for, not what happened because of it. No outcomes, no numbers, and RTO/DMC means nothing to a reader who is outside of process control. Here's the same role rewritten as LBIT-narrative bullets:
+That's a duty list — it tells a reader what I was responsible for, not what happened because of it. No outcomes, no numbers, and RTO/DMC means nothing to a reader who is outside of process control. Here's the same role rewritten as LBIT-narrative bullets (_italicized performance dimensions are provided below for reference and would not be in the actual LinkedIn entry_):
 
 > **Principal Process Control Engineer** | Jan 2023 – Aug 2025 | Beaumont, Texas
 > - Led fleet-wide value capture and improvement across the Beaumont Complex's real-time optimization (RTO) and Dynamic Matrix Control (DMC) portfolio, with the team contributing to a sustained fleet value capture exceeding $100MM/yr. *(Business, Leadership, Technical)*
-> - Directed the innovation and rollout of new optimization technology and work processes across the site, institutionalizing them as the site standard. *(Technical, Leadership)*
-> - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention across RTO projects and sustainment at Beaumont — the approach was adopted as the company standard for managing the global RTO fleet the following year. *(Technical, Leadership)*
-> - Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans — one of whom took over this role directly as I moved to my next assignment in central engineering. *(Interpersonal, Leadership)*
-> - Balanced strategic and tactical resourcing across the asset base, prioritizing across [X] concurrent units and projects. *(Business, Leadership)*
+> - Directed the innovation and rollout of new optimization technology and work processes across the site, institutionalizing them as the site standard. *(Leadership, Business, Technical)*
+> - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention across RTO projects and sustainment at Beaumont — the approach was adopted as the company standard for managing the global RTO fleet the following year. *(Leadership, Business, Interpersonal)*
+> - Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans — one of whom took over this role directly as I moved to my next assignment in central engineering. *(Leadership, Business, Interpersonal)*
+> - Balanced strategic and tactical resourcing across the asset base, prioritizing across a dozen business teams and multiple projects. *(Leadership, Business)*
 
 Same role, same facts — the difference is entirely in whether the reader can tell what happened and why it mattered. The $100MM/yr figure there is real and already public on this wiki (see [Who is Dr. Docter?](./Who-is-Dr-Docter#contributions-i-am-most-proud-of)); the bracketed [X] is a placeholder for a number I'm not putting on a public page, standing in for wherever your own real figure would go. My full profile, rewritten this way across every role, is its own worked example: [My Resume — A Worked Example](./My-Resume-A-Worked-Example).
 
