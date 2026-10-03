@@ -9,7 +9,7 @@ If you're responsible for other people's growth and workload, this page gathers 
 | Page | Description |
 |---|---|
 | [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) | The Leadership, Business, Interpersonal, and Technical (LBIT) framework — useful for building someone else's development plan, not just your own |
-| [Teammates or Competitors](./Teammates-or-Competitors) | Why a technically strong lone wolf needs behavioral goals, and why keeping their development plan short and balanced keeps technical from crowding out the rest |
+| [Teammates or Competitors?](./Teammates-or-Competitors) | Why a technically strong lone wolf needs behavioral goals, and why keeping their development plan short and balanced keeps technical from crowding out the rest |
 | [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) | How mentoring needs to change as the person you're mentoring moves through career stages |
 | [Technical Career Stages](./Technical-Career-Stages) | The Apprentice → Colleague → Expert → Sponsor model, for calibrating where someone actually is |
 
