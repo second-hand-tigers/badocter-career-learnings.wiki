@@ -20,7 +20,7 @@ If you have ever wondered why student athletes seem to be preferred to pure acad
 
 ## Engaging with groups early is a critical enabler
 
-Getting involved in an extracurricular activity is among the most effective ways to learn the importance of teamwork to reach a shared goal and practicing how to work together effectively with peers.  I give examples from my own background in the Boy Scouts (now Scouting America) as well as sports and band (see _[Extracurriculars](./Extracurriculars)_), but somehow the message of working effectively with peers did not fully stick (see _[Teammates or Competitors](./Teammates-or-Competitors)_ for why) or translate into the professional conduct of my early career.  Even having failed to fully learn those lessons, once I did see the light, I frequently referred back to the lessons of those activities as a reference for how to approach challenges I was currently facing, so those learnings were not wasted, they simply took a bit longer to kick in in other facets of my life.
+Getting involved in an extracurricular activity is among the most effective ways to learn the importance of teamwork to reach a shared goal and practicing how to work together effectively with peers.  I give examples from my own background in the Boy Scouts (now Scouting America) as well as sports and band (see _[Extracurriculars](./Extracurriculars)_), but somehow the message of working effectively with peers did not fully stick (see _[Teammates or Competitors?](./Teammates-or-Competitors)_ for why) or translate into the professional conduct of my early career.  Even having failed to fully learn those lessons, once I did see the light, I frequently referred back to the lessons of those activities as a reference for how to approach challenges I was currently facing, so those learnings were not wasted, they simply took a bit longer to kick in in other facets of my life.
 
 ### How to proceed
 
@@ -53,7 +53,7 @@ The other part of stage 4 is ensuring institutionalization of the learnings acro
 
 ---
 
-_Related: [Making the Most of College](./Making-the-Most-of-College) · [Teammates or Competitors](./Teammates-or-Competitors) · [Extracurriculars](./Extracurriculars) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Technical Career Stages](./Technical-Career-Stages) · [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan)_
+_Related: [Making the Most of College](./Making-the-Most-of-College) · [Teammates or Competitors?](./Teammates-or-Competitors) · [Extracurriculars](./Extracurriculars) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Technical Career Stages](./Technical-Career-Stages) · [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan)_
 
 ---
 
