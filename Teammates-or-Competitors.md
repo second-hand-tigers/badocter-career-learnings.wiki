@@ -4,7 +4,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 **The answer is "Teammates."  It is a lesson that I learned only at great personal cost after a decade of help from several mentors and supervisors, and the clarity provided by a structured feedback system where I was both the "reviewee" and "reviewer."**
 
-My biggest early career developmental challenges were poor interpersonal skills and less than adequate team engagement (see _[Building Your Network](./Building-Your-Network#start-building-your-network-now)_), and despite candid feedback from my co-op supervisor during college that it was a problem, I did not readily accept it and work to close the issue until much later.  Those behaviors did not start in college; the foundation had been laid much earlier, all the way back to middle school, and perhaps earlier.
+My biggest early career developmental challenges were poor interpersonal skills and inadequate team engagement (see _[Building Your Network](./Building-Your-Network#start-building-your-network-now)_), and despite candid feedback from my co-op supervisor during college that it was a problem, I did not readily accept it and work to close the issue until much later.  Those behaviors did not start in college; the foundation had been laid much earlier, all the way back to middle school, and perhaps earlier.
 
 ## What changed in middle school
 
@@ -12,7 +12,7 @@ I was a good student in elementary school (K-5) and had a diverse group of frien
 
 I don't know for sure what the trigger in 6th grade was, but I do know that is when I became hyper-competitive with respect to grades, and I think 6th grade was when class ranking metrics like GPA became advertised.  Honor rolls were published in the local newspaper.  In the high school foyer, there was a bulletin board that showed the rank list of everyone in the class relative to everyone else.  I think I finished 6th in my high school's graduating class of 250+ -- everyone knew down to the person who was ahead of them and the order, and the top were all gunning for each other.
 
-I started to view my classmates as the competition to beat and consequently adopted a strategy of working by myself rather than with them - after all how was I going to beat them if I was helping them get better at the same time that I was.  Looking back this was the worst possible strategy, and it cost me many friendships that I had in earlier years.  Despite being in a large group activity like band throughout high school, by graduation I had no close friends, and in the decades since, no more than an occasional Facebook message from any of them.  I had become the lone wolf that could function at a high level of skill in a group but was not a team player in the holistic sense.  This pattern continued through college and grad school, finishing both without any relationships with my peers that persisted and essentially no network of peers.  The only relationships that persisted were with mentors.
+I started to view my classmates as the competition to beat and consequently adopted a strategy of working by myself rather than with them -- after all how was I going to beat them if I was helping them get better at the same time that I was.  Looking back this was the worst possible strategy, and it cost me many friendships that I had in earlier years.  Despite being in a large group activity like band throughout high school, by graduation I had no close friends, and in the decades since, no more than an occasional Facebook message from any of them.  I had become the lone wolf that could function at a high level of skill in a group but was not a team player in the holistic sense.  This pattern continued through college and grad school, finishing both without any relationships with my peers that persisted and essentially no network of peers.  The only relationships that persisted were with mentors.
 
 ## Mentors began to intervene
 
@@ -38,7 +38,7 @@ When I later became a first line supervisor and was helping team members craft t
 
 ## What you can do now
 
-The LBIT performance dimensions, and the approach to strategically grow them in balance at any stage of life, are discussed at length in _[Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals)_.  Your mission, if you choose to accept it, is to start doing that process now regardless of the stage of life you are in.  Choose well.
+The LBIT performance dimensions, and the approach to strategically grow them in balance at any stage of life, are discussed at length in _[Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals)_.  Your mission, if you choose to accept it, is to start doing that process now regardless of the stage of life you are in.
 
 Correcting behavioral challenges is among the toughest challenges to overcome, but with feedback from mentors and systematic objective setting backed by real work that exercises those skills, it can be accomplished.  It is a marathon, not a sprint, and it is a journey that you will be on your whole life.  When you master those behaviors in yourself, continue that journey to become the mentor of tomorrow, guiding the next generation through those same challenges.
 
