@@ -53,7 +53,7 @@ One of the keys with Scouting is that the through-line builds toward the Eagle a
 One of my regrets is that when I entered high school, I quit Scouting just short of reaching Eagle in favor of taking up other clubs.  Looking back, I should have dug deeper and spent the couple of months it would have taken to earn the Eagle.  Without that, I felt I could not effectively use my Scouting experience on applications.  That being said, I learned an important lesson about not quitting, though it was not until much later that the lesson finally sank in.   
 
 ## Scouting is also not the only answer
-Many activities and clubs can support a development through-line as rich as that of Scouting.  Sports, band, and theater, if structured well, can more than do it (my own experience in Taekwondo and band being examples), requiring the students on the field or stage to operate together at a distance from adult sponsors.  With mentoring exercising all four dimensions simultaneously, organizations like **Big Brothers Big Sisters** provide excellent opportunity and demonstrate taking ownership of meeting society's needs.  It is more difficult to list a club where such development is not possible; students and adult sponsors will need to be more proactive to identify and pursue those development opportunities in clubs where no formal structure is built in.
+Many activities and clubs can support a development through-line as rich as that of Scouting.  Sports, band, and theater, if structured well, can more than do it.  My experiences in Taekwondo and band are examples requiring students on the field or stage to operate together at a distance from adult sponsors, although those alone didn't keep me from becoming a lone wolf (see _[Teammates or Competitors?](./Teammates-or-Competitors)_).  With mentoring exercising all four dimensions simultaneously, organizations like **Big Brothers Big Sisters** provide excellent opportunity and demonstrate taking ownership of meeting society's needs.  It is more difficult to list a club where such development is not possible; students and adult sponsors will need to be more proactive to identify and pursue those development opportunities in clubs where no formal structure is built in.
 
 ## What about a part-time job?
 
@@ -73,7 +73,7 @@ The preceding section is not meant to imply there should be no alone time, but t
 
 ---
 
-_Related: [Making the Most of College](./Making-the-Most-of-College) · [Getting Graded on Group Projects is Fair](./Getting-Graded-on-Group-Projects-is-Fair) · [Resumes](./Resumes) · [Interview Prep](./Interview-Prep) · [Mock Interview Practice](./Mock-Interview-Practice) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Cooperative Education](./Cooperative-Education) · [The Rest of the Speech](./The-Rest-of-the-Speech) · [Stress Management & Resilience](./Stress-Management-and-Resilience)_
+_Related: [Making the Most of College](./Making-the-Most-of-College) · [Getting Graded on Group Projects is Fair](./Getting-Graded-on-Group-Projects-is-Fair) · [Resumes](./Resumes) · [Interview Prep](./Interview-Prep) · [Mock Interview Practice](./Mock-Interview-Practice) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Cooperative Education](./Cooperative-Education) · [The Rest of the Speech](./The-Rest-of-the-Speech) · [Stress Management & Resilience](./Stress-Management-and-Resilience) · [Teammates or Competitors?](./Teammates-or-Competitors)_
 
 ---
 
