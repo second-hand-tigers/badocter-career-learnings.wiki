@@ -16,7 +16,7 @@ This isn't theoretical for me on the other side of it, either. My own advisor at
 
 Whoever is funding your advisor's work is one of the most likely sources of your first job after graduation. Talk and present to them every chance you get — a funded research relationship is a standing, recurring opportunity to build your network before you've even started your career, not just a line on a grant budget.
 
-Again, this is the actual [network-building story](./Building-Your-Network#start-building-your-network-now) already told on this wiki: my Lehigh research was jointly funded by Exxon, Air Products, Praxair, and BOC, with progress presented to that group every six months. One of the Exxon representatives in that room later recommended me to his managers, which set up the interview for the job I landed, and became one of my closest mentors for the next 15 years.
+Again, this is the actual [network-building story](./Building-Your-Network#start-building-your-network-now) already told on this wiki: my Lehigh research was jointly funded by Exxon, Air Products, Praxair, and BOC, with progress presented to that group every six months. One of the Exxon representatives, AC2, in that room later recommended me to his managers, which set up the interview for the job I landed, and became one of my closest mentors for the next 15 years.
 
 ## Recognize the Universal Skills Graduate Work Develops
 
