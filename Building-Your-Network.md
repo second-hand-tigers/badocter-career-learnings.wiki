@@ -37,11 +37,11 @@ None of that was planned. All of it mattered. The Air Products internship is the
 - **Be professional with everyone, not just people who can hire you today.** Anyone you interact with is a potential future employment decision maker, and the relationship network gets denser as you gain experience. You may be 1-3 connections away from anyone in your discipline in industry. Don't burn bridges.
 - **Landing the job is the beginning of the interview, not the end of it.** You'll be evaluated many more times over the course of your career than you were during the hiring process.
 - **Present, present, present.** Visibility compounds.
-- **Never stop networking.** Building your network is a lifetime habit. Relationships with teachers and coaches (see _[Extracurriculars](./Extracurriculars)_) in high school can open up college opportunities most in line with your interests and aptitudes, some of which you didn't know existed. The same applies to college connections leading to employment or grad school, and to each of those networks leading to the next assignment or promotion in the workplace.
+- **Never stop networking.** Building your network is a lifetime habit. Relationships with teachers and coaches (see _[Extracurriculars](./Extracurriculars)_) in high school can open up college opportunities most in line with your interests and aptitudes, some of which you didn't know existed. The same applies to college connections leading to employment or grad school, and to each of those networks leading to the next assignment or promotion in the workplace. On the social media side, [LinkedIn](./LinkedIn#building-your-network-before-you-need-it)) has become an important networking platform for a key networking platform for job seekers and employers alike.
 
 ---
 
-_Related: [The Job Hunt](./Job-Hunt) · [Communication & Marketing](./Communication-and-Marketing) · [Resumes](./Resumes) · [Interview Prep](./Interview-Prep) · [LinkedIn](./LinkedIn) · [Career Timeline](./Career-Timeline) · [Only What You Take With You](./Only-What-You-Take-With-You) · [Teammates or Competitors?](./Teammates-or-Competitors)_
+_Related: [The Job Hunt](./Job-Hunt) · [Communication & Marketing](./Communication-and-Marketing) · [Resumes](./Resumes) · [Interview Prep](./Interview-Prep) · [LinkedIn](./LinkedIn) · [Career Timeline](./Career-Timeline) · [Only What You Take With You](./Only-What-You-Take-With-You) · [Teammates or Competitors?](./Teammates-or-Competitors) · [LinkedIn](./LinkedIn)_
 
 ---
 
