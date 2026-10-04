@@ -46,6 +46,11 @@ When I later became a first line supervisor and was helping team members craft t
 
 The LBIT performance dimensions, and the approach to strategically grow them in balance at any stage of life, are discussed at length in _[Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals)_.  Your mission, if you choose to accept it, is to start doing that process now regardless of the stage of life you are in.
 
+To make inroads specifically on developing teamwork, there are several things you can do right now to
+- If you view the best students or coworkers in your school or workplace as the enemy to be beaten and avoided because you though that was the winning strategy, after reading this article you will know it actually sabotages you. 
+  - You can reverse that course today to start connecting, collaborating, and lifting your classmates/teammates
+  - You will need help to stay on course and develop the new skills that you don't yet know that you don't have. Discuss the situation with a coach, teacher, supervisor and mentor -- that you know you have a problem and need input on a developmental plan that will position you and the team for future success 
+
 Correcting behavioral challenges is among the toughest challenges to overcome, but with feedback from mentors and systematic objective setting backed by real work that exercises those skills, it can be accomplished.  It is a marathon, not a sprint, and it is a journey that you will be on your whole life.  When you master those behaviors in yourself, continue that journey to become the mentor of tomorrow, guiding the next generation through those same challenges.
 
 ---
