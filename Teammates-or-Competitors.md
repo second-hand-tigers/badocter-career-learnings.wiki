@@ -44,7 +44,7 @@ When I later became a first line supervisor and was helping team members craft t
 
 ## What you can do now
 
-The LBIT performance dimensions, and the approach to strategically grow them in balance at any stage of life, are discussed at length in _[Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals)_.  Your mission, if you choose to accept it, is to start doing that process now regardless of the stage of life you are in.
+The LBIT performance dimensions, and the approach to strategically grow them in balance at any stage of life, are discussed at length in _[Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals)_.  Your mission, if you choose to accept it, is to apply that process to developing teamwork skills now regardless of the stage of life you are in.
 
 If you've treated the best students or coworkers around you as rivals to beat and avoid, you now know that strategy works against you. 
 
