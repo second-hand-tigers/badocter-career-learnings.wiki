@@ -6,9 +6,9 @@ Resilience doesn't get talked about as a career skill nearly as often as it shou
 
 ## What I Was Like Before I Learned Resilience
 
-During my first co-op job in 1990 — the [Quantum Chemical assignment](./Career-Timeline) that shows up early on the Career Timeline — I collapsed at work from an anxiety attack. My boss told me, not gently, that I needed to calm down or I was going to have a heart attack before I turned 30.
+In 1990, partway through my co-op rotations at [Quantum Chemical](./Career-Timeline#chemical-engineering-intern), I collapsed at work from an anxiety attack. My boss, S.L., told me bluntly that I needed to calm down or I was going to have a heart attack before I turned 30.
 
-That got my attention, but it didn't fix anything by itself. It took real coaching and a lot of practice before I landed on coping strategies that actually worked for me. I haven't had a health issue related to it since I finished grad school in 1998. That doesn't mean the tendency went away — I still feel the pull toward the dark side of it sometimes. What changed is that I now have real discipline around actually using the strategies that keep it in balance, instead of white-knuckling through and hoping.
+That got my attention, but it didn't fix anything by itself. It took the better part of eight years of coaching — from S.L. and J.H. at Quantum; [Grandmaster Kim](./Extracurriculars#example-1---sports) in Taekwondo; J.J. and L.D. in grad school — and practice before I landed on coping strategies that consistently worked for me, and I haven't had a health issue related to it since I finished grad school in 1998. That doesn't mean the tendency went away; I still feel the pull toward the dark side sometimes. What changed is that I now have real discipline around using the strategies that keep it in balance, instead of white-knuckling through and hoping.
 
 ## Exercise and Meditation
 
