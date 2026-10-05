@@ -10,7 +10,7 @@ Long before I had a job title worth putting on a business card, people around me
 
 ### Undergrad: One Recommendation That Made My Career
 
-I took advanced coursework in optimization and process control. The Real Time Optimization professor offered me an informal assistant role to set up simulations and run cases supporting their research. That professor is the one who suggested that I apply to Lehigh University for grad school. That one piece of advice from one relationship was the make-or-break of my career because every other grad program I applied to rejected me.
+I took advanced coursework in optimization and process control. The Real Time Optimization professor offered me an undergrad research project to set up simulations and run cases supporting their research. That professor is the one who suggested that I apply to Lehigh University for grad school. That one piece of advice from one relationship was the make-or-break of my career because every other grad program I applied to rejected me.
 
 ### Co-op: Mentors Who Saw the Gap 
 
@@ -18,7 +18,7 @@ Cincinnati's co-op program ran students through alternating three-month work rot
 
 ### Grad School: Funders Are Stakeholders
 
-My research, under advisor Christos Georgakis, was jointly funded by Exxon, Air Products, Praxair, and BOC, and I presented progress to that group of funders every six months. That's a real, low-stakes way to practice [no idea sells itself](./Communication-and-Marketing#no-idea-sells-itself) before your career even starts. Research funders are stakeholders, and a six-month check-in is a marketing exercise whether you think of it that way or not. My advisor was very savvy about marketing and earned a reputation among the faculty as a salesman — and he had the results to show for it. He had funding for 10 students when many faculty could support only 1 or 2, and all of his students had jobs landed before graduating, nearly all with the companies funding the work.  The Exxon representative (referred to by the initials AC2 on other pages) recommended me to his managers, setting up the interview that landed the career I spent the next 27 years in.  That rep became one of my closest mentors for the next 15 years until he retired; we ended up co-teaching the _Basic Controls Engineer Training_ course together. 
+My research, under advisor Christos Georgakis, was jointly funded by Exxon, Air Products, Praxair, and BOC, and I presented progress to that group of funders every six months. That's a real, low-stakes way to practice [no idea sells itself](./Communication-and-Marketing#no-idea-sells-itself) before your career even starts. Research funders are stakeholders, and a six-month check-in is a marketing exercise whether you think of it that way or not. My advisor was very savvy about marketing and earned a reputation among the faculty as a salesman — and he had the results to show for it. He had funding for 10 students when many faculty could support only 1 or 2, and all of his students had jobs landed before graduating, nearly all with the companies funding the work (see _[Know Who Funds Your Professor's Research](./Considerations-for-Grad-School#know-who-funds-your-professors-research)_).  The Exxon representative (referred to by the initials AC2 on other pages) recommended me to his managers, setting up the interview that landed the career I spent the next 27 years in.  That rep became one of my closest mentors for the next 15 years until he retired; we ended up co-teaching the _Basic Controls Engineer Training_ course together. 
 
 ### The Connection I Didn't Know Was Happening: The Hiring Manager's Son
 
@@ -32,7 +32,7 @@ None of that was planned. All of it mattered. The Air Products internship is the
 
 ## Pro-Tips for Landing an Offer
 
-- **Build and leverage your network deliberately.** Co-ops and internships are one of the most effective tools available to you for this — use them as such, not just as résumé lines.
+- **Build and leverage your network deliberately.** Co-ops and internships are one of the most effective tools available to you for this — use them as such, not just as résumé lines (see _[Cooperative Education](./Cooperative-Education)_).
 - **Establish relationships with people already working in the field you want to get into.** If you're a grad student, that includes the people funding your research — see above.
 - **Be professional with everyone, not just people who can hire you today.** Anyone you interact with is a potential future employment decision maker, and the relationship network gets denser as you gain experience. You may be 1-3 connections away from anyone in your discipline in industry. Don't burn bridges.
 - **Landing the job is the beginning of the interview, not the end of it.** You'll be evaluated many more times over the course of your career than you were during the hiring process.
