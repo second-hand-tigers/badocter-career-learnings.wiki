@@ -32,16 +32,15 @@ None of that was planned. All of it mattered. The Air Products internship is the
 
 ## Pro-Tips for Landing an Offer
 
-- **Build and leverage your network deliberately.** Co-ops and internships are one of the most effective tools available to you for this — use them as such, not just as résumé lines (see _[Cooperative Education](./Cooperative-Education)_).
-- **Establish relationships with people already working in the field you want to get into.** If you're a grad student, that includes the people funding your research — see above.
-- **Be professional with everyone, not just people who can hire you today.** Anyone you interact with is a potential future employment decision maker, and the relationship network gets denser as you gain experience. You may be 1-3 connections away from anyone in your discipline in industry. Don't burn bridges.
+- **Build and leverage your network deliberately.** Co-ops and internships are one of the most effective tools available to you for this — use them as such, not just as résumé lines (see _[Cooperative Education](./Cooperative-Education)_).  If you're a grad student, your network should include the people funding your research (see _[Know Who Funds Your Professor's Research](./Considerations-for-Grad-School#know-who-funds-your-professors-research)_).
+- **Be professional with everyone, not just people who can hire you today.** Anyone you interact with is a potential future employment decision maker, and the relationship network gets denser as you gain experience — see the teaching assistant story above.
 - **Landing the job is the beginning of the interview, not the end of it.** You'll be evaluated many more times over the course of your career than you were during the hiring process.
-- **Present, present, present.** Visibility compounds.
+- **Present, present, present.** Every presentation you give highlights the value you add, demonstrates communication and advocacy capability that every employer is looking for, and improves your skill level. (see [Presentations and Public Speaking](./Presentations-and-Public-Speaking))
 - **Never stop networking.** Building your network is a lifetime habit. Relationships with teachers and coaches (see _[Extracurriculars](./Extracurriculars)_) in high school can open up college opportunities most in line with your interests and aptitudes, some of which you didn't know existed. The same applies to college connections leading to employment or grad school, and to each of those networks leading to the next assignment or promotion in the workplace. On the social media side, [LinkedIn](./LinkedIn#building-your-network-before-you-need-it) has become a key networking platform for job seekers and employers alike.
 
 ---
 
-_Related: [The Job Hunt](./Job-Hunt) · [Communication & Marketing](./Communication-and-Marketing) · [Resumes](./Resumes) · [Interview Prep](./Interview-Prep) · [LinkedIn](./LinkedIn) · [Career Timeline](./Career-Timeline) · [Only What You Take With You](./Only-What-You-Take-With-You) · [Teammates or Competitors?](./Teammates-or-Competitors) · [Cooperative Education](Cooperative-Education) · [Considerations for Grad School](./Considerations-for-Grad-School) · [Presentations and Public Speaking](./Presentations-and-Public-Speaking) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_
+_Related: [The Job Hunt](./Job-Hunt) · [Communication & Marketing](./Communication-and-Marketing) · [Resumes](./Resumes) · [Interview Prep](./Interview-Prep) · [LinkedIn](./LinkedIn) · [Career Timeline](./Career-Timeline) · [Only What You Take With You](./Only-What-You-Take-With-You) · [Teammates or Competitors?](./Teammates-or-Competitors) · [Cooperative Education](./Cooperative-Education) · [Considerations for Grad School](./Considerations-for-Grad-School) · [Presentations and Public Speaking](./Presentations-and-Public-Speaking) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_
 
 ---
 
