@@ -23,11 +23,11 @@ Exercise has the added benefit of real physical health effects, but it isn't acc
 - **Knowing when to say "no" is a balance, not a formula.** It takes courage of conviction on one side and sound business judgment on the other.
 - **Project manpower-days do not equal calendar days.** Build in a realistic allowance for day-to-day interruptions (a 10-day task rarely finishes in 10 calendar days) rather than assuming a clean, linear timeline.
 - **Mature technologies come with real rules of thumb for base sustainment.** Expect something like 0.2 Full Time Equivalent (FTE) engineers per Dynamic Matrix Control (DMC) application, 0.25 FTE per Real Time Optimization (RTO) application, and so on. Become familiar with the rules of thumb of your discipline. Once the base load is honestly accounted for, whatever's left is what you have available for new initiatives, not before.
-- **If a rule of thumb doesn't exist, take ownership of creating one.** Track actual effort against your estimates and work with your team and supervisor to align on new rules of thumb to better estimate workload in plans.  
+- **If a rule of thumb doesn't exist, take ownership of creating one.** Track actual effort against your estimates and work with your team and supervisor to align on new rules of thumb to better estimate workload in plans.
 
 Day-to-day happens. The plan is a plan, not a guarantee, and pretending otherwise is its own source of stress.
 
-That FTE math isn't just a rule of thumb — it's the difference between a defensible plan and a plan that quietly assumes everyone works evenings and weekends to make the numbers add up. Chronic over-commitment is one of the most direct paths from "manageable stress" to burnout and regretted attrition, which is why resource planning is worth treating as seriously as any other stress-management skill. See [FTE and Work Resourcing](./FTE-and-Work-Resourcing) for the full framework and a worked example.
+That base-load math is the difference between a defensible plan and one that quietly assumes everyone works evenings and weekends to make the numbers add up. Chronic over-commitment is one of the most direct paths from "manageable stress" to burnout and regretted attrition, which is why resource planning is worth treating as seriously as any other stress-management skill. See [FTE and Work Resourcing](./FTE-and-Work-Resourcing) for the full framework and a worked example.
 
 ## Downtime
 
