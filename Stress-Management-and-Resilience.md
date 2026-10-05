@@ -18,11 +18,12 @@ Exercise has the added benefit of real physical health effects, but it isn't acc
 
 ## Work Management and Prioritization
 
-- **Be realistic about what actually fits** in a tactical plan — know what's above the line and what's below it.
-- **Under-promise, over-deliver.**
-- **Knowing when to say "no" is a balance**, not a formula — courage of conviction on one side, sound business judgment on the other.
-- **Project manpower-days do not equal calendar days.** Build in a reasonable day-to-day break-in rate rather than assuming a clean, linear timeline.
-- **Mature technologies come with real rules of thumb for base sustainment** — something like 0.2 Full Time Equivalent (FTE) engineers per Dynamic Matrix Control (DMC) application, 0.25 FTE per Real Time Optimization (RTO) application, and so on. Once that base load is honestly accounted for, whatever's left is what you actually have available for new initiatives, not before.
+- **Be realistic about what fits in the tactical plan.** Know what's [above the line and what's below it](./FTE-and-Work-Resourcing#resolving-the-gap).
+- **Under-promise, over-deliver.** Padding your commitments is what keeps an ordinary bad week from turning into a missed deadline and a fire drill.
+- **Knowing when to say "no" is a balance, not a formula.** It takes courage of conviction on one side and sound business judgment on the other.
+- **Project manpower-days do not equal calendar days.** Build in a realistic allowance for day-to-day interruptions (a 10-day task rarely finishes in 10 calendar days) rather than assuming a clean, linear timeline.
+- **Mature technologies come with real rules of thumb for base sustainment.** Expect something like 0.2 Full Time Equivalent (FTE) engineers per Dynamic Matrix Control (DMC) application, 0.25 FTE per Real Time Optimization (RTO) application, and so on. Become familiar with the rules of thumb of your discipline. Once the base load is honestly accounted for, whatever's left is what you have available for new initiatives, not before.
+- **If a rule of thumb doesn't exist, take ownership of creating one.** Track actual effort against your estimates and work with your team and supervisor to align on new rules of thumb to better estimate workload in plans.  
 
 Day-to-day happens. The plan is a plan, not a guarantee, and pretending otherwise is its own source of stress.
 
