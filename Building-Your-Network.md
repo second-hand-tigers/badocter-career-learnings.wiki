@@ -28,7 +28,7 @@ Unbeknownst to me, while I was a Teaching Assistant in grad school for William L
 
 I had a three-month internship at Air Products, one of the companies funding my research. The objective was to better connect industrial practice to the academic work.  I did solid technical work there (or at least I thought I did), and nothing else. I stayed in my lane, kept my head down, didn't build a single relationship worth keeping, and left without an offer. It's the one stop on my [Career Timeline](./Career-Timeline) I still flag with an "X" when I tell this story — not because the work was bad, but because the network-building was completely absent, and I didn't even notice the gap at the time.  Many years later, as a supervisor, I looked back on that period and realized I wouldn't have hired me either — a lone wolf and not a team player (see _[Teammates or Competitors?](./Teammates-or-Competitors)_). It took me years to see it that way; for a long time I blamed the economy or the interviewer instead. That realization is its own story: see [Only What You Take With You](./Only-What-You-Take-With-You), where the enemy in the cave turns out to be wearing my own face. 
 
-None of these relationships was planned, but all of them mattered. Remove any one of them, and my career would look very different today.
+None of these relationships was planned, each one too time to build, and all of them mattered. Neglect any one of them, like my networking lapse at Air Products, and my career would look very different today.
 
 ## Pro-Tips for Networking
 
