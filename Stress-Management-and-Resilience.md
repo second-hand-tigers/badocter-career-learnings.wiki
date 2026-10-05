@@ -44,7 +44,7 @@ From the corporate side, vacation is part of your compensation package specifica
 Work-life balance — real time with friends and family, actual hobbies, not just fewer work hours — is what keeps you recharged enough to hit the next day running. It's not the opposite of career performance. It's a component of it.
 
 - I am an introvert, as is about half of the U.S. population, according to the _Myers-Briggs Type Indicator (MBTI) Manual_.
-- Introverts spend a large part of their workday operating as extraverts: meetings, emails, instant messages, all requiring social engagement that consumes emotional capacity as the day progresses. That capacity requires downtime on a daily basis to be restored. There are even some meetings that I come out of where I need to take a 20-minute walk to digest and reflect before I move on to the next task.
+- Introverts spend a large part of their workday operating as extraverts: meetings, emails, instant messages, all requiring social engagement that consumes emotional capacity as the day progresses. That capacity requires downtime on a daily basis to be restored. There are some meetings that I come out of where I need to take a 20-minute walk to digest and reflect before I move on to the next task.
 - Recharging doesn't always mean getting away from the people you work with — celebrating a win over lunch with the team is its own kind of recreation, not a diluted version of real downtime.
 
 ---
