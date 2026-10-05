@@ -12,7 +12,7 @@ That got my attention, but it didn't fix anything by itself. It took the better 
 
 ## Exercise and Meditation
 
-I learned exercise and meditation at the same place and at the same time: Hong Kong Kim's Black Belt Academy. Martial arts and meditation both get labeled "mystical," but their effectiveness at reducing anxiety and stress doesn't rely on anything magical. 
+I learned exercise and meditation at the same place and at the same time: Hong Kong Kim's Black Belt Academy. Martial arts and meditation both get labeled "mystical," but their effectiveness at reducing anxiety and stress doesn't rely on anything magical.
 
 The way I came to think about it: both work the same underlying trick.
 
@@ -41,7 +41,17 @@ Truly getting away from work is what lets you recharge. If you're still on call,
 
 From the corporate side, vacation is part of your compensation package specifically because it retains employees and reduces the performance drops that come from burnout. It's also worth seeing your own vacation as an opportunity for someone else to develop: your time away is when a backfill gets to stretch into your role. If there's genuinely nobody capable of covering for you, that's not a compliment to how essential you are — it's a succession-plan vulnerability. It's yours to flag and help close by documenting and training a backup, and line management's to resource (see _[Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan)_ and _[Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_).
 
-Work-life balance — real time with friends and family, actual hobbies, not just fewer work hours — is what keeps you recharged enough to hit the next day running. It's not the opposite of career performance. It's a component of it. Recharging doesn't always mean getting away from the people you work with, either — celebrating a win over lunch with the team is its own kind of recreation, not a diluted version of real downtime.
+Work-life balance — real time with friends and family, actual hobbies, not just fewer work hours — is what keeps you recharged enough to hit the next day running. It's not the opposite of career performance. It's a component of it.
+
+- I am an introvert, as is about half of the U.S. population, according to the _Myers-Briggs Type Indicator (MBTI) Manual_.
+- Introverts spend a large part of their workday operating as extraverts: meetings, emails, instant messages, all requiring social engagement that consumes emotional capacity as the day progresses. That capacity requires downtime on a daily basis to be restored. There are even some meetings that I come out of where I need to take a 20-minute walk to digest and reflect before I move on to the next task.
+- Recharging doesn't always mean getting away from the people you work with — celebrating a win over lunch with the team is its own kind of recreation, not a diluted version of real downtime.
+
+---
+
+### References
+
+- Myers, I. B., McCaulley, M. H., Quenk, N. L., & Hammer, A. L. (2003). *MBTI Manual: A Guide to the Development and Use of the Myers-Briggs Type Indicator*, 3rd ed. Consulting Psychologists Press. — U.S. type distribution (Tables 7.14–7.15)
 
 ---
 
