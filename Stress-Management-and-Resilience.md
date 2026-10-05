@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Stress Management & Resilience
 
-Resilience doesn't get talked about as a career skill nearly as often as it should, given how much it actually determines whether someone makes it through the stages described in [Technical Career Stages](./Technical-Career-Stages) at all. In this page I'm not teaching from a position of having always had it figured out — I learned this one the hard way, earlier and more literally than anything else here.
+Resilience doesn't get talked about as a career skill nearly as often as it should, given how much it actually determines whether someone makes it through the stages described in [Technical Career Stages](./Technical-Career-Stages) at all. On this page I'm not teaching from a position of having always had it figured out — I learned this one the hard way, and it cost me more physically than any other lesson on this wiki.
 
 ## What I Was Like Before I Learned Resilience
 
