@@ -31,7 +31,7 @@ That base-load math is the difference between a defensible plan and one that qui
 
 ## Downtime
 
-Truly getting away from work is what actually lets you recharge. If you're still on call, still checking email, still dialing into meetings on vacation, it is not a vacation — it just looks like one on the calendar.
+Truly getting away from work is what lets you recharge. If you're still on call, still checking email, still dialing into meetings on vacation, it is not a vacation — it just looks like one on the calendar.
 
 From the corporate side, vacation is part of your compensation package specifically because it retains employees and reduces the performance drops that come from burnout. It's also worth seeing your own vacation as an opportunity for someone else to develop: your time away is when a backfill gets to stretch into your role. If there's genuinely nobody capable of covering for you, that's not a compliment to how essential you are — it's a succession-plan vulnerability, and it is line management's responsibility to address it (see the mentoring-and-succession theme running through [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)).
 
