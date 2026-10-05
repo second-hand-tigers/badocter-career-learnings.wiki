@@ -41,7 +41,7 @@ None of that was planned. All of it mattered. The Air Products internship is the
 
 ---
 
-_Related: [The Job Hunt](./Job-Hunt) · [Communication & Marketing](./Communication-and-Marketing) · [Resumes](./Resumes) · [Interview Prep](./Interview-Prep) · [LinkedIn](./LinkedIn) · [Career Timeline](./Career-Timeline) · [Only What You Take With You](./Only-What-You-Take-With-You) · [Teammates or Competitors?](./Teammates-or-Competitors)_
+_Related: [The Job Hunt](./Job-Hunt) · [Communication & Marketing](./Communication-and-Marketing) · [Resumes](./Resumes) · [Interview Prep](./Interview-Prep) · [LinkedIn](./LinkedIn) · [Career Timeline](./Career-Timeline) · [Only What You Take With You](./Only-What-You-Take-With-You) · [Teammates or Competitors?](./Teammates-or-Competitors) · [Cooperative Education](Cooperative-Education) · [Considerations for Grad School](./Considerations-for-Grad-School) · [Presentations and Public Speaking](./Presentations-and-Public-Speaking) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_
 
 ---
 
