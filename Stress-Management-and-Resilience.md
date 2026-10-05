@@ -12,7 +12,13 @@ That got my attention, but it didn't fix anything by itself. It took the better 
 
 ## Exercise and Meditation
 
-Both work the same underlying trick: they force you to let go of the day-to-day stress items stuck in short-term memory by pushing them out with non-stress items. Short-term memory can only juggle a handful of things at once — you're not failing at willpower when stress crowds everything else out, you're running into a real cognitive limit.
+I learned exercise and meditation at the same place and at the same time: Hong Kong Kim's Black Belt Academy. Martial arts and meditation both get labeled "mystical," but their effectiveness at reducing anxiety and stress doesn't rely on anything magical. 
+
+The way I came to think about it: both work the same underlying trick.
+
+1. Short-term memory can only juggle a handful of things at once — when stress crowds everything else out, that isn't a willpower failure, it's a capacity problem.
+2. The fix is to push the stress items out by filling that capacity with low-stress items, like focused breathing, choreography, and drills.
+3. Those items carry no emotional baggage, so they don't get stuck the way stress items do. Once the session is over, they clear out easily, leaving that capacity free to focus on whatever you choose.
 
 Exercise has the added benefit of real physical health effects, but it isn't accessible every minute of the day. Meditation can be done anywhere and doesn't need to take long to help. Use both — they're not competing strategies.
 
