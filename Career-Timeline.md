@@ -136,7 +136,7 @@ Full detail on research focus and advisor is on [Who is Dr. Docter?](./Who-is-Dr
 
 ---
 
-_Related: [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Technical Career Stages](./Technical-Career-Stages) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals)_
+_Related: [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Technical Career Stages](./Technical-Career-Stages) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Building Your Network](./Building-Your-Network)_
 
 ---
 
