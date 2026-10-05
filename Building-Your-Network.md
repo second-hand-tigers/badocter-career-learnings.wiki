@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Building Your Network
 
-Landing a job — and most of what comes after it — runs through people who already knew you before you needed them to. This page is that idea split into the two moments it shows up in most clearly: building a network before you need one, and actually using it once you're in the job hunt.
+Landing a job — and most of what comes after it — runs through people who already knew you before you needed them to. This page is that idea in two parts: building relationships long before you need them, and the habits that keep your network working for you from the job hunt onward.
 
 ## Start Building Your Network Now
 
@@ -28,7 +28,7 @@ Unbeknownst to me, while I was a Teaching Assistant in grad school for William L
 
 I had a three-month internship at Air Products, one of the companies funding my research. The objective was to better connect industrial practice to the academic work.  I did solid technical work there (or at least I thought I did), and nothing else. I stayed in my lane, kept my head down, didn't build a single relationship worth keeping, and left without an offer. It's the one stop on my [Career Timeline](./Career-Timeline) I still flag with an "X" when I tell this story — not because the work was bad, but because the network-building was completely absent, and I didn't even notice the gap at the time.  Many years later, as a supervisor, I looked back on that period and realized I wouldn't have hired me either — a lone wolf and not a team player (see _[Teammates or Competitors?](./Teammates-or-Competitors)_). It took me years to see it that way; for a long time I blamed the economy or the interviewer instead. That realization is its own story: see [Only What You Take With You](./Only-What-You-Take-With-You), where the enemy in the cave turns out to be wearing my own face. 
 
-None of these relationships was planned, each one too time to build, and all of them mattered. Had I neglected the others the way I did at Air Products, my career would look very different today
+None of these relationships was planned, each one took time to build, and all of them mattered. Had I neglected the others the way I did at Air Products, my career would look very different today
 
 ## Pro-Tips for Networking
 
