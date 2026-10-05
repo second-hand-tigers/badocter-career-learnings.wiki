@@ -4,7 +4,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 **The answer is "Teammates."  It is a lesson that I learned only at great personal cost after a decade of help from several mentors and supervisors, and the clarity provided by a structured feedback system where I was both the "reviewee" and "reviewer."**
 
-My biggest early career developmental challenges were poor interpersonal skills and inadequate team engagement (see _[Building Your Network](./Building-Your-Network#start-building-your-network-now)_), and despite candid feedback from my co-op supervisor during college that it was a problem, I did not readily accept it and work to close the issue until much later.  Those behaviors did not start in college; the foundation had been laid much earlier, all the way back to middle school, and perhaps earlier.
+My biggest early career developmental challenges were poor interpersonal skills and inadequate team engagement (see _[Lone Wolf at Air Products](./Building-Your-Network#the-one-that-didnt-go-well-lone-wolf-at-air-products)_), and despite candid feedback from my co-op supervisor during college that it was a problem, I did not readily accept it and work to close the issue until much later.  Those behaviors did not start in college; the foundation had been laid much earlier, all the way back to middle school, and perhaps earlier.
 
 ## What changed in middle school
 
