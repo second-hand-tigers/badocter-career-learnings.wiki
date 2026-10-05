@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Building Your Network
 
-Landing a job — and most of what comes after it — runs through people who already knew you before you needed them to. This page is that idea in two parts: building relationships long before you need them, and the habits that keep your network working for you from the job hunt onward.
+**Landing a job — and most of what comes after it — runs through people who already knew you before you needed them to. This page is that idea in two parts: building relationships and the habits that keep your network working for you from the job hunt onward.**
 
 ## Start Building Your Network Now
 
