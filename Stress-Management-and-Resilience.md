@@ -39,7 +39,7 @@ Work-life balance — real time with friends and family, actual hobbies, not jus
 
 ---
 
-_Related: [Above the Line](./Work-Life-Balance) · [FTE and Work Resourcing](./FTE-and-Work-Resourcing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Communication & Marketing](./Communication-and-Marketing) · [Career Timeline](./Career-Timeline)_
+_Related: [Above the Line](./Work-Life-Balance) · [FTE and Work Resourcing](./FTE-and-Work-Resourcing) · [The Failed Expert](./The-Failed-Expert) · [You Can't Take Both Pills](./You-Cant-Take-Both-Pills) · [Extracurriculars](./Extracurriculars) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Communication & Marketing](./Communication-and-Marketing) · [Career Timeline](./Career-Timeline)_
 
 ---
 
