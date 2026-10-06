@@ -1,6 +1,6 @@
 _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Directory](https://second-hand-tigers.github.io/career-learnings-directory/) › [Dr. Docter's Career Learnings](https://second-hand-tigers.github.io/badocter-career-learnings/) › [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
-**When we face challenges, our gut reaction may be to blame other people and external forces. This often is wide of the mark — ourselves and the choices we made.  I made several such blunders that cost me two jobs. Over years, honest self-reflection, candid feedback, and guidance from mentors helped me identify and address the enemy within.**
+**When we face challenges, our gut reaction may be to blame other people and external forces. This is often wide of the mark — ourselves and the choices we made. I made several self-inflicted blunders that cost me two job offers. Over the years, honest self-reflection, candid feedback, and guidance from mentors helped me identify and address the enemy within.**
 
 # Only What You Take With You
 
