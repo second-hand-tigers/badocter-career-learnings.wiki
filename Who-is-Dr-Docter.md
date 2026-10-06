@@ -120,7 +120,7 @@ with it as part of your own interpersonal development.
 **Family:** Married 27 years, 2 adult children
 
 **Former roles:** Youth basketball coach, drama club carpenter, Sunday
-school teacher, assistant Tae Kwon Do instructor (black belt)
+school teacher, assistant Taekwondo instructor (black belt)
 
 ---
 
