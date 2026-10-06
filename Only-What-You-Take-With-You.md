@@ -9,7 +9,7 @@ During his training on Dagobah, Luke senses something wrong near a cave in the s
 > **LUKE:** What's in there?
 > <br>**YODA:** Only what you take with you.
 
-Luke starts to strap on his weapons belt to go in. Yoda tells him he won't need them. Luke looks at his lightsaber and blaster, considers it, and takes them anyway.
+Luke starts to strap on his weapons belt to go in. Yoda tells him he won't need them. Luke looks at his lightsaber and blaster, considers Yoda's advice, and takes them anyway.
 
 Inside the cave, Luke is confronted by a vision of Darth Vader. They fight, and Luke strikes the vision down, decapitating it. As the body fades into the darkness, Vader's helmet and breath mask fall away to reveal the face underneath — and it's Luke's own face, looking back at him. The vision fades, and Luke is left standing alone, having gone in expecting to face his enemy and instead having faced himself.
 
