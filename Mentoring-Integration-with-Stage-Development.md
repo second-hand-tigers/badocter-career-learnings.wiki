@@ -59,7 +59,7 @@ I'm an introvert by type (see [Personality & Working Style](./Who-is-Dr-Docter#p
 
 ---
 
-_Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Technical Career Stages](./Technical-Career-Stages) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) · [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) · [Communication & Marketing](./Communication-and-Marketing) · [Career Timeline](./Career-Timeline) · [Teammates or Competitors?](./Teammates-or-Competitors) ·  [Stress Management & Resilience](./Stress-Management-and-Resilience)_
+_Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Technical Career Stages](./Technical-Career-Stages) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) · [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) · [Communication & Marketing](./Communication-and-Marketing) · [Career Timeline](./Career-Timeline) · [Teammates or Competitors?](./Teammates-or-Competitors) · [Stress Management & Resilience](./Stress-Management-and-Resilience)_
 
 ---
 
