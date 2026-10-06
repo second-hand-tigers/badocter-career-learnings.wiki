@@ -55,7 +55,7 @@ I'm working more hours per week now than I did before retirement and I'm not tir
 
 ### References
 
-- Myers, I. B., McCaulley, M. H., Quenk, N. L., & Hammer, A. L. (2003). *MBTI Manual: A Guide to the Development and Use of the Myers-Briggs Type Indicator*, 3rd ed. Consulting Psychologists Press. — U.S. type distribution (Tables 7.14–7.15)
+- Myers, I. B., McCaulley, M. H., Quenk, N. L., & Hammer, A. L. (1998). *MBTI Manual: A Guide to the Development and Use of the Myers-Briggs Type Indicator* (3rd ed.). Consulting Psychologists Press. — U.S. type distribution (Tables 7.14–7.15)
 
 ---
 
