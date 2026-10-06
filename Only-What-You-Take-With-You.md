@@ -34,12 +34,21 @@ You often can't see your own face in the helmet [without help](./Technical-Caree
 
 ---
 
-### References
+### Further Reading
+
+Resources for the harder work of honest self-reflection:
 
 - Keirsey, D. (1998). *Please Understand Me II: Temperament, Character, Intelligence*. Prometheus Nemesis Book Company.
+  - Knowing your own temperament, its strengths and blind spots, and how others' preferences differ from yours.
 - Kahneman, D. (2011). *Thinking, Fast and Slow*. Farrar, Straus and Giroux.
+  - The mental shortcuts and biases that make our own judgment harder to see clearly than we assume.
 - Myers, I. B., McCaulley, M. H., Quenk, N. L., & Hammer, A. L. (1998). *MBTI Manual: A Guide to the Development and Use of the Myers-Briggs Type Indicator* (3rd ed.). Consulting Psychologists Press.
   - The official 420-page technical manual behind the Myers–Briggs Type Indicator (MBTI) instrument, not a pop-psychology paperback.
+
+---
+
+### References
+
 - [The Empire Strikes Back](https://en.wikipedia.org/wiki/The_Empire_Strikes_Back) — Wikipedia
 - [Seven Sages of Greece](https://en.wikipedia.org/wiki/Seven_Sages_of_Greece) — Wikipedia
 
