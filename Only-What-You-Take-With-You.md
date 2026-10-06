@@ -32,18 +32,13 @@ The instinct when something goes wrong is to go looking for the enemy — the ma
 * [Shakespeare, Hamlet Act 1, Scene 3](https://shakespeare.mit.edu/hamlet/full.html) (Polonius to Laertes) — "This above all: to thine own self be true, and it must follow, as the night the day, thou canst not then be false to any man." Self-knowledge as the foundation for honest dealing with others.
 * [Stephen Covey, The 7 Habits of Highly Effective People — Habit 5](https://www.franklincovey.com/courses/the-7-habits/habit-5/), "Seek first to understand, then to be understood."
 
-### Resources
-
-- Keirsey, David. *Please Understand Me II: Temperament, Character, Intelligence*. Prometheus Nemesis Book Company, 2003.
-- Kahneman, Daniel. *Thinking, Fast and Slow*. Farrar, Straus and Giroux, 2011.
-- Myers, I. B., McCaulley, M. H., Quenk, N. L., & Hammer, A. L. (1998). *MBTI Manual: A Guide to the Development and Use of the Myers-Briggs Type Indicator* (3rd ed.). Consulting Psychologists Press. — U.S. type distribution (Tables 7.14–7.15)
-  - The Myers–Briggs Type Indicator (MBTI) Manual is a serious reference text — not a pop-psychology paperback.  420 pages covering the topic in depth; it's the official technical/psychometric manual behind the instrument
-
----
-
 ### References
 
-- [https://en.wikipedia.org/wiki/The_Empire_Strikes_Back](https://en.wikipedia.org/wiki/The_Empire_Strikes_Back)
+- Keirsey, D. (1998). *Please Understand Me II: Temperament, Character, Intelligence*. Prometheus Nemesis Book Company.
+- Kahneman, D. (2011). *Thinking, Fast and Slow*. Farrar, Straus and Giroux.
+- Myers, I. B., McCaulley, M. H., Quenk, N. L., & Hammer, A. L. (1998). *MBTI Manual: A Guide to the Development and Use of the Myers-Briggs Type Indicator* (3rd ed.). Consulting Psychologists Press.
+  - The official 420-page technical manual behind the Myers–Briggs Type Indicator (MBTI) instrument, not a pop-psychology paperback.
+- [The Empire Strikes Back](https://en.wikipedia.org/wiki/The_Empire_Strikes_Back) — Wikipedia
 
 ---
 
