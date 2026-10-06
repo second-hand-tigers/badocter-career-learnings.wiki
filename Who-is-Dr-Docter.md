@@ -124,7 +124,7 @@ school teacher, assistant Taekwondo instructor (black belt)
 
 ---
 
-_Related: [Career Timeline](./Career-Timeline) · [My Resume — A Worked Example](./My-Resume-A-Worked-Example) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
+_Related: [Career Timeline](./Career-Timeline) · [My Resume — A Worked Example](./My-Resume-A-Worked-Example) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Stress Management & Resilience](./Stress-Management-and-Resilience) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons)_
 
 ---
 
