@@ -22,7 +22,7 @@ My research, under advisor Christos Georgakis, was jointly funded by Exxon, Air 
 
 ### The Connection I Didn't Know Was Happening: The Hiring Manager's Son
 
-Unbeknownst to me, while I was a Teaching Assistant in grad school for William Luyben and William Schiesser, my future hiring manager's son was taking their classes.  During my onboarding at Exxon, that manager told me he asked his son what kind of teaching assistant I was, and if his son had said I did a lousy job, I would not have gotten the interview let alone a job offer.  There are a lot of multigenerational engineering families, so the students you interact with may have relationships with the hiring decision makers.  The number of degrees of separation between any two members of the engineering community is in the low single digits. Treat everyone respectfully no matter your perception of who is above whom, and don't burn bridges.
+Unbeknownst to me, while I was a Teaching Assistant in grad school for William Luyben and William Schiesser, my future hiring manager's son was taking their classes.  During my onboarding at Exxon, that manager told me he asked his son what kind of teaching assistant I was, and if his son had said I did a lousy job, I would not have gotten the interview let alone a job offer.  There are a lot of multigenerational engineering families, so the students you interact with may have relationships with the hiring decision makers.  The number of degrees of separation between any two members of the engineering community is in the low single digits. Treat everyone professionally no matter your perception of who is above whom, and don't burn bridges.
 
 ### The One That Didn't Go Well: Lone Wolf at Air Products
 
