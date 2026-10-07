@@ -23,7 +23,7 @@ something closer to:
 
 > Built a program that automated a manual, error-prone daily process, freeing up an estimated 5 hours/week for higher-priority work and eliminating recurring data-entry mistakes; partnered with IT to deploy it company-wide and wrote the training material used to onboard the next person into the role.
 
-Same underlying work, but now one bullet is doing Technical, Business, and Interpersonal signaling — and Leadership tends to come through implicitly in how you frame ownership of the effort ("built," "partnered," "wrote," not "helped with" or "was involved in").
+Same underlying work, but now one bullet is signaling all four dimensions. Deploying it company-wide and writing the onboarding material is the Leadership — the program became a lasting process, not just a working script. Ownership verbs help too: "built," "partnered," "wrote," not "helped with" or "was involved in." It's the same example used in [Interview Prep](./Interview-Prep#answering-across-the-four-lbit-dimensions-live) which shows how this Questions & Answers (Q&A) exchange would take place at the interview table.
 
 You don't need to force all four dimensions into every single bullet — that gets exhausting to read and starts to sound the same. But across your resume as a whole, make sure the reader isn't left with an all-Technical picture of you.
 
