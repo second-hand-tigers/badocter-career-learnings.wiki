@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Resumes
 
-**This page is short on purpose — resume formatting and wording mechanics are well covered by your career center and plenty of other job aids. What those guide skip is the strategy: every bullet on your resume is a potential lead-in for interview questions that assess your Leadership, Business, Interpersonal, and Technical (LBIT) performance. The resume itself can pre-answer those questions for you and increase your chances of getting past the resume screening and to the interview table.**
+**Every bullet on your resume is a potential lead-in for interview questions that assess your Leadership, Business, Interpersonal, and Technical (LBIT) performance. Writing bullets that pre-answer those questions increase your chances of getting past the resume screening and to the interview table. Formatting mechanics are left to your career center; this page covers the strategy most guides skip.**
 
 ## Write Bullets That Hit More Than One LBIT Dimension
 
