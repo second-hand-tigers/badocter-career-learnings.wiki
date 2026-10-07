@@ -21,9 +21,9 @@ For example, instead of:
 
 something closer to:
 
-> Automated a manual, error-prone daily process, freeing up ~5 hours/week & eliminating entry mistakes; partnered with IT to deploy company-wide; developed job handover playbook and led training
+> Automated a manual, error-prone daily process, freeing up ~5 hours/week & eliminating entry mistakes; partnered with IT to deploy company-wide; developed job handover playbook and led training.
 
-Same underlying work, but now one bullet is signaling all four dimensions. Deploying it company-wide and writing the onboarding material is the Leadership — the program became a lasting process, not just a working script. Ownership verbs help too: "built," "partnered," "wrote," not "helped with" or "was involved in." It's the same example used in [Interview Prep](./Interview-Prep#answering-across-the-four-lbit-dimensions-live), which shows how this question-and-answer exchange would take place at the interview table.
+Same underlying work, but now one bullet is signaling all four dimensions. Deploying it company-wide, developing the handover playbook, and leading the training is the Leadership — the program became a lasting process, not just a working script. Ownership verbs help too: 'automated,' 'partnered,' 'developed,' 'led,' not 'helped with' or 'was involved in.'" It's the same example used in [Interview Prep](./Interview-Prep#answering-across-the-four-lbit-dimensions-live), which shows how this question-and-answer exchange would take place at the interview table.
 
 You don't need to force all four dimensions into every single bullet — that gets exhausting to read and starts to sound the same. But across your resume as a whole, make sure the reader isn't left with an all-Technical picture of you.
 
