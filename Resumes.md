@@ -13,6 +13,7 @@ A simple formula for turning a Technical-only bullet into one that carries more 
 - **What you did** (Technical) — the task or thing you built.
 - **Why it mattered** (Business) — the value, quantified wherever you can put a real number on it.
 - **Who you worked with** (Interpersonal) — who you built it for, deployed it with, or trained.
+- **How you owned it** (Leadership) — initiative you took to turn the plan into reality and make it stick.
 
 For example, instead of:
 
