@@ -2,11 +2,11 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Resumes
 
-**Every bullet on your resume is a potential lead-in for interview questions that assess your Leadership, Business, Interpersonal, and Technical (LBIT) performance. Writing bullets that pre-answer those questions increase your chances of getting past the resume screening and to the interview table. Formatting mechanics are left to your career center; this page covers the strategy most guides skip.**
+**Every bullet on your resume is a potential lead-in for interview questions that assess your Leadership, Business, Interpersonal, and Technical (LBIT) performance. Writing bullets that pre-answer those questions increases your chances of getting past the resume screening and to the interview table. Formatting mechanics are left to your career center; this page covers the strategy most guides skip.**
 
 ## Write Bullets That Hit More Than One LBIT Dimension
 
-The [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework used everywhere else on this wiki applies just as well to a resume bullet as it does to a development plan. The trap most undergrad engineers fall into — over-indexing on Technical because it's the dimension that feels most like "engineering" — shows up on resumes too: a bullet that only describes what you built, with no value and no collaboration, is a Technical-only bullet, and it leaves the other three dimensions for the interviewer to dig out of you one probing question at a time.
+The [LBIT framework](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) used everywhere else on this wiki applies just as well to a resume bullet as it does to a development plan. The trap most undergrad engineers fall into — over-indexing on Technical because it's the dimension that feels most like "engineering" — shows up on resumes too: a bullet that only describes what you built, with no value and no collaboration, is a Technical-only bullet, and it leaves the other three dimensions for the interviewer to dig out of you one probing question at a time.
 
 A simple formula for turning a Technical-only bullet into one that carries more weight:
 
