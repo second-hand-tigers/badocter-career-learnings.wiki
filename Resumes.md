@@ -21,7 +21,7 @@ For example, instead of:
 
 something closer to:
 
-> Built a program that automated a manual, error-prone daily process, freeing up an estimated 5 hours/week for higher-priority work and eliminating recurring data-entry mistakes; partnered with IT to deploy it company-wide and wrote the training material used to onboard the next person into the role.
+> Automated a manual, error-prone daily process, freeing up ~5 hours/week & eliminating entry mistakes; partnered with IT to deploy company-wide; developed job handover playbook and led training
 
 Same underlying work, but now one bullet is signaling all four dimensions. Deploying it company-wide and writing the onboarding material is the Leadership — the program became a lasting process, not just a working script. Ownership verbs help too: "built," "partnered," "wrote," not "helped with" or "was involved in." It's the same example used in [Interview Prep](./Interview-Prep#answering-across-the-four-lbit-dimensions-live), which shows how this question-and-answer exchange would take place at the interview table.
 
