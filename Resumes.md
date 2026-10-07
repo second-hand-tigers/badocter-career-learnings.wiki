@@ -31,9 +31,9 @@ You don't need to force all four dimensions into every single bullet — that ge
 
 See [My Resume — A Worked Example](./My-Resume-A-Worked-Example) for my one-page resume, the version I'd actually hand someone, following the LBIT framework. For contrast, I've also included a full multipage resume version detailing every role I have had since I started my co-op job in 1989 — that one misses the mark and needlessly overloads the screener. If you are very experienced, you need to cover LBIT, but you also need to show the ability to summarize and get to the point.
 
-## This Sets Up the Interview, It Doesn't Replace It
+## A Resume Is the Hook That Lands the Interview, Not a Substitute for It
 
-A resume that already signals all four dimensions doesn't mean you're done — if anything, it raises the odds an interviewer wants to hear more, not less. See [Interview Prep](./Interview-Prep) for what actually happens once those bullets turn into live probing questions across the table.
+A resume that already signals all four dimensions doesn't mean you're done — if anything, it raises the odds an interviewer wants to hear more, not less. See [Interview Prep](./Interview-Prep) for what actually happens once those bullets turn into live probing questions across the table, and [Mock Interview Practice](./Mock-Interview-Practice) for how to trade resumes with a partner and give each other practice well before you hit the interview table.
 
 ---
 
