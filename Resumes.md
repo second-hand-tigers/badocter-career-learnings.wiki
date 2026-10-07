@@ -29,7 +29,7 @@ You don't need to force all four dimensions into every single bullet — that ge
 
 ## A Full Worked Example, From My Own Career
 
-See [My Resume — A Worked Example](./My-Resume-A-Worked-Example) for my one-page resume, the version I'd actually hand someone, following the LBIT framework. For contrast, I've also included a full multipage resume version detailing every role I have had since I started my co-op job in 1989 — that one misses the mark and needlessly overloads the screener. If you are very experienced, you need to cover LBIT, but you also need to get to the point.
+See [My Resume — A Worked Example](./My-Resume-A-Worked-Example) for my one-page resume, the version I'd actually hand someone, following the LBIT framework. For contrast, I've also included a full multipage resume version detailing every role I have had since I started my co-op job in 1989 — that one misses the mark and needlessly overloads the screener. If you are very experienced, you need to cover LBIT, but you also need to show the ability to summarize and get to the point.
 
 ## This Sets Up the Interview, It Doesn't Replace It
 
