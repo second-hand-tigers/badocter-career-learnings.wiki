@@ -27,7 +27,7 @@ Same underlying work, but now one bullet is signaling all four dimensions. Deplo
 
 You don't need to force all four dimensions into every single bullet — that gets exhausting to read and starts to sound the same. But across your resume as a whole, make sure the reader isn't left with an all-Technical picture of you.
 
-## Recruiters are looking for both "Team" and "I"
+## There is an "I" in "TEAM"
 
 When assessing interpersonal performance, there is a high focus on how you perform as a part of the team, such as collaboration to move complex initiatives forward; however, care must be taken not to write resume bullets with a _There is no "I" in "TEAM"_ mindset. _There is no "I" in "TEAM"_ when taken to the extreme can lead you to draft a resume that is entirely about what the team accomplished as a whole without indicating your specific contributions. The recruiter needs to assess both the team aspect as well as the individual aspects of your performance, so your resume must display a balance of the two.  The resume must show some of your specific individual contributions to the team to achieve that balance, and a trained interviewer will redirect questions to draw out those contributions if they are not already a part of your resume and/or interview question responses.
 
