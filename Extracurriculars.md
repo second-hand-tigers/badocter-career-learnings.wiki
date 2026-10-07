@@ -4,7 +4,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 **One activity with a long through-line that develops all four Leadership, Business, Interpersonal, and Technical (LBIT) dimensions beats a long list of activities that only develop one.**
 
-Extracurriculars are an area where there is much confusion in the public concerning what employers and college admissions staff are looking for, and it has left many students, parents and even some educators with the misconception that their application or resume must show as many activities as possible in order to secure an offer of employment or admissions.  Having screened hundreds if not thousands of resumes, I can answer definitively that quality always beats quantity with regards to extracurriculars, and in a very real sense listing low-quality activities can be an interview trap.
+Extracurriculars are an area where there is much confusion in the public concerning what employers and college admissions staff are looking for, and it has left many students, parents and even some educators with the misconception that their application or resume must show as many activities as possible in order to secure an offer of employment or admissions.  Having screened thousands of resumes, I can answer definitively that quality always beats quantity with regards to extracurriculars, and in a very real sense listing low-quality activities can be an interview trap.
 
 ## What the resume screener is looking for
 The topic of resumes is discussed in _[Resumes](./Resumes)_, which for this page distills down to assessing at a glance if the applicant has demonstrated capability in all four LBIT performance dimensions.
