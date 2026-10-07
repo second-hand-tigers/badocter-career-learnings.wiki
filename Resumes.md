@@ -17,7 +17,7 @@ A simple formula for turning a Technical-only bullet into one that carries more 
 
 For example, instead of:
 
-> Built a program to automate a manual data process.
+> Built a program to automate a manual data entry process.
 
 something closer to:
 
