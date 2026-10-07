@@ -34,7 +34,7 @@ A skilled interviewer can cover all four [Leadership, Business, Interpersonal, a
 > <br>**You (likely Business):** "X was a complex, resource-intensive task being done by hand daily, and it was prone to mistakes. Automating it freed up time for other priorities and ensured X was done flawlessly every time."
 >
 > **Interviewer:** Who did you work with on this effort?
-> <br>**You (likely Interpersonal):** "I worked with IT to deploy it on the company portal, and wrote a training package and desk manual so the next person in the role would have a job aid. I asked a teammate to peer-review it to make sure it had no gaps."
+> <br>**You (likely Interpersonal):** "I worked with IT to deploy it on the company portal.  I also developed the training package which was delivered during the tool rollout as well as the handover playbook to guide the next person in my role. I asked a teammate to peer-review the materials to ensure there were no gaps."
 
 By that third answer, the interviewer may already have decided the Leadership dimension came through in how you initiated, owned, and drove the effort — and moves on to the next topic without ever asking about it directly. Or your answers may simply have piqued their interest enough that they want to know more, purely because it sounds like a job worth doing.
 
