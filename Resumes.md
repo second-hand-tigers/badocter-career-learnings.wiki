@@ -35,7 +35,7 @@ For students, both LBIT performance and a balance of "Team" and "I" are what ind
 
 ## A Full Worked Example, From My Own Career
 
-See [My Resume — A Worked Example](./My-Resume-A-Worked-Example) for my one-page resume, the version I'd actually hand someone, following the LBIT framework. For contrast, I've also included a full multipage resume version detailing every role I have had since I started my co-op job in 1989 — that one misses the mark and needlessly overloads the screener. If you are very experienced, you need to cover LBIT, but you also need to show the ability to summarize and get to the point.
+See [My Resume — A Worked Example](./My-Resume-A-Worked-Example) for my one-page resume, the version I'd actually hand someone, following the LBIT framework. For contrast, I've also included a full multipage resume version detailing every role I have had since I started my co-op job in 1989 — that one misses the mark and needlessly overloads the screener. If you are very experienced, you need to cover LBIT, but you also need to show the ability to summarize and get to the point. A single job opening can draw 400 resumes, and screeners don't have time to plough through a book.
 
 ## A Resume Is the Hook That Lands the Interview, Not a Substitute for It
 
