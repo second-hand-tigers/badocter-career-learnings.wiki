@@ -41,11 +41,11 @@ Beaumont, TX | email: YYY@YYY.YYY | phone: XXX-XXX-XXXX | [linkedin.com/in/willi
 - Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing a practice that had previously depended on who happened to be mentoring whom.
 
 *ExxonMobil Refining & Supply — Real Time Optimization Engineer* (2004–2017, three assignments: Antwerp Belgium, Fawley UK, Beaumont TX)
-- Site RTO Lead across three sites on two continents, leading commissioning of new RTO projects and sustaining existing fleet. Piloted EMRE solution analysis prototype at manufacturing site and led global rollout — method became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2).
+- Site RTO Lead at Antwerp, Fawley, and Beaumont refineries. Piloted EMRE solution analysis prototype at manufacturing site and led global rollout — method became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2).
 - Operationalized Fawley's diesel desulfurization transition from 50ppm to 10ppm sulfur — an environmental-compliance project with a hard regulatory deadline, delivered through the RTO/DMC work underneath it.
 
 *ExxonMobil Research & Engineering (EMRE) — Real Time Optimization Engineer, Florham Park NJ/FairFax Virginia* (1998–2004)
-- First role out of grad school. Fluid Catalytic Cracking (FCC) kinetic modeling, project development, and solution analysis to commercialize first FCC RTOs of the corporation — 10 applications delivering $1-2 MM/yr recurring value capture each. 
+- First role out of grad school. Fluid Catalytic Cracking (FCC) kinetic modeling, project development, and solution analysis to commercialize first RTOs of the corporation — 10 applications across North America, Europe, and Asia Pacific delivering $1-2 MM/yr recurring value capture each. 
 
 ---
 
