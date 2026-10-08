@@ -31,7 +31,7 @@ Beaumont, TX | email: YYY@YYY.YYY | phone: XXX-XXX-XXXX | [linkedin.com/in/willi
 
 *ExxonMobil Beaumont Complex — RTO Engineer → Principal Process Control Engineer, Beaumont Area* (2020–2025)
 - Volunteered to lead site training for the Microsoft Copilot rollout; sessions grew to 800+ participants worldwide.
-- Led fleet-wide value capture and improvement across the Beaumont Complex's RTO and Dynamic Matrix Control (DMC) portfolio, with the team contributing to a sustained RTO/DMC fleet value capture exceeding $100MM/yr — a figure built and defended over multiple years.
+- Led fleet-wide value capture and improvement across the Beaumont Complex's RTO and Dynamic Matrix Control (DMC) portfolio delivering $100MM/yr (recurring)
 - Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans, one of whom took my position as I moved to my next assignment in central engineering.
 - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention in RTO projects and sustainment at Beaumont, with the GitHub approach being adopted as the company standard for managing the global RTO fleet the following year.
 
@@ -94,7 +94,7 @@ Beaumont, TX | email: YYY@YYY.YYY | phone: XXX-XXX-XXXX | [linkedin.com/in/willi
 - Served as Site RTO Lead for the expanded fleet, including new Sat Gas Plant RTO deployment and closed-loop commissioning.
 - Led existing RTO revamps (Crude & FCC units) and sustainment, plus Crude and Light Ends Distillation DMC sustainment.
 - Led an internal company network action team for global RTO initiatives and best-practice development.
-- Served as cold-eyes review team leader at other manufacturing locations, and began guest lecturing to Lamar University's Chemical Engineering Department — the seed of what would later become Second-Hand Tigers.
+- Led cold-eyes reviews at other manufacturing locations, and guest lectures at Lamar University's Chemical Engineering Department
 
 *ExxonMobil — Real Time Optimization Engineer* | Jan 2007 – Aug 2009 | Fawley Refinery, England, United Kingdom
 - Served as Site RTO Lead; led Crude Unit/Diesel Hydrotreating Complex RTO deployment and closed-loop commissioning.
