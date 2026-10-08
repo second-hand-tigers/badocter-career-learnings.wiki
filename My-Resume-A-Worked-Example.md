@@ -54,7 +54,7 @@ Beaumont, TX | email: name@example.com | phone: 555-555-5555 | [linkedin.com/in/
 
 ---
 
-Nine positions, twenty-seven years — four assignments share two bullets, and the oldest role gets a single line. That's the trimming principle at work, not an oversight — a reader deciding whether to talk to me today doesn't need Florham Park's kinetic-modeling detail; they need to see that I can lead, that I've delivered measurable value, and that I've built the people who came after me. Everything else is on the full version below, for anyone who wants it.
+Nine positions, twenty-seven years — three site assignments share two bullets, and two early research roles share one. That's the trimming principle at work, not an oversight — an interviewer deciding whether to talk to me today doesn't need a line per role from 25 years ago; they need to see that I can lead now, that I've delivered measurable value, and that I've built the people who came after me.
 
 ## The Full Career Version — For Comparison
 
