@@ -31,7 +31,7 @@ Beaumont, TX | email: name@example.com | phone: 555-555-5555 | [linkedin.com/in/
 *Second-Hand Tigers — Founder (volunteer)* (2026–present)
 - Founded a volunteer initiative building career-development material for engineering students; authored 40+ wiki pages and volunteer with Lamar University's Chemical Engineering Senior Design class to integrate the material into the program.
 
-*ExxonMobil Research & Engineering — RTO Project Lead* (2025–2026)
+*ExxonMobil Technology and Engineering Company — RTO Project Lead* (2025–2026)
 - Led Real Time Optimization project delivery through the final stretch of a 27-year career, treating knowledge handoff as part of the deliverable. 
 
 *ExxonMobil Beaumont Complex — RTO Engineer → Principal Process Control Engineer, Beaumont Area* (2020–2025)
@@ -46,7 +46,7 @@ Beaumont, TX | email: name@example.com | phone: 555-555-5555 | [linkedin.com/in/
 - Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning and institutionalizing in procedure.
 
 *ExxonMobil Refining & Supply — Real Time Optimization Engineer* (2004–2017, three assignments: Antwerp Belgium, Fawley UK, Beaumont TX)
-- Site RTO Lead at Antwerp, Fawley, and Beaumont refineries. Piloted ExxonMobil Research & Engineering (EMRE) solution analysis prototype at manufacturing site and led global rollout — method became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2).
+- Site RTO Lead at Antwerp, Fawley, and Beaumont refineries. Piloted ExxonMobil Research & Engineering (EMRE) solution analysis prototype at manufacturing site and co-led global rollout — issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2).
 - Operationalized Fawley's diesel desulfurization transition from 50ppm to 10ppm sulfur — an environmental-compliance project with a hard regulatory deadline, delivered through the RTO/DMC work underneath it.
 
 *ExxonMobil Research & Engineering — Real Time Optimization Engineer, Florham Park NJ/FairFax VA* (1998–2004)
@@ -102,7 +102,7 @@ Beaumont, TX | email: name@example.com | phone: 555-555-5555 | [linkedin.com/in/
 - Served as Site RTO Lead for the expanded fleet, including new Sat Gas Plant RTO deployment and closed-loop commissioning.
 - Led existing RTO revamps (Crude & FCC units) and sustainment, plus Crude and Light Ends Distillation DMC sustainment.
 - Led an internal company network action team for global RTO initiatives and best-practice development.
-- Led cold-eyes reviews at other manufacturing locations, and guest lectures at Lamar University's Chemical Engineering Department
+- Led cold-eyes reviews at other manufacturing locations, and guest-lectured at Lamar University's Chemical Engineering Department.t
 
 *ExxonMobil — Real Time Optimization Engineer* | Jan 2007 – Aug 2009 | Fawley Refinery, England, United Kingdom
 - Served as Site RTO Lead; led Crude Unit/Diesel Hydrotreating Complex RTO deployment and closed-loop commissioning.
