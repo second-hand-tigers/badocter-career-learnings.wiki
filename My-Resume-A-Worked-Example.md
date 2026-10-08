@@ -27,9 +27,10 @@ Beaumont, TX | email: YYY@YYY.YYY | phone: XXX-XXX-XXXX | [linkedin.com/in/willi
 **Experience**
 
 *ExxonMobil Research & Engineering — RTO Project Lead* (2025–2026)
-- Led Real Time Optimization project delivery through the final stretch of a 27-year career, treating knowledge handoff as part of the deliverable. Trained 800+ people company-wide during the Microsoft Copilot rollout — a technology-adoption effort, not a technical-content one, showing the same change-leading skill applies regardless of what's being rolled out.
+- Led Real Time Optimization project delivery through the final stretch of a 27-year career, treating knowledge handoff as part of the deliverable. 
 
 *ExxonMobil Beaumont Complex — RTO Engineer → Principal Process Control Engineer, Beaumont Area* (2020–2025)
+- Volunteered to lead site training for the Microsoft Copilot rollout; sessions grew to 800+ participants worldwide.
 - Led fleet-wide value capture and improvement across the Beaumont Complex's RTO and Dynamic Matrix Control (DMC) portfolio, with the team contributing to a sustained RTO/DMC fleet value capture exceeding $100MM/yr — a figure built and defended over multiple years.
 - Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans, one of whom took my position as I moved to my next assignment in central engineering.
 - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention in RTO projects and sustainment at Beaumont, with the GitHub approach being adopted as the company standard for managing the global RTO fleet the following year.
