@@ -29,7 +29,8 @@ There are many times when we are confronted with challenges that require perform
 - In 2004 I was confronted by Antwerp business teams asking for answers that they expected I should already know the answer to.
 - I knew how to get the answers they wanted, but I needed time and help to deploy the tool that would do it.
 - I didn't wait for someone else to act, I reached out to the expert, made the pitch to advance his prototype to commercial pilot (benefit estimate and higher customer satisfaction), and convinced a few others to help who were under no obligation to do so (i.e., influence without authority)
-As I would find out later, this was the exact way that the in-company global technology networks routinely formed "Action Teams" to overcome shared challenges.
+
+As I would find out during the push to show the pilot win and cultivate traction for global rollout of the tool, this was the exact approach that in-company global technology networks routinely formed "Action Teams" to overcome shared challenges — a team of peers with no formal reporting structure collaborating to progress an initiative from its problem statement to solution ideation to screening to pilot to commercialization.
 
 ---
 
