@@ -25,25 +25,25 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 
 **Experience**
 
-*ExxonMobil — RTO Project Lead* (2025–2026)
+*ExxonMobil Research & Engineering — RTO Project Lead* (2025–2026)
 - Led Real Time Optimization project delivery through the final stretch of a 27-year career, treating knowledge handoff as part of the deliverable. Trained 800+ people company-wide during the Microsoft Copilot rollout — a technology-adoption effort, not a technical-content one, showing the same change-leading skill applies regardless of what's being rolled out.
 
-*ExxonMobil — RTO Engineer → Principal Process Control Engineer, Beaumont Area* (2020–2025)
+*ExxonMobil Beaumont Complex — RTO Engineer → Principal Process Control Engineer, Beaumont Area* (2020–2025)
 - Led fleet-wide value capture and improvement across the Beaumont Complex's RTO and Dynamic Matrix Control (DMC) portfolio, with the team contributing to a sustained RTO/DMC fleet value capture exceeding $100MM/yr — a figure built and defended over multiple years.
 - Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans, one of whom took my position as I moved to my next assignment in central engineering.
 - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention in RTO projects and sustainment at Beaumont, with the GitHub approach being adopted as the company standard for managing the global RTO fleet the following year.
 
-*ExxonMobil — Process Control Application Engineering Group Lead* (2017–2020)
+*ExxonMobil Beaumont Complex — Process Control Application Engineering Group Lead* (2017–2020)
 - First-line supervisory role: led Individual Development Planning for the group and served as Management of Change reviewer/approver — process-safety-adjacent governance work, reviewing whether proposed control changes were actually safe to make before they went live.
 - Mentored the next generation of Group Leads in people development, risk management, recruiting, and leadership skill sets as well as many others through the same shadow-to-solo progression.
 - Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing a practice that had previously depended on who happened to be mentoring whom.
 
-*ExxonMobil — Real Time Optimization Engineer* (2000–2017, four assignments: Fairfax VA, Antwerp Belgium, Fawley UK, Beaumont TX)
-- Site RTO Lead across four sites on two continents; led the deployment and closed-loop commissioning of new RTO projects at each. Extended a technology I'd helped test years earlier (with no visible use case at the time) into a working pilot at Antwerp, then a global rollout — the prototype that later became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2).
+*ExxonMobil Refining & Supply — Real Time Optimization Engineer* (2004–2017, three assignments: Antwerp Belgium, Fawley UK, Beaumont TX)
+- Site RTO Lead across three sites on two continents, leading commissioning of new RTO projects and sustaining existing fleet. Piloted EMRE solution analysis prototype at manufacturing site and led global rollout — method became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2).
 - Operationalized Fawley's diesel desulfurization transition from 50ppm to 10ppm sulfur — an environmental-compliance project with a hard regulatory deadline, delivered through the RTO/DMC work underneath it.
 
-*ExxonMobil — Real Time Optimization Engineer, Florham Park NJ* (1998–2000)
-- First role out of grad school. Fluid Catalytic Cracking (FCC) reactor/regenerator kinetic modeling and RTO project validation, under the "Exxon" name in the months before the Exxon-Mobil merger.
+*ExxonMobil Research & Engineering (EMRE) — Real Time Optimization Engineer, Florham Park NJ/FairFax Virginia* (1998–2004)
+- First role out of grad school. Fluid Catalytic Cracking (FCC) kinetic modeling, project development, and solution analysis to commercialize first FCC RTOs of the corporation — 10 applications delivering $1-2 MM/yr recurring value capture each. 
 
 ---
 
@@ -135,7 +135,8 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 
 ## What This Comparison Is Really Testing
 
-The full version above is close to transcription — take what's already documented on [Career Timeline](./Career-Timeline) and turn duty statements into outcome statements, role by role. The condensed version is a different kind of test: it forces a judgment call on every remaining line — does this role still matter to the reader in front of me, or does it stay because it's part of the story I'd tell about my own career? Florham Park was nearly two real years, and it's one sentence above. That's not those two years being undervalued — it's holding my own career to the same standard I've spent two decades applying to candidates' resumes: what does the *reader* need, not what do *I* want them to know.
+The full version above is close to transcription — taking what's already documented on [Career Timeline](./Career-Timeline) and turning duty statements into outcome statements, role by role. The condensed version is a different kind of test: it forces a judgment call on every remaining line — does this role still matter to the reader in front of me, or does it stay because it's part of the story I'd tell about my own career? 
+- The oldest item covers 6 years and two locations with a single bullet: it only needs to convey to the recruiter that I have significant experience in industrial research and development; however, a list of work items proportional to the time spent 20+ years ago is not relevant to current employment screening.  It is obvious I would be stale and out-of-date on work on current state of technology and work process on those items, so only the best single item from that period is worth including.
 
 ---
 
