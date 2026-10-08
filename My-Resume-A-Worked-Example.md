@@ -136,7 +136,7 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 ## What This Comparison Is Really Testing
 
 The full version above is close to transcription — taking what's already documented on [Career Timeline](./Career-Timeline) and turning duty statements into outcome statements, role by role. The condensed version is a different kind of test: it forces a judgment call on every remaining line — does this role still matter to the reader in front of me, or does it stay because it's part of the story I'd tell about my own career? 
-- The oldest item covers 6 years and two locations with a single bullet: it only needs to convey to the recruiter that I have significant experience in industrial research and development; however, a list of work items proportional to the time spent 20+ years ago is not relevant to current employment screening.  It is obvious I would be stale and out-of-date on work on current state of technology and work process on those items, so only the best single item from that period is worth including.
+- The oldest item covers 6 years and two locations (Florham Park & Fairfax) with a single bullet.  It only needs to convey to the recruiter that I have significant experience in industrial research and development. A list of work items proportional to the time spent 20+ years ago is not relevant to current employment screening since it is obvious I would be stale and out-of-date on work on current state of technology and work process on those items, so only the best single item from that period is worth including.
 
 ---
 
