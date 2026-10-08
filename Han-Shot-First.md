@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Han Shot First!
 
-### Star Wars, film, 1977 (later renamed Star Wars:"A New Hope" in 1981)
+### Star Wars, film, 1977 (retitled *Star Wars: Episode IV – A New Hope* in 1981)
 
 In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — first offering the money he owes, then pointing to mitigating circumstances that led to the debt (dumping cargo to avoid Empire discovering it), and stresses that the payment is now within grasp.  The argument escalates and Greedo's intention becomes clear.
 
