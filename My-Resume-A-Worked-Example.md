@@ -57,7 +57,7 @@ This is what happens if you *don't* trim: the complete, reverse-chronological ve
 **William "Bill" Docter, Ph.D.**
 Beaumont, TX | email: YYY@YYY.YYY | phone: XXX-XXX-XXXX | [linkedin.com/in/william-d-753bb1163](https://www.linkedin.com/in/william-d-753bb1163)
 
-**Summary:** Real Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, spanning technical leadership, people development, RTO and Dynamic Matrix Control (DMC) deployment across refineries and chemical plants in the United States, United Kingdom, and Belgium. Holder of a U.S. patent; sustained RTO/DMC fleet value capture exceeding $100MM/yr; built and led technical succession-planning programs across three career generations. Currently applying the same development frameworks to engineering-education outreach as Founder of Second-Hand Tigers.
+**Summary:** Real Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, spanning technical leadership, people development, RTO and Dynamic Matrix Control (DMC) deployment across refineries and chemical plants in the United States, United Kingdom, and Belgium. Holder of a U.S. patent; sustained RTO/DMC fleet value capture exceeding $100MM/yr; built and led technical succession-planning programs. Currently applying the same development frameworks to engineering-education outreach as Founder of Second-Hand Tigers.
 
 **Education**
 - Ph.D., Chemical Engineering — Lehigh University, 1998. Chemical Process Modeling & Control Research Center; research focus: model order reduction / subspace identification; advisor: Christos Georgakis; teaching assistant for William Luyben and William Schiesser.
