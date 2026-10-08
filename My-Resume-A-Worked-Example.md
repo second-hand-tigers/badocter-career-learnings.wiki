@@ -79,7 +79,7 @@ Beaumont, TX | email: name@example.com | phone: 555-555-5555 | [linkedin.com/in/
 - Continued driving optimization technology and work-process innovation across the RTO portfolio.
 
 *ExxonMobil — Principal Process Control Engineer, Beaumont Area* | Jan 2023 – Aug 2025 | Beaumont, TX
-- Trained 800+ people company-wide during the Microsoft Copilot rollout — mentoring and people development applied to a technology-adoption effort, not just a technical one.
+- Volunteered to lead site training for the Microsoft Copilot rollout; sessions grew to 800+ participants worldwide.
 - Led fleet-wide value capture and improvement across the Beaumont Complex's RTO/DMC portfolio spanning [X] process units, with the team contributing to a sustained RTO/DMC fleet value capture exceeding $100MM/yr — a figure built and defended over multiple years.
 - Directed the innovation and rollout of new optimization technology and work processes across the site, extending [X] beyond where it started and institutionalizing it as the site standard.
 - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention across RTO projects and sustainment at Beaumont, with the approach adopted as the company standard for managing the global RTO fleet the following year.
