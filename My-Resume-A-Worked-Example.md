@@ -43,7 +43,7 @@ Beaumont, TX | email: YYY@YYY.YYY | phone: XXX-XXX-XXXX | [linkedin.com/in/willi
 *ExxonMobil Beaumont Complex — Process Control Application Engineering Group Lead* (2017–2020)
 - First-line supervisory role: led Individual Development Planning for the group and served as Management of Change reviewer/approver — process-safety-adjacent governance work, reviewing whether proposed control changes were actually safe to make before they went live.
 - Mentored next-up Group Leads in people development, risk management, recruiting, and leadership skill sets through shadow-to-solo progression.
-- Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing a practice that had previously depended on who happened to be mentoring whom.
+- Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing practices procedurally that had previously depended on who happened to be mentoring whom.
 
 *ExxonMobil Refining & Supply — Real Time Optimization Engineer* (2004–2017, three assignments: Antwerp Belgium, Fawley UK, Beaumont TX)
 - Site RTO Lead at Antwerp, Fawley, and Beaumont refineries. Piloted EMRE solution analysis prototype at manufacturing site and led global rollout — method became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2).
