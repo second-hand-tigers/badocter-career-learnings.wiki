@@ -17,7 +17,7 @@ At that last line, Han fires the blaster he's quietly drawn under the table duri
 
 Worth noting for anyone checking this against the movie: this is the original 1977 theatrical version. In the 1997 Special Edition, George Lucas re-cut the scene so that Greedo fires first and misses at point-blank range before Han returns fire — a change that became famous in its own right ("Han shot first") precisely because it reverses who's acting and who's reacting. The version this page is drawing from is the one where Han pulls the trigger first, on his own initiative.
 
-### How it relates LBIT Performance
+### How it relates to LBIT Performance
 
 This scene touches all four [LBIT](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) performance dimensions:
 - **Leadership — initiating action.** Han doesn't wait to see how the situation resolves itself, and he doesn't wait for someone else to handle Greedo for him. He sees where this is headed and acts on it himself. Being the one who notices a problem and starts doing something about it — instead of waiting around for someone else to go first — is leadership in its most basic form, and it's the difference between things happening to you and you making things happen.
