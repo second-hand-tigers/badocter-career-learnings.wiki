@@ -26,6 +26,9 @@ Beaumont, TX | email: YYY@YYY.YYY | phone: XXX-XXX-XXXX | [linkedin.com/in/willi
 
 **Experience**
 
+*Second-Hand Tigers — Founder (volunteer)* (2026–present)
+- Founded a volunteer initiative building career-development material for engineering students; authored 40+ wiki pages and volunteer with Lamar University's Chemical Engineering Senior Design class to integrate the material into the program.
+
 *ExxonMobil Research & Engineering — RTO Project Lead* (2025–2026)
 - Led Real Time Optimization project delivery through the final stretch of a 27-year career, treating knowledge handoff as part of the deliverable. 
 
@@ -65,6 +68,9 @@ Beaumont, TX | email: YYY@YYY.YYY | phone: XXX-XXX-XXXX | [linkedin.com/in/willi
 - B.S., Chemical Engineering — University of Cincinnati, 1993.
 
 **Professional Experience**
+
+*Second-Hand Tigers — Founder (volunteer)* (2026–present)
+- Founded a volunteer initiative building career-development material for engineering students; authored 40+ wiki pages and volunteer with Lamar University's Chemical Engineering Senior Design class to integrate the material into the program.
 
 *ExxonMobil Technology and Engineering Company — Real Time Optimization Project Lead* | Aug 2025 – Apr 2026 | United States
 - Led Real Time Optimization (RTO) project delivery through the closing stretch of a 27-year technical career, treating knowledge handoff as part of the deliverable rather than an afterthought to it.
