@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # My Resume — A Worked Example
 
-**This page shows a good 1-page resume for me that covers all the Leadership, Business, Interpersonal, Technical (LBIT), "Team", and "I" points the screener is looking for.  This page shows a second example that is a lazy multipage resume covering my full career timeline in detail that will leave the screener rolling their eyes and my resume in the trash can.  If I can distill my 27-year career down to one page that hits all the points the screener is looking for, so can you.**
+**This page shows a good 1-page resume for me that covers all the Leadership, Business, Interpersonal, Technical (LBIT), "Team", and "I" points the screener is looking for.  A second example is presented: a lazy multipage resume covering my full career timeline in detail that will leave the screener rolling their eyes and my resume in the trash can.  If I can distill my 27-year career down to one page that hits all the points the screener is looking for, so can you.**
 
 I hadn't written a resume since 1998. Twenty-seven years at one company will do that — there was never a reason to. But telling students to write [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) narrative bullets while never having applied that formula to my own career felt like exactly the kind of gap worth closing before handing out more advice on it. So this page is that exercise: my own career, run through the same LBIT framework and the what-you-did / why-it-mattered / who-you-worked-with / how-you-owned-it bullet formula from [Resumes](./Resumes#write-bullets-that-hit-more-than-one-lbit-dimension), the way I'd coach a student to write it.
 
@@ -19,7 +19,7 @@ This is the version I'd coach a student to write, applied to my own career as th
 **William "Bill" Docter, Ph.D.**<br>
 Beaumont, TX | email: name@example.com | phone: 555-555-5555 | [linkedin.com/in/william-d-753bb1163](https://www.linkedin.com/in/william-d-753bb1163)
 
-**Summary:** Real Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, driving and institutionalizing fleet-wide margin improvement and people development. Now sharing and institutionalizing career learnings in engineering-education outreach.
+**Summary:** Real Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, driving fleet-wide margin improvement and people development. Now sharing and institutionalizing career learnings in engineering-education outreach.
 
 **Education**
 
@@ -43,7 +43,7 @@ Beaumont, TX | email: name@example.com | phone: 555-555-5555 | [linkedin.com/in/
 *ExxonMobil Beaumont Complex — Process Control Application Engineering Group Lead* (2017–2020)
 - First-line supervisory role: led Individual Development Planning for the group and served as Management of Change reviewer/approver — process-safety-adjacent governance work, reviewing whether proposed control changes were actually safe to make before they went live.
 - Mentored next-up Group Leads in people development, risk management, recruiting, and leadership skill sets through shadow-to-solo progression.
-- Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing practices procedurally that had previously depended on who happened to be mentoring whom.
+- Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning and institutionalizing in procedure.
 
 *ExxonMobil Refining & Supply — Real Time Optimization Engineer* (2004–2017, three assignments: Antwerp Belgium, Fawley UK, Beaumont TX)
 - Site RTO Lead at Antwerp, Fawley, and Beaumont refineries. Piloted ExxonMobil Research & Engineering (EMRE) solution analysis prototype at manufacturing site and led global rollout — method became a 12-inventor, issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2).
