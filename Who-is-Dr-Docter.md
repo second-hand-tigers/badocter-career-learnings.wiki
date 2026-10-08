@@ -56,7 +56,7 @@ that staying technical doesn't mean topping out below management.
 
 - **Process Control Application Engineering Group Lead** (2017–2020)
   - First-line supervisory role: led Individual Development Planning for the group and served as Management of Change reviewer/approver — process-safety-adjacent governance work, reviewing whether proposed control changes were actually safe to make before they went live.
-  - Mentored the next generation of Group Leads in people development, risk management, recruiting, and leadership skill sets as well as many others through the same shadow-to-solo progression.
+  - Mentored next-up Group Leads in people development, risk management, recruiting, and leadership skill sets through shadow-to-solo progression.
   - Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing a practice that had previously depended on who happened to be mentoring whom.
 
 - **Principal Process Control Engineer, Beaumont Area** (2023–2025)
