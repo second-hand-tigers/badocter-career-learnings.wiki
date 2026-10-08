@@ -15,7 +15,7 @@ This is the version I'd coach a student to write, applied to my own career as th
 ---
 
 **William "Bill" Docter, Ph.D.**
-Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
+Beaumont, TX | email: YYY@YYY.YYY | phone: XXX-XXX-XXXX | [linkedin.com/in/william-d-753bb1163](https://www.linkedin.com/in/william-d-753bb1163)
 
 **Summary:** Real Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, closing a career spent driving fleet-wide margin improvement, building the succession pipeline behind it, and now applying the same development frameworks to engineering-education outreach.
 
@@ -54,7 +54,7 @@ Nine positions, twenty-seven years — four assignments share two bullets, and t
 This is what happens if you *don't* trim: the complete, reverse-chronological version with every position given roughly equal narrative weight. It's not wrong, exactly — everything on it is true and relevant to *someone* — but it's also a good demonstration of why the condensed version above is the one I'd actually hand a reader. Nobody scanning a resume for the first time is getting through all of this, and putting the Florham Park kinetic-modeling bullets on equal footing with the Principal Engineer ones buries the roles that matter most under the ones that matter least to a reader deciding whether to keep going.
 
 **William "Bill" Docter, Ph.D.**
-Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
+Beaumont, TX | email: YYY@YYY.YYY | phone: XXX-XXX-XXXX | [linkedin.com/in/william-d-753bb1163](https://www.linkedin.com/in/william-d-753bb1163)
 
 **Summary:** Real Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, spanning technical leadership, people development, RTO and Dynamic Matrix Control (DMC) deployment across refineries and chemical plants in the United States, United Kingdom, and Belgium. Holder of a U.S. patent; sustained RTO/DMC fleet value capture exceeding $100MM/yr; built and led technical succession-planning programs across three career generations. Currently applying the same development frameworks to engineering-education outreach as Founder of Second-Hand Tigers.
 
