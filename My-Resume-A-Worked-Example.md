@@ -6,7 +6,7 @@ I hadn't written a resume since 1998. Twenty-seven years at one company will do 
 
 My resume also illustrates a challenge long-career resumes face that a student's won't: deciding how much of nine different positions over 27 years actually deserves a bullet, versus a single trimmed line. An experienced hire resume should still fit on one page, showing that you can get to the point. A second page is fine for a list of publications to show your academic track record, but not for detailing roles decades ago.
 
-Housekeeping note before you read these: The dollar figures and headcounts marked with an **X** below are placeholders, not real numbers — this is a public wiki, and my actual ExxonMobil financial specifics aren't going on it. Where a real, already-public figure exists (a patent, a sustained fleet-wide value-capture number, a documented achievement), that's the one used; the rest are structural placeholders showing exactly where a number belongs, which you'd fill in with your own.
+Housekeeping note before you read these: [X] below are placeholders where I am not at liberty to share specifics. Where a real, already-public figure or industry standard aggregate exists (a patent, a sustained fleet-wide value-capture number, a documented achievement), that's the one used.  The short version of the resume has no [X] - if you can't discuss an item in detail during an interview as you stated it on the resume, you need to drop it or reword so it can be discussed without breaching your confidentiality obligations.
 
 ## The Condensed Version — What I'd Actually Submit
 
