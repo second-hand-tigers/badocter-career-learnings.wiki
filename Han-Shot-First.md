@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Han Shot First!
 
-**The Leadership, Business, Interpersonal, and Technical (LBIT) framework is used frequently in this wiki: development planning, resumes, interviews, performance assessment,... It is important to develop in all 4 areas, but their respective skills are rarely used in isolation and must be practiced and use together to address real career challenges as Han does below**
+**The Leadership, Business, Interpersonal, and Technical (LBIT) framework is used throughout this wiki: development planning, resumes, interviews, and performance assessment. It is important to develop in all four areas, but their skills are rarely used in isolation. They must be practiced and used together to address real career challenges, as Han does in one tense cantina scene. I faced the same test in Antwerp — assembling and organizing a team to tackle a shared problem, with no formal authority over any of them, led to a high-value global rollout and, eventually, a patent.**
 
 ### Star Wars, film, 1977 (retitled *Star Wars: Episode IV – A New Hope* in 1981)
 
