@@ -17,7 +17,7 @@ This is the version I'd coach a student to write, applied to my own career as th
 **William "Bill" Docter, Ph.D.**
 Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 
-**Summary:** Real-Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, closing a career spent driving fleet-wide margin improvement, building the succession pipeline behind it, and now applying the same development frameworks to engineering-education outreach.
+**Summary:** Real Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, closing a career spent driving fleet-wide margin improvement, building the succession pipeline behind it, and now applying the same development frameworks to engineering-education outreach.
 
 **Education**
 Ph.D., Chemical Engineering — Lehigh University, 1998
@@ -26,7 +26,7 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 **Experience**
 
 *ExxonMobil — RTO Project Lead* (2025–2026)
-- Led real-time optimization project delivery through the final stretch of a 27-year career, treating knowledge handoff as part of the deliverable. Trained 800+ people company-wide during the Microsoft Copilot rollout — a technology-adoption effort, not a technical-content one, showing the same change-leading skill applies regardless of what's being rolled out.
+- Led Real Time Optimization project delivery through the final stretch of a 27-year career, treating knowledge handoff as part of the deliverable. Trained 800+ people company-wide during the Microsoft Copilot rollout — a technology-adoption effort, not a technical-content one, showing the same change-leading skill applies regardless of what's being rolled out.
 
 *ExxonMobil — RTO Engineer → Principal Process Control Engineer, Beaumont Area* (2020–2025)
 - Led fleet-wide value capture and improvement across the Beaumont Complex's RTO and Dynamic Matrix Control (DMC) portfolio, with the team contributing to a sustained RTO/DMC fleet value capture exceeding $100MM/yr — a figure built and defended over multiple years.
@@ -56,7 +56,7 @@ This is what happens if you *don't* trim: the complete, reverse-chronological ve
 **William "Bill" Docter, Ph.D.**
 Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 
-**Summary:** Real-Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, spanning technical leadership, people development, RTO and Dynamic Matrix Control (DMC) deployment across refineries and chemical plants in the United States, United Kingdom, and Belgium. Holder of a U.S. patent; sustained RTO/DMC fleet value capture exceeding $100MM/yr; built and led technical succession-planning programs across three career generations. Currently applying the same development frameworks to engineering-education outreach as Founder of Second-Hand Tigers.
+**Summary:** Real Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, spanning technical leadership, people development, RTO and Dynamic Matrix Control (DMC) deployment across refineries and chemical plants in the United States, United Kingdom, and Belgium. Holder of a U.S. patent; sustained RTO/DMC fleet value capture exceeding $100MM/yr; built and led technical succession-planning programs across three career generations. Currently applying the same development frameworks to engineering-education outreach as Founder of Second-Hand Tigers.
 
 **Education**
 - Ph.D., Chemical Engineering — Lehigh University, 1998. Chemical Process Modeling & Control Research Center; research focus: model order reduction / subspace identification; advisor: Christos Georgakis; teaching assistant for William Luyben and William Schiesser.
@@ -65,7 +65,7 @@ Beaumont, TX | [email] | [phone] | [linkedin.com/in/william-d-753bb1163]
 **Professional Experience**
 
 *ExxonMobil Technology and Engineering Company — Real Time Optimization Project Lead* | Aug 2025 – Apr 2026 | United States
-- Led real-time optimization (RTO) project delivery through the closing stretch of a 27-year technical career, treating knowledge handoff as part of the deliverable rather than an afterthought to it.
+- Led Real Time Optimization (RTO) project delivery through the closing stretch of a 27-year technical career, treating knowledge handoff as part of the deliverable rather than an afterthought to it.
 - Trained 800+ people company-wide during the Microsoft Copilot rollout — mentoring and people development applied to a technology-adoption effort, not just a technical one.
 - Continued driving optimization technology and work-process innovation across the RTO portfolio.
 
