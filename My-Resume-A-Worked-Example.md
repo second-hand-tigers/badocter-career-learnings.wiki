@@ -17,7 +17,7 @@ This is the version I'd coach a student to write, applied to my own career as th
 **William "Bill" Docter, Ph.D.**
 Beaumont, TX | email: YYY@YYY.YYY | phone: XXX-XXX-XXXX | [linkedin.com/in/william-d-753bb1163](https://www.linkedin.com/in/william-d-753bb1163)
 
-**Summary:** Real Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, closing a career spent driving fleet-wide margin improvement, building the succession pipeline behind it, and now applying the same development frameworks to engineering-education outreach.
+**Summary:** Real Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, driving and institutionalizing fleet-wide margin improvement. Now applying the same development frameworks to engineering-education outreach.
 
 **Education**
 Ph.D., Chemical Engineering — Lehigh University, 1998
