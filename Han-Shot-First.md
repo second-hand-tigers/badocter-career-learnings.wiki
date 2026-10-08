@@ -4,7 +4,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 ### Star Wars, film, 1977 (later renamed Star Wars:"A New Hope" in 1981)
 
-In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — first offering the money he owes, then pointing to mitigating circumstances that led to the debt in the first place (dumping cargo to avoid Empire discovering it), and stresses that the payment is now within grasp.  Greedo's final lines are the "tell" that the conversation was not a negotiation — Greedo had intended to kill him from the beginning.
+In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — first offering the money he owes, then pointing to mitigating circumstances that led to the debt (dumping cargo to avoid Empire discovering it), and stresses that the payment is now within grasp.  Greedo's final lines are the "tell" that the conversation was not a negotiation — Greedo had intended to kill him from the beginning.
 
 > **GREEDO:** You can tell that to Jabba. He may only take your ship.
 > <br>**HAN:** Over my dead body.
