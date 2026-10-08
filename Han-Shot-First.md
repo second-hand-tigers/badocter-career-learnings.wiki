@@ -27,10 +27,10 @@ This scene touches all four [LBIT](./Setting-and-Accomplishing-Development-Goals
 
 There are many times when we are confronted with challenges that require performing in all four LBIT dimensions to successfully resolve.  One of the big ones for me is illustrated in the [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) narrative.  
 - In 2004 I was confronted by Antwerp business teams asking questions they expected I could already answer.
-- I knew how to get the answers they wanted, but I needed time and help to deploy the tool that would do it.
+- I knew how to get the answers they wanted, but I couldn't answer fast enough to meet the business team need using the existing manual prototype tool.  I needed time and help to automate the tool.
 - I didn't wait for someone else to act, I reached out to the expert, made the pitch to advance his prototype to commercial pilot (benefit estimate and higher customer satisfaction), and convinced a few others to help who were under no obligation to do so (i.e., influence without authority)
 
-As I would find out during the push to show the pilot win and cultivate traction for global rollout of the tool, this was the exact approach that in-company global technology networks routinely formed "Action Teams" to overcome shared challenges — a team of peers with no formal reporting structure collaborating to progress an initiative from its problem statement to solution ideation to screening to pilot to commercialization.
+As I found out while building traction for a global rollout after the pilot’s success, this was exactly how in-company global technology networks tackled shared challenges: they formed “Action Teams” — a team of peers with no formal reporting structure collaborating to progress an initiative from its problem statement to solution ideation to screening to pilot to commercialization.  I would go on to lead several Action Teams over the course of my career. 
 
 ---
 
