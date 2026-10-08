@@ -2,26 +2,22 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Han Shot First!
 
-### Star Wars: A New Hope, film, 1977
+### Star Wars, film, 1977 (later renamed Star Wars:"A New Hope" in 1981)
 
-In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — first offering the money he owes, then an excuse:
+In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — first offering the money he owes, then pointing to mitigating circumstances that led to the debt in the first place (dumping cargo to avoid Empire discovering it), and stresses that the payment is now within grasp.  Greedo's final lines are the "tell" that the conversation was not a negotiation — Greedo had intended to kill him from the beginning.
 
-> **GREEDO (subtitled Huttese):** Going somewhere, Solo?
-> <br>**HAN:** Yes... I was just going to see [Jabba]... I've got his money.
-> <br>**GREEDO:** It's too late. You should've paid him [before].
-> <br>**HAN:** ... but ... I've got the money...
-> <br>**GREEDO:** You can tell that to Jabba. He may only take your ship.
+> **GREEDO:** You can tell that to Jabba. He may only take your ship.
 > <br>**HAN:** Over my dead body.
 > <br>**GREEDO:** That's the idea. I've been looking forward to this...
 > <br>**HAN:** Yes, I'll bet you have.
 
-At that last line, Han fires the blaster he's quietly drawn under the table during the conversation, killing Greedo before Greedo gets off a shot. Han flips the bartender a coin on his way out: "Sorry about the mess."
+At that last line, Han fires the blaster he's quietly drawn under the table during the conversation, killing Greedo before Greedo gets off a shot. 
 
 Worth noting for anyone checking this against the movie: this is the original 1977 theatrical version. In the 1997 Special Edition, George Lucas re-cut the scene so that Greedo fires first and misses at point-blank range before Han returns fire — a change that became famous in its own right ("Han shot first") precisely because it reverses who's acting and who's reacting. The version this page is drawing from is the one where Han pulls the trigger first, on his own initiative.
 
 ### How it relates to my approach to life and career
 
-This one scene happens to touch all four dimensions of the [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework at once, one lesson per dimension.
+This one scene happens to touch all four dimensions of the [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework:
 
 **Leadership — initiating action.** Han doesn't wait to see how the situation resolves itself, and he doesn't wait for someone else to handle Greedo for him. He sees where this is headed and acts on it himself. Being the one who notices a problem and starts doing something about it — instead of waiting around for someone else to go first — is leadership in its most basic form, and it's the difference between things happening to you and you making things happen.
 
@@ -39,7 +35,7 @@ This one scene happens to touch all four dimensions of the [Leadership, Business
 
 ---
 
-_Related: [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals)_
+_Related: [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Challenge Your Preconceptions or They Will Challenge You](./Challenge-Your-Preconceptions-or-They-Will-Challenge-You) · [Technical Career Stages](./Technical-Career-Stages) · [Emails Escalate Disputes](./Emails-Escalate-Disputes) · [Only What You Take With You](./Only-What-You-Take-With-You)_
 
 ---
 
