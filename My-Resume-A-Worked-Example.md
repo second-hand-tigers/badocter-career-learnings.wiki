@@ -20,8 +20,9 @@ Beaumont, TX | email: YYY@YYY.YYY | phone: XXX-XXX-XXXX | [linkedin.com/in/willi
 **Summary:** Real Time Optimization (RTO) and process control engineer with 27 years at ExxonMobil, driving and institutionalizing fleet-wide margin improvement and people development. Now sharing and institutionalizing career learnings in engineering-education outreach.
 
 **Education**
-Ph.D., Chemical Engineering — Lehigh University, 1998
-B.S., Chemical Engineering — University of Cincinnati, 1993
+
+- Ph.D., Chemical Engineering — Lehigh University, 1998
+- B.S., Chemical Engineering — University of Cincinnati, 1993
 
 **Experience**
 
