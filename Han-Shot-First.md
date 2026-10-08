@@ -27,7 +27,8 @@ This scene touches all four [LBIT](./Setting-and-Accomplishing-Development-Goals
 
 ### References
 
-- [https://en.wikipedia.org/wiki/Han_shot_first](https://en.wikipedia.org/wiki/Han_shot_first)
+- [Han shot first](https://en.wikipedia.org/wiki/Han_shot_first) — Wikipedia
+- [Star Wars (film)](https://en.wikipedia.org/wiki/Star_Wars_(film)) — Wikipedia
 
 ---
 
