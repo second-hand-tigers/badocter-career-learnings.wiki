@@ -54,7 +54,7 @@ Resources for the harder work of honest self-reflection:
 
 ---
 
-_Related: [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Teammates or Competitors?](./Teammates-or-Competitors) · [Building Your Network](./Building-Your-Network) · [Getting Graded on Group Projects is Fair](./Getting-Graded-on-Group-Projects-is-Fair)_
+_Related: [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Technical Career Stages](./Technical-Career-Stages) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Teammates or Competitors?](./Teammates-or-Competitors) · [Building Your Network](./Building-Your-Network) · [Getting Graded on Group Projects is Fair](./Getting-Graded-on-Group-Projects-is-Fair) · [Han Shot First!](./Han-Shot-First)_
 
 ---
 
