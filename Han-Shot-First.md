@@ -4,11 +4,11 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 ### Star Wars, film, 1977 (later renamed Star Wars:"A New Hope" in 1981)
 
-In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — first offering the money he owes, then pointing to mitigating circumstances that led to the debt (dumping cargo to avoid Empire discovering it), and stresses that the payment is now within grasp.  Greedo's final lines are the "tell" that the conversation was not a negotiation — Greedo had intended to kill him from the beginning.
+In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — first offering the money he owes, then pointing to mitigating circumstances that led to the debt (dumping cargo to avoid Empire discovering it), and stresses that the payment is now within grasp.  The argument escalates and Greedo's intention becomes clear.
 
 > **GREEDO:** You can tell that to Jabba. He may only take your ship.
 > <br>**HAN:** Over my dead body.
-> <br>**GREEDO:** That's the idea. I've been looking forward to this...
+> <br>**GREEDO:** That's the idea. I've been looking forward to this for a long time.
 > <br>**HAN:** Yes, I'll bet you have.
 
 At that last line, Han fires the blaster he's quietly drawn under the table during the conversation, killing Greedo before Greedo gets off a shot. 
@@ -20,7 +20,7 @@ Worth noting for anyone checking this against the movie: this is the original 19
 This scene touches all four [LBIT](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) performance dimensions:
 - **Leadership — initiating action.** Han doesn't wait to see how the situation resolves itself, and he doesn't wait for someone else to handle Greedo for him. He sees where this is headed and acts on it himself. Being the one who notices a problem and starts doing something about it — instead of waiting around for someone else to go first — is leadership in its most basic form, and it's the difference between things happening to you and you making things happen.
 - **Business — adapting.** Han spends the first half of the conversation running the playbook that's worked for him before: talk fast, offer partial payment, appeal to Jabba's self-interest. None of it lands, because the situation has already changed — Jabba's done negotiating, and this isn't a conversation anymore, it's a collection. Sticking with an approach after the conditions that made it work have already changed underneath you is how you end up solving today's problem with yesterday's solution, or find yourself no longer relevant to the situation at all.
-- **Interpersonal — knowing when to stop arguing.** Han keeps trying reasonable, business-minded arguments right up until Greedo tells him flatly: "I've been looking forward to this for a long time." That's the tell that Greedo was never actually negotiating — he'd already decided the outcome before he sat down. Once it's clear the other side isn't responding to candid, reasonable input and isn't going to be moved by anything you say, continuing to argue doesn't change the outcome. It just spends time you don't have.
+- **Interpersonal — targeting your audience, reading the room ** Han keeps trying reasonable, business-minded arguments right up until Greedo tells him flatly: "I've been looking forward to this for a long time." That's the tell that Greedo was never actually negotiating — he'd already decided the outcome before he sat down. Once it's clear the other side isn't responding to candid, reasonable input and isn't going to be moved by anything you say, continuing to argue doesn't change the outcome. It just spends time you don't have.
 - **Technical — the right tool for the job.** While he keeps Greedo talking, Han quietly draws his blaster under the table, out of sight where it won't escalate things, but ready the moment it's needed. Getting the right tool in hand while you're still talking, not scrambling for it after the moment arrives, is what makes the decisive action in the Leadership point possible.
 
 ---
