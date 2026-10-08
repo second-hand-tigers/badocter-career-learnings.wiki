@@ -11,7 +11,7 @@ In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his tabl
 > <br>**GREEDO:** That's the idea. I've been looking forward to this for a long time.
 > <br>**HAN:** Yes, I'll bet you have.
 
-At that last line, Han fires the blaster he's quietly drawn under the table during the conversation, killing Greedo before Greedo gets off a shot ([Full Clip on Youtube](https://youtu.be/la7uuFsCIrg?si=CZqmSHoRPAJ9-Baa)).
+At that last line, Han fires the blaster he's quietly drawn under the table during the conversation, killing Greedo before Greedo gets off a shot ([YouTube clip](https://youtu.be/la7uuFsCIrg?si=CZqmSHoRPAJ9-Baa)).
 
 Worth noting for anyone checking this against the movie: this is the original 1977 theatrical version. In the 1997 Special Edition, George Lucas re-cut the scene so that Greedo fires first and misses at point-blank range before Han returns fire — a change that became famous in its own right ("Han shot first") precisely because it reverses who's acting and who's reacting. The version this page is drawing from is the one where Han pulls the trigger first, on his own initiative.
 
