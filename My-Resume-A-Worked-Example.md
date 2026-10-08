@@ -2,6 +2,8 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # My Resume — A Worked Example
 
+**This page shows a good 1-page resume for me that covers all the Leadership, Business, Interpersonal, Technical (LBIT), "Team", and "I" points the screener is looking for.  This page shows a second example that is a lazy multipage resume covering my full career timeline in detail that will leave the screener rolling their eyes and my resume in the trash can.  If I can distill my 27-year career down to one page that hits all the points the screener is looking for, so can you.**
+
 I hadn't written a resume since 1998. Twenty-seven years at one company will do that — there was never a reason to. But telling students to write [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) narrative bullets while never having applied that formula to my own career felt like exactly the kind of gap worth closing before handing out more advice on it. So this page is that exercise: my own career, run through the same LBIT framework and the what-you-did / why-it-mattered / who-you-worked-with / how-you-owned-it bullet formula from [Resumes](./Resumes#write-bullets-that-hit-more-than-one-lbit-dimension), the way I'd coach a student to write it.
 
 My resume also illustrates a challenge long-career resumes face that a student's won't: deciding how much of nine different positions over 27 years actually deserves a bullet, versus a single trimmed line. An experienced hire resume should still fit on one page, showing that you can get to the point. A second page is fine for a list of publications to show your academic track record, but not for detailing roles decades ago.
