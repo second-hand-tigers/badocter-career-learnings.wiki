@@ -23,7 +23,7 @@ This scene touches all four [LBIT](./Setting-and-Accomplishing-Development-Goals
 - **Interpersonal — targeting your audience & reading the room.** Han keeps trying reasonable, business-minded arguments (e.g., that he has the money to pay Jabba now) right up until Greedo tells him flatly: "I've been looking forward to this for a long time." That's the tell that Greedo was never actually negotiating — he'd already decided to kill Han before he sat down. Once it's clear the other side isn't responding to candid, reasonable input and isn't going to be moved by anything you say, continuing to argue doesn't change the outcome. It just spends time you don't have.
 - **Technical — the right tool for the job.** While he keeps Greedo talking, Han quietly draws his blaster under the table, out of sight where it won't escalate things, but ready the moment it's needed. Getting the right tool in hand while you're still talking, not scrambling for it after the moment arrives, is what makes the decisive action in the Leadership point possible.
 
-## How it relates to my career
+### How it relates to my approach to life and career
 
 There are many times when we are confronted with challenges that require performing in all four LBIT dimensions to successfully resolve.  One of the big ones for me is illustrated in the "Sliced Bread" narrative.  
 - In 2004 I was confronted by Antwerp business teams asking for answers that they expected I should already know the answer to.
