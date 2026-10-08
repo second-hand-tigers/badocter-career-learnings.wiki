@@ -99,7 +99,7 @@ Beaumont, TX | email: YYY@YYY.YYY | phone: XXX-XXX-XXXX | [linkedin.com/in/willi
 *ExxonMobil — Real Time Optimization Engineer* | Jan 2007 – Aug 2009 | Fawley Refinery, England, United Kingdom
 - Served as Site RTO Lead; led Crude Unit/Diesel Hydrotreating Complex RTO deployment and closed-loop commissioning.
 - Operationalized Fawley's diesel desulfurization transition from 50ppm to 10ppm sulfur — a hard-deadline environmental-compliance project delivered through the RTO/DMC work underneath it.
-- Served as Basic Controls Engineer Training course instructor, and trained up a new RTO engineer who had, not long before, mentored me on the same plant-testing work.
+- Served as Basic Controls Engineer Training course instructor and trained a new RTO engineer to succeed me as Fawley RTO lead.
 
 *ExxonMobil — Real Time Optimization Engineer* | Jun 2004 – Jan 2007 | Antwerp Refinery, Flemish Region, Belgium
 - Served as Site RTO Lead; led Crude Unit and FCC RTO sustainment and Reforming RTO deployment.
