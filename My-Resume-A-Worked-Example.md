@@ -49,7 +49,7 @@ Beaumont, TX | email: name@example.com | phone: 555-555-5555 | [linkedin.com/in/
 - Site RTO Lead at Antwerp, Fawley, and Beaumont refineries. Piloted ExxonMobil Research & Engineering (EMRE) solution analysis prototype at manufacturing site and co-led global rollout — issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2).
 - Operationalized Fawley's diesel desulfurization transition from 50ppm to 10ppm sulfur — an environmental-compliance project with a hard regulatory deadline, delivered through the RTO/DMC work underneath it.
 
-*ExxonMobil Research & Engineering — Real Time Optimization Engineer, Florham Park NJ / FairFax VA* (1998–2004)
+*ExxonMobil Research & Engineering — Real Time Optimization Engineer, Florham Park NJ / Fairfax VA* (1998–2004)
 - First role out of grad school. Fluid Catalytic Cracking (FCC) kinetic modeling, project development, and solution analysis to commercialize first RTOs of the corporation — 10 applications across North America, Europe, and Asia Pacific.
 
 ---
