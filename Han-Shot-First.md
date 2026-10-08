@@ -2,6 +2,8 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Han Shot First!
 
+**The Leadership, Business, Interpersonal, and Technical (LBIT) framework is used frequently in this wiki: development planning, resumes, interviews, performance assessment,... It is important to develop in all 4 areas, but their respective skills are rarely used in isolation and must be practiced and use together to address real career challenges as Han does below**
+
 ### Star Wars, film, 1977 (retitled *Star Wars: Episode IV – A New Hope* in 1981)
 
 In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — first offering the money he owes, then pointing to mitigating circumstances that led to the debt (dumping cargo to avoid the Empire discovering it). The argument quickly escalates and Greedo's intention becomes clear.
