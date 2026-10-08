@@ -4,7 +4,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 ### Star Wars, film, 1977 (retitled *Star Wars: Episode IV – A New Hope* in 1981)
 
-In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — first offering the money he owes, then pointing to mitigating circumstances that led to the debt (dumping cargo to avoid Empire discovering it), and stresses that the payment is now within grasp.  The argument escalates and Greedo's intention becomes clear.
+In the Mos Eisley cantina, the bounty hunter Greedo corners Han Solo at his table to collect on the price Jabba the Hutt has put on Han's head. Han tries to talk his way out of it — first offering the money he owes, then pointing to mitigating circumstances that led to the debt (dumping cargo to avoid the Empire discovering it), and stresses that the payment is now within grasp.  The argument escalates and Greedo's intention becomes clear.
 
 > **GREEDO:** You can tell that to Jabba. He may only take your ship.
 > <br>**HAN:** Over my dead body.
