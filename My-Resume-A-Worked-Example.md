@@ -26,12 +26,12 @@ B.S., Chemical Engineering — University of Cincinnati, 1993
 **Experience**
 
 *ExxonMobil — RTO Project Lead* (2025–2026)
-- Led real-time optimization project delivery through the final stretch of a 27-year technical career, prioritizing knowledge handoff over closing out the project list alone. Trained 800+ people company-wide during the Microsoft Copilot rollout — a technology-adoption effort, not a technical-content one, showing the same change-leading skill applies regardless of what's being rolled out.
+- Led real-time optimization project delivery through the final stretch of a 27-year career, treating knowledge handoff as part of the deliverable. Trained 800+ people company-wide during the Microsoft Copilot rollout — a technology-adoption effort, not a technical-content one, showing the same change-leading skill applies regardless of what's being rolled out.
 
 *ExxonMobil — RTO Engineer → Principal Process Control Engineer, Beaumont Area* (2020–2025)
-- Led fleet-wide value capture and improvement across the Beaumont Complex's RTO and Dynamic Matrix Control (DMC) portfolio, with team contributing to a sustained RTO/DMC fleet value capture exceeding $100MM/yr — a figure built and defended over multiple years.
+- Led fleet-wide value capture and improvement across the Beaumont Complex's RTO and Dynamic Matrix Control (DMC) portfolio, with the team contributing to a sustained RTO/DMC fleet value capture exceeding $100MM/yr — a figure built and defended over multiple years.
 - Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans, one of whom took my position as I moved to my next assignment in central engineering.
-- Championed use of GitHub to streamline collaboration, workflow, and knowledge retention in RTO projects and sustainment at Beaumont, with the GitHub approach being adopted as company standard for managing the global RTO fleet the following year.
+- Championed use of GitHub to streamline collaboration, workflow, and knowledge retention in RTO projects and sustainment at Beaumont, with the GitHub approach being adopted as the company standard for managing the global RTO fleet the following year.
 
 *ExxonMobil — Process Control Application Engineering Group Lead* (2017–2020)
 - First-line supervisory role: led Individual Development Planning for the group and served as Management of Change reviewer/approver — process-safety-adjacent governance work, reviewing whether proposed control changes were actually safe to make before they went live.
