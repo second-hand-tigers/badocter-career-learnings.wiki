@@ -36,20 +36,20 @@ Beaumont, TX | email: name@example.com | phone: 555-555-5555 | [linkedin.com/in/
 
 *ExxonMobil Beaumont Complex — RTO Engineer → Principal Process Control Engineer, Beaumont Area* (2020–2025)
 - Volunteered to lead site training for the Microsoft Copilot rollout; sessions grew to 800+ participants worldwide.
-- Led fleet-wide value capture and improvement across the Beaumont Complex's RTO and Dynamic Matrix Control (DMC) portfolio delivering $100MM/yr (recurring)
+- Led fleet-wide value capture and improvement across the Beaumont Complex's RTO and Dynamic Matrix Control (DMC) portfolio delivering $100MM/yr (recurring).
 - Established the succession pipeline for the next generation of Beaumont RTO/DMC Principal Engineers, coaching engineers through Individual Development Plans, one of whom took my position as I moved to my next assignment in central engineering.
 - Championed use of GitHub to streamline collaboration, workflow, and knowledge retention in RTO projects and sustainment at Beaumont, with the approach adopted as the company standard for managing the global RTO fleet the following year.
 
 *ExxonMobil Beaumont Complex — Process Control Application Engineering Group Lead* (2017–2020)
 - First-line supervisory role: led Individual Development Planning for the group and served as Management of Change reviewer/approver — process-safety-adjacent governance work, reviewing whether proposed control changes were actually safe to make before they went live.
 - Mentored next-up Group Leads in people development, risk management, recruiting, and leadership skill sets through shadow-to-solo progression.
-- Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning and institutionalizing in procedure.
+- Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing in procedure what had previously depended on who happened to be mentoring whom.
 
 *ExxonMobil Refining & Supply — Real Time Optimization Engineer* (2004–2017, three assignments: Antwerp Belgium, Fawley UK, Beaumont TX)
 - Site RTO Lead at Antwerp, Fawley, and Beaumont refineries. Piloted ExxonMobil Research & Engineering (EMRE) solution analysis prototype at manufacturing site and co-led global rollout — issued U.S. patent, *Hydrocarbon Processing Analysis* (US 10,353,353 B2).
 - Operationalized Fawley's diesel desulfurization transition from 50ppm to 10ppm sulfur — an environmental-compliance project with a hard regulatory deadline, delivered through the RTO/DMC work underneath it.
 
-*ExxonMobil Research & Engineering — Real Time Optimization Engineer, Florham Park NJ/FairFax VA* (1998–2004)
+*ExxonMobil Research & Engineering — Real Time Optimization Engineer, Florham Park NJ / FairFax VA* (1998–2004)
 - First role out of grad school. Fluid Catalytic Cracking (FCC) kinetic modeling, project development, and solution analysis to commercialize first RTOs of the corporation — 10 applications across North America, Europe, and Asia Pacific.
 
 ---
@@ -95,14 +95,14 @@ Beaumont, TX | email: name@example.com | phone: 555-555-5555 | [linkedin.com/in/
 - First-line supervisory (management-ladder) role: led Individual Development Planning for the group and served as Process Control Management of Change reviewer/approver — process-safety-adjacent governance, reviewing whether proposed control changes were safe to implement before they went live.
 - Led the site's RTO/DMC element (prioritization, resourcing, delivery, stewardship) and served as Utilities Engineering Lead.
 - Took the corporate interviewer-training course and shadowed a senior Principal Engineer before running interviews solo.
-- Mentored the next generation of Group Leads in people development, risk management, recruiting, and leadership skill sets, as well as many others, through the same shadow-to-solo progression.
+- Mentored next-up Group Leads in people development, risk management, recruiting, and leadership skill sets through shadow-to-solo progression.
 - Redefined Applications Engineering technical-leadership roles and responsibilities with an explicit focus on succession planning, institutionalizing a practice that had previously depended on who happened to be mentoring whom.
 
 *ExxonMobil — Real Time Optimization Engineer* | Aug 2009 – Apr 2017 | Beaumont Refinery, TX
 - Served as Site RTO Lead for the expanded fleet, including new Sat Gas Plant RTO deployment and closed-loop commissioning.
 - Led existing RTO revamps (Crude & FCC units) and sustainment, plus Crude and Light Ends Distillation DMC sustainment.
 - Led an internal company network action team for global RTO initiatives and best-practice development.
-- Led cold-eyes reviews at other manufacturing locations, and guest-lectured at Lamar University's Chemical Engineering Department.t
+- Led cold-eyes reviews at other manufacturing locations, and guest-lectured at Lamar University's Chemical Engineering Department.
 
 *ExxonMobil — Real Time Optimization Engineer* | Jan 2007 – Aug 2009 | Fawley Refinery, England, United Kingdom
 - Served as Site RTO Lead; led Crude Unit/Diesel Hydrotreating Complex RTO deployment and closed-loop commissioning.
