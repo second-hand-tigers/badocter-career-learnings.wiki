@@ -38,9 +38,7 @@ A skilled interviewer can cover all four [Leadership, Business, Interpersonal, a
 
 By that third answer, the interviewer may already have decided the Leadership dimension came through in how you initiated, owned, and drove the effort — and moves on to the next topic without ever asking about it directly. Or your answers may simply have piqued their interest enough that they want to know more, purely because it sounds like a job worth doing.
 
-That's the strategy worth internalizing: when you're asked about a role, proactively describe it across all four LBIT dimensions yourself, rather than waiting to be walked through them one probing question at a time. If you cover all four unprompted, the interviewer may decide no further probing is needed on that role — or your answer may have generated enough interest that they want to hear more regardless.
-
-This isn't something you can reliably do cold in the actual interview. Practicing it in a mock interview with classmates is what makes it feel natural instead of scripted when it counts. They don't need any special training to run one for you — they just need to know the four LBIT dimensions, and keep asking probing questions until you've touched all four. See [Mock Interview Practice](./Mock-Interview-Practice) for how to actually run one, framed as a game rather than a vague suggestion to "practice sometime."
+The strategy worth internalizing: when you're asked about a role, cover all four LBIT dimensions yourself rather than waiting to be walked through them one probe at a time. This isn't something you can reliably do cold in the actual interview. Practicing it in a mock interview with classmates is what makes it feel natural instead of scripted when it counts. They don't need any special training to run one for you — they just need to know the four LBIT dimensions, and keep asking probing questions until you've touched all four. See [Mock Interview Practice](./Mock-Interview-Practice) for how to actually run one, framed as a game rather than a vague suggestion to "practice sometime."
 
 ## The Script Gets Passed Down, Too
 
