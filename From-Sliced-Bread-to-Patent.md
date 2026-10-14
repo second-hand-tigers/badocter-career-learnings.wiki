@@ -22,7 +22,7 @@ So I tried to give them one the honest way: I ran case studies on the RTO model 
 
 That was the moment the business case JD had never been able to prove suddenly became obvious to me, because I was the one standing in the gap it would have filled. I called him, explained the urgency, and described exactly where I thought his tool could fit.
 
-There was one problem: JD's tool took up to an hour to run. That's manageable if someone's manually kicking it off when they remember to, but useless against a three-hour operating cadence unless it's automatic. So we pulled in one of the developers of the RTO software itself (JC) and a systems engineer (JV), built the automation hooks to trigger the analysis immediately after every case ran, and had it deployed online in under a week.
+There was one problem: JD's tool took up to an hour to run. That's manageable if someone's manually kicking it off when they remember to, but useless against a three-hour operating cadence unless it's automatic. So we pulled in one of the developers of the RTO software itself (JC) and a system engineer (JV), built the automation hooks to trigger the analysis immediately after every case ran, and had it deployed online in under a week.
 
 ## What Automation Actually Delivered
 
