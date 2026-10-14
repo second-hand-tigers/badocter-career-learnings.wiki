@@ -17,11 +17,11 @@ A simple formula for turning a Technical-only bullet into one that carries more 
 
 For example, instead of:
 
-> Built a program to automate a manual data entry process.
+> Built a program to automate a manual data analysis process.
 
 something closer to:
 
-> Automated a manual, error-prone daily process, freeing up ~5 hours/week & eliminating entry mistakes; partnered with IT to deploy company-wide; developed job handover playbook and led training.
+> Automated a manual, error-prone daily data analysis process, freeing up ~5 hours/week & eliminating errors; partnered with a software developer and a systems engineer to deploy the pilot; developed job handover playbook and led training for company-wide rollout.
 
 Same underlying work, but now one bullet is signaling all four dimensions. Deploying it company-wide, developing the handover playbook, and leading the training are where the Leadership shows — the program became a lasting process, not just a working script. Ownership verbs help too: "automated," "partnered," "developed," "led," not "helped with" or "was involved in." It's the same example used in [Interview Prep](./Interview-Prep#answering-across-the-four-lbit-dimensions-live), which shows how this question-and-answer exchange would take place at the interview table.
 
