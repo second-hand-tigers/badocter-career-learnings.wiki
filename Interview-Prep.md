@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Interview Prep
 
-**Being an interviewer is an exercise in bringing order to chaos — simultaneous Q&A with the candidate to assess them for the position, preparing to represent the candidate to the hiring committee, complying with all guidelines, while trying to convince the candidate that the group is the one they should want to work for.  The script and approach the interviewers are following is not a sign of lack of interest or preparation, it is the thing that keeps all of those objectives on track.  Knowing their process positions you to give effective responses that showcase your Leadership, Business, Interpersonal and Technical capabilities.**
+**Being an interviewer is an exercise in bringing order to chaos: assessing you for the position, taking notes to represent you to the hiring committee, staying within legal and corporate guidelines, and convincing you that their group is the one you want to work for, all at the same time. The script they follow isn't a sign of disinterest or lack of preparation; it's what keeps all of those objectives on track. Knowing their process lets you answer in a way that showcases your Leadership, Business, Interpersonal, and Technical (LBIT) capabilities, covering all four before you're even asked.**
 
 [Resumes](./Resumes) is about the document that gets you into the room. This page is about the room itself — understanding what the person across the table is doing, and using that understanding to walk in prepared instead of just hopeful.
 
