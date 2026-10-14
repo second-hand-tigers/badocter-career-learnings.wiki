@@ -56,7 +56,7 @@ Years later, once I'd become a Principal Engineer myself, I found myself on the 
 
 It's the same shadow → co-lead → solo → mentor progression [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) describes for building any other skill worth institutionalizing — and the same kind of deliberate handoff [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) is really about: the skill, and the reputation for doing it well, only outlives any one person's tenure because someone made a point of transferring it before stepping back.
 
-That's worth knowing as a candidate, too, not just as a future interviewer: the person across the table from you may be running one of their first solo interviews.  They are going to be nervous too, and working from a script helps keep their nerves in check -- you can't go blank with a script in hand.
+That's worth knowing as a candidate, too, not just as a future interviewer: the person across the table from you may be running one of their first solo interviews.  They are going to be nervous too, and working from a script helps keep their nerves in check — it’s hard to go blank with a script in hand.
 
 ---
 
