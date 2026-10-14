@@ -31,10 +31,10 @@ A skilled interviewer can cover all four [Leadership, Business, Interpersonal, a
 > <br>**You (likely Technical response):** "I automated a daily analysis that was being run by hand."
 >
 > **Interviewer:** What was the motivation for automating it?
-> <br>**You (likely Business response):** " The analysis was a complex, resource-intensive task being done by hand daily, and it was prone to mistakes. Automating it freed up about five hours a week for other priorities and eliminated the errors."
+> <br>**You (likely Business response):** "The analysis was a complex, resource-intensive task being done by hand daily, and it was prone to mistakes. Automating it freed up about five hours a week for other priorities and eliminated the errors."
 >
 > **Interviewer:** Who did you work with on this effort?
-> <br>**You (likely Interpersonal response):** "I worked with a software developer and a system engineer to hook the manual program into the site’s automation system so it ran on its own. I developed and led training during the tool's company-wide rollout and wrote the handover playbook to guide the next person in my role. I asked a teammate to peer-review the materials to ensure there were no gaps."
+> <br>**You (likely Interpersonal response):** "I worked with a software developer and a system engineer to hook the manual program into the site's automation system so it ran on its own. I developed and led training during the tool's company-wide rollout and wrote the handover playbook to guide the next person in my role. I asked a teammate to peer-review the materials to ensure there were no gaps."
 
 By that third answer, the interviewer may already have decided the Leadership dimension came through in how you initiated, owned, and drove the effort — and moves on to the next topic without ever asking about it directly. Or your answers may simply have piqued their interest enough that they want to know more, purely because it sounds like a job worth doing.
 
@@ -56,7 +56,7 @@ Years later, once I'd become a Principal Engineer myself, I found myself on the 
 
 It's the same shadow → co-lead → solo → mentor progression [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) describes for building any other skill worth institutionalizing — and the same kind of deliberate handoff [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) is really about: the skill, and the reputation for doing it well, only outlives any one person's tenure because someone made a point of transferring it before stepping back.
 
-That's worth knowing as a candidate, too, not just as a future interviewer: the person across the table from you may be running one of their first solo interviews.  They are going to be nervous too, and working from a script helps keep their nerves in check — it’s hard to go blank with a script in hand.
+That's worth knowing as a candidate, too, not just as a future interviewer: the person across the table from you may be running one of their first solo interviews.  They are going to be nervous too, and working from a script helps keep their nerves in check — it's hard to go blank with a script in hand.
 
 ---
 
