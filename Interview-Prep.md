@@ -30,7 +30,7 @@ A skilled interviewer can cover all four [Leadership, Business, Interpersonal, a
 > **Interviewer:** What did you do in the role?
 > <br>**You (likely Technical response):** "I automated a daily analysis that was being run by hand."
 >
-> **Interviewer:** What was the motivation for building it?
+> **Interviewer:** What was the motivation for automating it?
 > <br>**You (likely Business response):** "Solution analysis was a complex, resource-intensive task being done by hand daily, and it was prone to mistakes. Automating it freed up about five hours a week for other priorities and eliminated the errors."
 >
 > **Interviewer:** Who did you work with on this effort?
