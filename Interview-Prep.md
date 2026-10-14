@@ -60,7 +60,7 @@ That's worth knowing as a candidate, too, not just as a future interviewer: the 
 
 ---
 
-_Related: [The Job Hunt](./Job-Hunt) · [Resumes](./Resumes) · [Communication & Marketing](./Communication-and-Marketing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan)_
+_Related: [The Job Hunt](./Job-Hunt) · [Resumes](./Resumes) · [LinkedIn](./LinkedIn) · [Mock Interview Practice](./Mock-Interview-Practice) · [Communication & Marketing](./Communication-and-Marketing) · [Bottom Line Up Front](./Bottom-Line-Up-Front) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan)_
 
 ---
 
