@@ -28,13 +28,13 @@ How you already structured your resume shapes what gets probed here — see [Res
 A skilled interviewer can cover all four [Leadership, Business, Interpersonal, and Technical (LBIT) dimensions](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) just by asking a few well-chosen probing questions about a single role. Here's what that looks like in practice:
 
 > **Interviewer:** What did you do in the role?
-> <br>**You (likely Technical):** "I built a program that did X."
+> <br>**You (likely Technical response):** "I automated a daily analysis that was being run by hand."
 >
 > **Interviewer:** What was the motivation for building it?
-> <br>**You (likely Business):** "X was a complex, resource-intensive task being done by hand daily, and it was prone to mistakes. Automating it freed up time for other priorities and ensured X was done flawlessly every time."
+> <br>**You (likely Business response):** "Solution analysis was a complex, resource-intensive task being done by hand daily, and it was prone to mistakes. Automating it freed up about five hours a week for other priorities and eliminated the entry errors."
 >
 > **Interviewer:** Who did you work with on this effort?
-> <br>**You (likely Interpersonal):** "I worked with IT to deploy it on the company portal. I developed and led training during the tool rollout, and wrote the handover playbook to guide the next person in my role. I asked a teammate to peer-review the materials to ensure there were no gaps."
+> <br>**You (likely Interpersonal response):** "I worked with a software developer and a system engineer to tie the manual program to a sequence automation system. I developed and led training during the tool's company-wide rollout and wrote the handover playbook to guide the next person in my role. I asked a teammate to peer-review the materials to ensure there were no gaps."
 
 By that third answer, the interviewer may already have decided the Leadership dimension came through in how you initiated, owned, and drove the effort — and moves on to the next topic without ever asking about it directly. Or your answers may simply have piqued their interest enough that they want to know more, purely because it sounds like a job worth doing.
 
