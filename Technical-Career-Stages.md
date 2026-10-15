@@ -39,7 +39,7 @@ For a real example, see [The Blind Spot I Didn't Know I Had](./From-Sliced-Bread
 
 ## Relocations as a Plateau-Breaker
 
-Changing location is one of the more effective ways to break out of a plateau: it resets other people's first impressions of you, grows your network, and tags you as someone with regional/global reach rather than a single-site reputation. There's a fictional character who illustrates the "resetting first impressions" effect particularly well — see [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan).
+Changing location is one of the more effective ways to break out of a plateau: it resets other people's first impressions and expectations of you, grows your network, and tags you as someone with regional/global reach rather than a single-site reputation. There's a fictional character who illustrates the "resetting first impressions" effect particularly well — see [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan). My own move to Antwerp is the real-life version: see [Landing in Antwerp Without an Answer](./From-Sliced-Bread-to-Patent#landing-in-antwerp-without-an-answer).
 
 ## Central Engineering vs. Manufacturing Assignments
 
