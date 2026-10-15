@@ -10,7 +10,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 |---|---|---|---|
 | **1. Apprentice** | ~2 yrs | Learning the Business | Training in tools, skills, work processes, and job-specific theory. Tasks within a project, under the direction of a Stage 2-3 colleague. |
 | **2. Colleague** | ~8 yrs | Implementing | Competent at standard application and troubleshooting in your own discipline. Leading and contributing to standard, predefined-scope projects. Onboarding and training Stage 1. |
-| **3. Expert** | ~10 | Leadership / Mentoring | Defining projects and initiatives (scope, benefit, cost, time). Advanced application and troubleshooting. Leading new-technology pilots and commercialization. Mentoring Stage 1-2 through coaching, 1-on-1s, and shadowing/delegating. Owning Individual Development Plans of others. |
+| **3. Expert** | ~10 yrs | Leadership / Mentoring | Defining projects and initiatives (scope, benefit, cost, time). Advanced application and troubleshooting. Leading new-technology pilots and commercialization. Mentoring Stage 1-2 through coaching, 1-on-1s, and shadowing/delegating. Owning Individual Development Plans of others. |
 | **4. Sponsor** | Remainder of career (often blended with Stage 3) | Strategic Vision, Regional/Global Influence | Developing and promoting the 1- and 5-year strategic plan. Driving emerging innovations to commercialization. Promoting regional/global development programs and discipline health. |
 
 Stages describe scope and influence, not job titles. My own title read "Real Time Optimization Engineer" for most of two decades while the scope underneath it grew from a modeling and support apprentice (Stage 1) to Global Network Action Team Lead (Stage 3); see [Career Timeline](./Career-Timeline). 
@@ -50,7 +50,7 @@ Both environments develop you, but along different lines:
 | Selling technology | Buying technology |
 | More business travel (life-balance trade-off) | Less business travel (life-balance trade-off) |
 | Mid-level expert gets regional/global line of sight, can leverage knowledge across multiple sites earlier in career | Mid-level expert can be a big fish in a small pond, leading local site initiatives earlier in career |
-| — | Closer to the plant, closer to operations reality |
+| Operations reality arrives filtered through remote-support calls | Operations reality is staring you in the face |
 
 The four development dimensions behind these comparisons — **L**eadership, **B**usiness, **I**nterpersonal, **T**echnical — are the same four used to plan development goals; see [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) for how to actually plan around them.
 
