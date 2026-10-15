@@ -13,6 +13,8 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 | **3. Expert** | 10+ yrs | Leadership / Mentoring | Defining projects and initiatives (scope, benefit, cost, time). Advanced application and troubleshooting. Leading new-technology pilots and commercialization. Mentoring Stage 1-2 through coaching, 1-on-1s, and shadowing/delegating. Owning Individual Development Plans of others. |
 | **4. Sponsor** | — | Strategic Vision, Regional/Global Influence | Developing and promoting the 1- and 5-year strategic plan. Driving emerging innovations to commercialization. Promoting regional/global development programs and discipline health. |
 
+Stages describe scope and influence, not job titles. My own title read "Real Time Optimization Engineer" for most of two decades while the scope underneath it grew from a modeling and support apprentice (Stage 1) to Global Network Action Team Lead (Stage 3); see [Career Timeline](./Career-Timeline). 
+
 The jump from Colleague to Expert is where the role's responsibilities with a significant non-technical component start to dominate — and where a lot of very technically strong engineers get stuck without realizing it (see below).
 
 ## Being a Successful Expert Isn't All About the Technical Skill
