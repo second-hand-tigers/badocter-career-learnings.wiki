@@ -69,9 +69,9 @@ It's also worth being explicit about something the four-stage table doesn't say 
 See [Who is Dr. Docter?](./Who-is-Dr-Docter) for background on the expertise this work draws on, and [Career Timeline](./Career-Timeline) for the full year-by-year path that led here.
 
 ---
-_Source: ["Engineering Career Development and Fostering a Mentoring Culture"](https://vimeo.com/529727455) (video), keynote address, American Institute of Chemical Engineers (AIChE) Southwest Student Regional Conference, 2021_
+_Four-stage model source: ["Engineering Career Development and Fostering a Mentoring Culture"](https://vimeo.com/529727455) (video), keynote address, American Institute of Chemical Engineers (AIChE) Southwest Student Regional Conference, 2021_
 
-_Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) · [Career Timeline](./Career-Timeline) · [Teammates or Competitors?](./Teammates-or-Competitors)_
+_Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) · [Career Timeline](./Career-Timeline) · [Teammates or Competitors?](./Teammates-or-Competitors) · [Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-IDIC)_
 
 ---
 
