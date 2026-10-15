@@ -75,7 +75,7 @@ See [Who is Dr. Docter?](./Who-is-Dr-Docter) for background on the expertise thi
 ---
 _Four-stage model source: ["Engineering Career Development and Fostering a Mentoring Culture"](https://vimeo.com/529727455) (video), keynote address, American Institute of Chemical Engineers (AIChE) Southwest Student Regional Conference, 2021_
 
-_Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) · [Career Timeline](./Career-Timeline) · [Teammates or Competitors?](./Teammates-or-Competitors) · [Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-IDIC) · [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent)_
+_Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) · [Career Timeline](./Career-Timeline) · [Teammates or Competitors?](./Teammates-or-Competitors) · [Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-IDIC) · [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) · [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) · [The Failed Expert](./The-Failed-Expert) · [Getting Graded on Group Projects is Fair](./Getting-Graded-on-Group-Projects-is-Fair)_
 
 ---
 
