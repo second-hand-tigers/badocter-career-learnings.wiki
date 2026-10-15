@@ -29,7 +29,7 @@ Reaching Stage 3 on technical merit alone is not the same as succeeding at Stage
 
 - There's a well-known fictional illustration of exactly this failure mode — see [The Failed Expert](./The-Failed-Expert) for the full breakdown.
 - Since technical skill alone won't carry you through Stage 3, group work in school is worth taking seriously long before you get there — see [Getting Graded on Group Projects is Fair](./Getting-Graded-on-Group-Projects-is-Fair).
-- For a real-life version of this, see [Teammates or Competitors?](./Teammates-or-Competitors). It's my own story of being a technically strong lone wolf and the decade of feedback it took to correct.
+- For a real-life version of this, see [Teammates or Competitors?](./Teammates-or-Competitors#winning-in-a-ranked-environment). It's my own story of being a technically strong lone wolf and the decade of feedback it took to correct.
 
 ## Blind Spots and Plateaus
 
