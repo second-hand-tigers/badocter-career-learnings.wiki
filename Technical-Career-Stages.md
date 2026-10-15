@@ -35,6 +35,8 @@ You will plateau in every assignment eventually — you'll have learned what tha
 
 "What you see is all there is" (WYSIATI, Daniel Kahneman's term from *Thinking, Fast and Slow*) is the trap waiting at that point. A plateau should trigger a change in course, but plateaus and the need for a course change are often invisible to the person actually on the plateau. This is why external input — a mentor, a supervisor, an honest peer — matters more as you advance, not less.
 
+For a real example, see [The Blind Spot I Didn't Know I Had](./From-Sliced-Bread-to-Patent#the-blind-spot-i-didnt-know-i-had).
+
 ## Relocations as a Plateau-Breaker
 
 Changing location is one of the more effective ways to break out of a plateau: it resets other people's first impressions of you, grows your network, and tags you as someone with regional/global reach rather than a single-site reputation. There's a fictional character who illustrates the "resetting first impressions" effect particularly well — see [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan).
@@ -71,7 +73,7 @@ See [Who is Dr. Docter?](./Who-is-Dr-Docter) for background on the expertise thi
 ---
 _Four-stage model source: ["Engineering Career Development and Fostering a Mentoring Culture"](https://vimeo.com/529727455) (video), keynote address, American Institute of Chemical Engineers (AIChE) Southwest Student Regional Conference, 2021_
 
-_Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) · [Career Timeline](./Career-Timeline) · [Teammates or Competitors?](./Teammates-or-Competitors) · [Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-IDIC)_
+_Related: [The Renaissance Engineer](./The-Renaissance-Engineer) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Pop Culture Career Lessons](./Pop-Culture-Career-Lessons) · [Career Timeline](./Career-Timeline) · [Teammates or Competitors?](./Teammates-or-Competitors) · [Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-IDIC) · [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent)_
 
 ---
 
