@@ -6,14 +6,16 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 ## The Four-Stage Model
 
-| Stage | Typical Tenure | Focus | Work Scope |
+| Stage | Typical Time in Stage | Focus | Work Scope |
 |---|---|---|---|
-| **1. Apprentice** | 1-2 yrs | Learning the Business | Training in tools, skills, work processes, and job-specific theory. Tasks within a project, under the direction of a Stage 2-3 colleague. |
-| **2. Colleague** | 5-10+ yrs | Implementing | Competent at standard application and troubleshooting in your own discipline. Leading and contributing to standard, predefined-scope projects. Onboarding and training Stage 1. |
-| **3. Expert** | 10+ yrs | Leadership / Mentoring | Defining projects and initiatives (scope, benefit, cost, time). Advanced application and troubleshooting. Leading new-technology pilots and commercialization. Mentoring Stage 1-2 through coaching, 1-on-1s, and shadowing/delegating. Owning Individual Development Plans of others. |
-| **4. Sponsor** | — | Strategic Vision, Regional/Global Influence | Developing and promoting the 1- and 5-year strategic plan. Driving emerging innovations to commercialization. Promoting regional/global development programs and discipline health. |
+| **1. Apprentice** | 2 yrs | Learning the Business | Training in tools, skills, work processes, and job-specific theory. Tasks within a project, under the direction of a Stage 2-3 colleague. |
+| **2. Colleague** | 8 yrs | Implementing | Competent at standard application and troubleshooting in your own discipline. Leading and contributing to standard, predefined-scope projects. Onboarding and training Stage 1. |
+| **3. Expert** | 10 | Leadership / Mentoring | Defining projects and initiatives (scope, benefit, cost, time). Advanced application and troubleshooting. Leading new-technology pilots and commercialization. Mentoring Stage 1-2 through coaching, 1-on-1s, and shadowing/delegating. Owning Individual Development Plans of others. |
+| **4. Sponsor** | Until retirement | Strategic Vision, Regional/Global Influence | Developing and promoting the 1- and 5-year strategic plan. Driving emerging innovations to commercialization. Promoting regional/global development programs and discipline health. |
 
 Stages describe scope and influence, not job titles. My own title read "Real Time Optimization Engineer" for most of two decades while the scope underneath it grew from a modeling and support apprentice (Stage 1) to Global Network Action Team Lead (Stage 3); see [Career Timeline](./Career-Timeline). 
+
+Most senior technical staff will have final roles that are a mix of Stage 3 and Stage 4, particularly if they are involved in the day-to-day in any way, including any hands-on work and mentoring. To become fully Stage 4 requires letting go of the day-to-day, and there are technical leadership roles where that is the case, however they resemble management path roles more than technical path roles. For me, having some hands-on as a part of my role was a career satisfaction requirement. Many other senior practitioners were highly energized to take on such roles — the decision is not a one-size-fits-all, and one that requires self-examination and open discussions with your supervisor and mentors. At the end of my career, I'd say I was a Stage 3.5 overall: ~25% of my role was hands-on, but that 25% was Stage 3 level work items that all had clear ties to supporting Stage 4 objectives. I had contemporaries who were pure stage 4 but were 0% hands on.
 
 The jump from Colleague to Expert is where the role's responsibilities with a significant non-technical component start to dominate — and where a lot of very technically strong engineers get stuck without realizing it (see below).
 
