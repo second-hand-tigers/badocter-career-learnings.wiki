@@ -25,7 +25,9 @@ Reaching Stage 3 on technical merit alone is not the same as succeeding at Stage
 
 ## Blind Spots and Plateaus
 
-"What you see is all there is" is a real risk once you've reached a comfortable level of competence. You will plateau in every assignment eventually — you'll have learned what that assignment requires and practiced it enough that it becomes routine. That does *not* mean you've learned what's required for any assignment. A plateau should trigger a change in course, but plateaus and the need for a course change are often invisible to the person actually on the plateau. This is why external input — a mentor, a supervisor, an honest peer — matters more as you advance, not less.
+You will plateau in every assignment eventually — you'll have learned what that assignment requires and practiced it enough that it becomes routine. You may even start thinking of yourself as the expert; however, reaching full competence in one assignment does *not* mean you've learned what's required for any assignment.
+
+"What you see is all there is" (WYSIATI, Daniel Kahneman's term from *Thinking, Fast and Slow*) is the trap waiting at that point. A plateau should trigger a change in course, but plateaus and the need for a course change are often invisible to the person actually on the plateau. This is why external input — a mentor, a supervisor, an honest peer — matters more as you advance, not less.
 
 ## Relocations as a Plateau-Breaker
 
