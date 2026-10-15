@@ -28,7 +28,7 @@ The jump from Colleague to Expert is where the role's responsibilities with a si
 Reaching Stage 3 on technical merit alone is not the same as succeeding at Stage 3. It's possible to be highly experienced and technically proficient while still failing at the actual job of an Expert: not caring about the team, not owning mentoring or succession planning — or actively blocking it — not advocating for the technology, and blaming others for not understanding the work. Every senior engineer has a responsibility to be ethical, develop the next generation, and be an ambassador for the technology, not just a repository of it.
 
 - There's a well-known fictional illustration of exactly this failure mode — see [The Failed Expert](./The-Failed-Expert) for the full breakdown.
-- For a real-life version of this, see [Teammates or Competitors?](./Teammates-or-Competitors#winning-in-a-ranked-environment). It's my own story of being a technically strong lone wolf and the decade of feedback it took to correct.
+- For a real-life version of this, see [Teammates or Competitors?](./Teammates-or-Competitors#winning-in-a-ranked-environment), where a feedback system that weighted behavior more heavily at each promotion finally made the lesson stick for this technically strong lone wolf.
 - Since technical skill alone won't carry you through Stage 3, group work in school is worth taking seriously long before you get there — see [Getting Graded on Group Projects is Fair](./Getting-Graded-on-Group-Projects-is-Fair).
 
 ## Blind Spots and Plateaus
