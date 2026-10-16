@@ -14,13 +14,14 @@ The systems failure that follows — fences down, animals loose, people in dange
 
 Every one of Nedry's failures maps directly to non-technical organizational expectations of experts (see [Technical Career Stages](./Technical-Career-Stages#being-a-successful-expert-isnt-all-about-the-technical-skill)): 
 
-- acting ethically — Fail 
-- caring about the team — Fail
-- mentoring — Fail
-- succession planning — Fail
-- communicating priorities, challenges, and wins effectively — Fail
-- ambassador/advocate of technology — Fail
-- business financials — Fail
+- acting ethically — Fail (Leadership)
+- owning and addressing his own mistakes — Fail (Leadership)
+- caring about the team — Fail (Interpersonal)
+- mentoring — Fail (Leadership, Interpersonal)
+- succession planning — Fail (Business, Leadership)
+- communicating priorities, challenges, and wins effectively — Fail (Interpersonal)
+- ambassador/advocate of technology — Fail (Business, Interpersonal)
+- business financials — Fail (Business)
 
 Not only is he failing on these expectations, but he is also placing traps in the system to lock out and taunt the team (e.g., "you didn't say the magic word").  None of those fails have any relation to his technical performance as an elite individual contributor — on that dimension alone he is outstanding: 100% A+ assuming he is as good as he asserts (Hammond complains that the system is buggy). Giving benefit of the doubt to Nedry that he really is that good, in a Stage 3 performance review that roughly equally weights Leadership, Business, Interpersonal, and Technical, Nedry's scores in the four dimensions are 0/0/0/100: Overall 25% F. 
 
