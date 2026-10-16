@@ -6,9 +6,9 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 Dennis Nedry is Jurassic Park's chief systems engineer — he developed the park's entire control system, from dinosaur containment to security to the phone system, and he understands the whole system better than anyone else because nobody else was ever brought in to learn it alongside him. By any purely technical measure, he's genuinely good at his job.
 
-He's also a clear illustration of what happens when technical skill isn't paired with anything else. Rather than raising his frustration about pay and staffing as a legitimate business problem, he takes a bribe from a rival company to steal embryos, and sabotages the park's security and power systems to cover his escape.
+He's also a clear illustration of what happens when technical skill isn't paired with anything else. Nedry airs his frustration about pay and workload, but as a personal grievance in a public argument with Hammond rather than as a business case, and gets nowhere. Instead of escalating it properly, he takes a bribe from a rival company to steal embryos, and sabotages the park’s security and power systems to cover his escape.
 
-The systems failure that follows — fences down, animals loose, people in danger — traces directly back to the only person who fully understood how any of it worked, using that position for personal gain instead of institutional benefit.
+The park systems collapse that follows — fences down, animals loose, people in danger, and no way to call for help — traces directly back to the only person who fully understood how any of it worked, using that position for personal gain instead of institutional benefit.
 
 ### Full Analysis of Nedry's Performance
 
@@ -43,7 +43,7 @@ Effective managers will provide clarity on the grading criteria and work with th
 
 ---
 
-_Related: [Technical Career Stages](./Technical-Career-Stages) · [Stress Management & Resilience](./Stress-Management-and-Resilience) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan)_
+_Related: [Technical Career Stages](./Technical-Career-Stages) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Teammates or Competitors?](./Teammates-or-Competitors) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan) · [Stress Management & Resilience](./Stress-Management-and-Resilience) · [The Needs of the Many](./The-Needs-of-the-Many)_
 
 ---
 
