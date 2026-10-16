@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # The Failed Expert
 
-**Many engineers and scientists start their careers believing that developing more technical skills is the only development that matters for their career. I thought that way and missed out on job offers because of it. The ones who succeed realize that the non-technical skills need just as much attention, and a true expert must become a master of both. Jurassic Park’s Dennis Nedry is the cautionary tale: an A+ in technical skill, and a 25% F overall.**
+**Many engineers and scientists start their careers believing that developing more technical skills is the only development that matters for their career. I thought that way and missed out on job offers because of it. The ones who succeed realize that the non-technical skills need just as much attention, and a true expert must become a master of both. Jurassic Park's Dennis Nedry is the cautionary tale: an A+ in technical skill, and a 25% F overall.**
 
 ### Jurassic Park, film, 1993
 
