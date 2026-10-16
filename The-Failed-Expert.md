@@ -14,7 +14,7 @@ The systems failure that follows — fences down, animals loose, people in dange
 
 Every one of Nedry's failures maps directly to non-technical organizational expectations of experts (see [Technical Career Stages](./Technical-Career-Stages#being-a-successful-expert-isnt-all-about-the-technical-skill)): 
 
-- acting ethically — Fail _(Leadership)_
+- acting ethically — Fail _(Leadership — Failing on ethics is likely to result in immediate termination)_
 - owning and addressing his own mistakes — Fail _(Leadership)_
 - caring about the team — Fail _(Interpersonal)_
 - mentoring — Fail _(Leadership, Interpersonal)_
@@ -23,7 +23,7 @@ Every one of Nedry's failures maps directly to non-technical organizational expe
 - ambassador/advocate of technology — Fail _(Business, Interpersonal)_
 - business financials — Fail _(Business)_
 
-Not only is he failing on these expectations, but he is also placing traps in the system to lock out and taunt the team (e.g., "you didn't say the magic word").  None of those fails has any relation to his technical performance as an elite individual contributor — on that dimension alone he is outstanding: 100% A+ assuming he is as good as he asserts (Hammond complains that the system is buggy). Giving benefit of the doubt to Nedry that he really is that good, in a Stage 3 performance review that roughly equally weights Leadership, Business, Interpersonal, and Technical, Nedry's scores in the four dimensions are 0/0/0/100: Overall 25% F. 
+Not only is he failing on these expectations, but he is also placing traps in the system to lock out and taunt the team (e.g., "you didn't say the magic word").  None of those fails has any relation to his technical performance as an elite individual contributor — on that dimension alone he is outstanding — say 100% A+, giving him the benefit of the doubt despite Hammond’s complaints that the system is buggy. In a Stage 3 performance review that roughly equally weights Leadership, Business, Interpersonal, and Technical, Nedry’s scores in the four dimensions are 0/0/0/100: Overall 25% F. 
 
 A full performance review is beyond the scope of the script. Nedry clearly states he is unappreciated and the exchange between him and Hammond in the control room ([YouTube](https://www.youtube.com/watch?v=vAGpt21cb88)) doesn't reflect well on either one of them. In the exchange, Nedry cites his technical accomplishments and clearly thinks he is an A+. Hammond cites Nedry's business and leadership failings (i.e., he underbid the job and is not taking ownership to fix his screwup) and clearly thinks Nedry is an F. They are both using different internal scorecards that are hitting different performance dimensions that only make up a part of the whole. Both are completely failing at the interpersonal dimension — no sign of critical listening on either side and failure to recognize this is a discussion that should have been in private. 
 
