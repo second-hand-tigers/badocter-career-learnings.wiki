@@ -12,7 +12,7 @@ The systems failure that follows — fences down, animals loose, people in dange
 
 ### Full Analysis of Nedry's Performance
 
-Every one of Nedry's failures maps directly to non-technical organizational expectations of experts [Technical Career Stages](./Technical-Career-Stages#being-a-successful-expert-isnt-all-about-the-technical-skill): 
+Every one of Nedry's failures maps directly to non-technical organizational expectations of experts (see [Technical Career Stages](./Technical-Career-Stages#being-a-successful-expert-isnt-all-about-the-technical-skill)): 
 
 - caring about the team — Fail
 - mentoring — Fail
