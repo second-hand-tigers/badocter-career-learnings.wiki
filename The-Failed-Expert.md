@@ -23,20 +23,15 @@ Every one of Nedry's failures maps directly to non-technical organizational expe
 
 Not only is he failing on these expectations, but he is also placing traps in the system to lockout and taunt the team (e.g., "you didn't say the magic word").  None of those fails have any relation to his technical performance as an elite individual contributor — on that dimension alone he is outstanding: 100% A+. However, in a Career Stage 3 performance review that roughly equally weights Leadership, Business, Interpersonal, and Technical, Nedry's scores in the four dimensions are 0/0/0/100: Overall 25% F. 
 
-A full performance review is beyond the scope of the script. Nedry clearly states he is unappreciated and the exchange between him in Hammond in the control room ([Youtube](https://www.youtube.com/watch?v=vAGpt21cb88)) doesn't reflect well on either one of them, but the statements imply Nedry thinks he is an A+ as he cites his technical accomplishments while Hammond's comments imply he is an F citing his business and leadership failings (i.e., he low bid the job and is not taking ownership of his screwup).
-
-The message any manager is going to give is that overall performance is poor, and an effective manager will provide clarity on what the scoring criteria and align the development plan to turn the situation around. However, it is the responsibility of the employee to accept the feedback and drive toward the what the development plan objectives — if you haven't accepted the feedback, it is unlikely that you can make progres.   
-
-
-
-
-
-
-worse, actively adding barriers to it by placing traps in the system — not advocating for the technology, and blaming everyone else for not appreciating what he does. None of that requires being a bad engineer. Nedry is, by every technical measure in the film, a genuinely skilled one. That's the actual warning: technical skill and being a good Expert in the holistic sense are not the same test, and passing the first one tells you nothing about whether you'd pass the second.
+A full performance review is beyond the scope of the script. Nedry clearly states he is unappreciated and the exchange between him in Hammond in the control room ([Youtube](https://www.youtube.com/watch?v=vAGpt21cb88)) doesn't reflect well on either one of them. In the exchange, Nedry cites his technical accomplishments and clearly thinks he is an A+. Hammond cites Nedry's business and leadership failings (i.e., he low bid the job and is not taking ownership to fix his screwup) and clearly thinks Nedry is an F. They are both using different internal scorecards that are hitting different performance dimensions that only make up a part of the whole. Both are completely failing at interpersonal dimension — no sign of critical listening on either side and failure to recognize this is a discussion that should have been in private. 
 
 ### How it relates to my approach to life and career
 
 I've watched a milder, non-criminal version of this pattern play out more than once in real careers: someone becomes the only person who can run a critical system, gets comfortable being indispensable, and never quite gets around to documenting the system or training a backup — sometimes because they're genuinely too busy, sometimes because being irreplaceable feels safer than it should. [Stress Management & Resilience](./Stress-Management-and-Resilience#downtime) already makes the point from the other direction: if nobody can cover your role while you're on vacation, that's a succession-plan vulnerability, not a compliment. Nedry is what that vulnerability looks like when someone actually decides to exploit it, rather than just neglects to fix it. The everyday version doesn't involve theft or sabotage — it just involves a team that quietly can't function the day the one person who understood the system leaves, retires, or moves on, which is exactly the outcome mentoring and [succession planning](./Dread-Pirate-Roberts-Succession-Plan) exist to prevent (see [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)).
+
+The message any manager is going to give for 0/0/0/100 on the four dimensions at any Career Stage is that overall performance is poor, and there are plenty of Stage 1 and Stage 2 engineers who have crashed and burned on performance reviews because they ignored their performance in the non-technical dimensions, so it is not just a Stage 3 problem. I failed on non-technical performance as a co-op and missed out on a job offer because of it. 
+
+The effective manager will provide clarity on the grading criteria and work with the employee to align on the development plan to turn the situation around. The message and plan must make it stick that Technical performance is not the issue and further Technical development alone will not improve the overall score. Once the plan is aligned on, it is the responsibility of the employee to accept the feedback and drive toward the development plan objectives — if you haven't accepted the feedback, it is unlikely that you can make progress.   
 
 ---
 
