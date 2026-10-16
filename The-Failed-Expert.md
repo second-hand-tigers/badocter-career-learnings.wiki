@@ -6,7 +6,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 Dennis Nedry is Jurassic Park's chief systems engineer — he single-handedly wrote the park's entire control software, from dinosaur containment to security to the phone system, and he understands the whole system better than anyone else because nobody else was ever brought in to learn it alongside him. By any purely technical measure, he's genuinely good at his job.
 
-He's also the film's clearest illustration of what happens when technical skill isn't paired with anything else. Rather than raising his frustration about pay and staffing as a legitimate business problem, he takes a bribe from a rival company to steal embryos, and sabotages the park's own security and power systems to cover his escape.
+He's also a clear illustration of what happens when technical skill isn't paired with anything else. Rather than raising his frustration about pay and staffing as a legitimate business problem, he takes a bribe from a rival company to steal embryos, and sabotages the park's own security and power systems to cover his escape.
 
 The systems failure that follows — fences down, animals loose, people in danger — traces directly back to the only person who fully understood how any of it worked, using that position for personal gain instead of institutional benefit.
 
