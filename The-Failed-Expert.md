@@ -10,7 +10,7 @@ He's also a clear illustration of what happens when technical skill isn't paired
 
 The park systems collapse that follows — fences down, animals loose, people in danger, and no way to call for help — traces directly back to the only person who fully understood how any of it worked, using that position for personal gain instead of institutional benefit.
 
-### Full Analysis of Nedry's Performance
+### Grading Nedry on All Four Dimensions
 
 Every one of Nedry's failures maps directly to non-technical organizational expectations of experts (see [Technical Career Stages](./Technical-Career-Stages#being-a-successful-expert-isnt-all-about-the-technical-skill)): 
 
