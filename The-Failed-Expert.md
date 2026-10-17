@@ -6,11 +6,11 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 ### Jurassic Park, film, 1993
 
-Dennis Nedry is Jurassic Park's chief systems engineer — he developed the park's entire control system, from dinosaur containment to security to the phone system, and he understands the whole system better than anyone else because nobody else was ever brought in to learn it alongside him. By any purely technical measure, he's genuinely good at his job.
+Dennis Nedry is Jurassic Park's chief system engineer — he developed the park's entire control system, from dinosaur containment to security to the phone system, and he understands the whole system better than anyone else because nobody else was ever brought in to learn it alongside him. By any purely technical measure, he's genuinely good at his job.
 
 He's also a clear illustration of what happens when technical skill isn't paired with anything else. Nedry airs his frustration about pay and workload, but as a personal grievance in a public argument with Hammond rather than as a business case, and gets nowhere. Instead of escalating it properly, he takes a bribe from a rival company to steal embryos, and sabotages the park's security and power systems to cover his escape.
 
-The park systems collapse that follows — fences down, animals loose, people in danger, and no way to call for help — traces directly back to the only person who fully understood how any of it worked, using that position for personal gain instead of institutional benefit.
+The park system collapse that follows — fences down, animals loose, people in danger, and no way to call for help — traces directly back to the only person who fully understood how any of it worked, using that position for personal gain instead of institutional benefit.
 
 ### Grading Nedry on All Four Dimensions
 
