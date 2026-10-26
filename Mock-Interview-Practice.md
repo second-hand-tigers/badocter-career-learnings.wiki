@@ -22,6 +22,8 @@ You need two things: a resume (yours, your partner's, doesn't matter whose) and 
 - **Then move on.** Either pick the next resume entry and keep going, or swap roles entirely and let your partner grill you on one of your own entries the same way — probing questions until all four boxes are checked and recorded.
 - **With three or four people, run it as a round table.** Whoever isn't actively playing Interviewer or Interviewee for that round observes instead, and shares what they noticed at the end of the round — a second and third set of eyes catches things the two people mid-exercise are too busy to see.
 
+[Printable Mock Interview Scorecard PDF](https://github.com/second-hand-tigers/badocter-career-learnings/blob/main/slides/job-hunt-workshop/Mock-Interview-Scorecard.pdf). The full workshop deck is on [The Job Hunt](https://github.com/second-hand-tigers/badocter-career-learnings/wiki/Job-Hunt#workshop-materials).
+
 ## Asking, Listening, and Writing at the Same Time Is the Actual Skill
 
 The first time you try this as the Interviewer, you'll probably find that asking a good question, actually listening to the answer, and writing down what was said — all without an uncomfortably long, awkward pause — is genuinely hard to do at once. That's normal, and it's exactly the skill the exercise is built to develop. It gets easier with practice, the same way any other skill does.
