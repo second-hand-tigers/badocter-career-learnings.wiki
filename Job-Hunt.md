@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # The Job Hunt
 
-[Building Your Network](./Building-Your-Network) covers building the network that gets you an interview in the first place. Once that's happened, the job hunt splits into a few distinct skills — what belongs on your resume, and how the interview itself actually works. This page is the landing point for that material; each piece gets its own page rather than one long one, since they're genuinely different skills exercised at different moments.
+Getting a job offer is rarely won in the interview room alone — by the time you sit down across from a hiring team, they’ve usually already read your resume, looked you up on LinkedIn, and maybe heard your name from someone in their own network. This hub follows that same sequence: building the relationships now that get your foot in some doors; working the rest of the doors with a resume and LinkedIn profile that signal all four Leadership, Business, Interpersonal, and Technical (LBIT) dimensions; and then preparing for — and actually rehearsing — the interview itself. Each piece gets its own page rather than one long one, since they’re genuinely different skills exercised at different moments, but they’re built around the same LBIT framework, so what you write on your resume sets up what you’ll be probed on in the room.
 
 | Page | Description |
 |---|---|
