@@ -13,6 +13,12 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 | [Interview Prep](./Interview-Prep) | What your interviewer is actually doing with a script, and how to answer across LBIT live in the room |
 | [Mock Interview Practice](./Mock-Interview-Practice) | A game to actually rehearse LBIT probing with a partner before it counts |
 
+## Workshop Materials
+| File | Description |
+|---|---|
+| [Job-Hunt-Workshop.pdf](https://github.com/user-attachments/files/33963457/Job-Hunt-Workshop.pdf)<br>[Job-Hunt-Workshop.pptx](https://github.com/user-attachments/files/33963556/Job-Hunt-Workshop.pptx) | One-hour senior-class workshop:<br>LBIT from development planning through resume, LinkedIn, and interview, ending in a mock interview |
+| [Mock-Interview-Scorecard.pdf](https://github.com/user-attachments/files/33963534/Mock-Interview-Scorecard.pdf)<br>[Mock-Interview-Scorecard.docx](https://github.com/user-attachments/files/33963536/Mock-Interview-Scorecard.docx) | One-page interviewer job aid and notes sheet for the Mock Interview Practice game |
+
 Offer negotiation isn't covered here on purpose. It's mostly an experienced-hire skill — most corporations aren't negotiating with a campus recruit, competing-offer situations aside — and it's not something I've personally had to do, so it's outside what this wiki can speak to firsthand. If a future Second-Hand Tigers contributor has that experience, this is exactly the kind of gap their own repo could fill.
 
 ---
