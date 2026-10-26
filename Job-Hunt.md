@@ -17,8 +17,8 @@ Getting a job offer is rarely won in the interview room alone — by the time yo
 
 | File | Description |
 |---|---|
-| Job-Hunt-Workshop: [PDF](https://github.com/user-attachments/files/33964378/Job-Hunt-Workshop.pdf), [PowerPoint](https://github.com/user-attachments/files/33964377/Job-Hunt-Workshop.pptx)| One-hour senior-class workshop:<br>LBIT from development planning through resume, LinkedIn, and interview, ending in a mock interview |
-| Mock-Interview-Scorecard: [PDF](https://github.com/user-attachments/files/33964471/Mock-Interview-Scorecard.pdf), [Word](https://github.com/user-attachments/files/33964470/Mock-Interview-Scorecard.docx)| One-page interviewer job aid and notes sheet for the Mock Interview Practice game |
+| Job-Hunt-Workshop: [PDF](https://github.com/second-hand-tigers/badocter-career-learnings/blob/main/slides/job-hunt-workshop/Job-Hunt-Workshop.pdf?raw=true), [PowerPoint](https://github.com/second-hand-tigers/badocter-career-learnings/blob/main/slides/job-hunt-workshop/Job-Hunt-Workshop.pptx?raw=true)| One-hour senior-class workshop:<br>LBIT from development planning through resume, LinkedIn, and interview, ending in a mock interview |
+| Mock-Interview-Scorecard: [PDF](https://github.com/second-hand-tigers/badocter-career-learnings/blob/main/slides/job-hunt-workshop/Mock-Interview-Scorecard.pdf?raw=true), [Word](https://github.com/second-hand-tigers/badocter-career-learnings/blob/main/slides/job-hunt-workshop/Mock-Interview-Scorecard.docx?raw=true)| One-page interviewer job aid and notes sheet for the Mock Interview Practice game |
 
 Offer negotiation isn't covered here on purpose. It's mostly an experienced-hire skill — most corporations aren't negotiating with a campus recruit, competing-offer situations aside — and it's not something I've personally had to do, so it's outside what this wiki can speak to firsthand. If a future Second-Hand Tigers contributor has that experience, this is exactly the kind of gap their own repo could fill.
 
