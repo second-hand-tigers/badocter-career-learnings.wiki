@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # The Job Hunt
 
-Getting a job offer is rarely won in the interview room alone — by the time you sit down across from a hiring team, they’ve usually already read your resume, looked you up on LinkedIn, and maybe heard your name from someone in their own network. This hub follows that same sequence: building the relationships now that get your foot in some doors; working the rest of the doors with a resume and LinkedIn profile that signal all four Leadership, Business, Interpersonal, and Technical (LBIT) dimensions; and then preparing for — and actually rehearsing — the interview itself. Each piece gets its own page rather than one long one, since they’re genuinely different skills exercised at different moments, but they’re built around the same LBIT framework, so what you write on your resume sets up what you’ll be probed on in the room.
+Getting a job offer is rarely won in the interview room alone — by the time you sit down across from a hiring team, they've usually already read your resume, looked you up on LinkedIn, and maybe heard your name from someone in their own network. This hub follows that same sequence: building the relationships now that get your foot in some doors; working the rest of the doors with a resume and LinkedIn profile that signal all four Leadership, Business, Interpersonal, and Technical (LBIT) dimensions; and then preparing for — and actually rehearsing — the interview itself. Each piece gets its own page rather than one long one, since they’re genuinely different skills exercised at different moments, but they're built around the same LBIT framework, so what you write on your resume sets up what you’ll be probed on in the room.
 
 | Page | Description |
 |---|---|
@@ -14,10 +14,11 @@ Getting a job offer is rarely won in the interview room alone — by the time yo
 | [Mock Interview Practice](./Mock-Interview-Practice) | A game to actually rehearse LBIT probing with a partner before it counts |
 
 ## Workshop Materials
+
 | File | Description |
 |---|---|
-| [Job-Hunt-Workshop.pdf](https://github.com/user-attachments/files/33963457/Job-Hunt-Workshop.pdf)<br><br>[Job-Hunt-Workshop.pptx](https://github.com/user-attachments/files/33963556/Job-Hunt-Workshop.pptx) | One-hour senior-class workshop:<br>LBIT from development planning through resume, LinkedIn, and interview, ending in a mock interview |
-| [Mock-Interview-Scorecard.pdf](https://github.com/user-attachments/files/33963534/Mock-Interview-Scorecard.pdf)<br><br>[Mock-Interview-Scorecard.docx](https://github.com/user-attachments/files/33963536/Mock-Interview-Scorecard.docx) | One-page interviewer job aid and notes sheet for the Mock Interview Practice game |
+| Job-Hunt-Workshop: [PDF](https://github.com/user-attachments/files/33963457/Job-Hunt-Workshop.pdf), [PowerPoint](https://github.com/user-attachments/files/33963556/Job-Hunt-Workshop.pptx) | One-hour senior-class workshop:<br>LBIT from development planning through resume, LinkedIn, and interview, ending in a mock interview |
+| Mock-Interview-Scorecard: [PDF](https://github.com/user-attachments/files/33963534/Mock-Interview-Scorecard.pdf), [Word](https://github.com/user-attachments/files/33963536/Mock-Interview-Scorecard.docx) | One-page interviewer job aid and notes sheet for the Mock Interview Practice game |
 
 Offer negotiation isn't covered here on purpose. It's mostly an experienced-hire skill — most corporations aren't negotiating with a campus recruit, competing-offer situations aside — and it's not something I've personally had to do, so it's outside what this wiki can speak to firsthand. If a future Second-Hand Tigers contributor has that experience, this is exactly the kind of gap their own repo could fill.
 
