@@ -10,7 +10,7 @@ When I was working on my co-op jobs, and even into my first few years at ExxonMo
 
 | Stage | Typical Time in Stage | Focus | Work Scope |
 |---|---|---|---|
-| **1. Apprentice** | ~2 yrs | Learning the Business | Training in tools, skills, work processes, and job-specific theory. Tasks within a project, under the direction of a Stage 2-3 colleague. |
+| **1. Apprentice** | ~2 yrs | Learning the Business | Training in tools, skills, work processes, and job-specific theory. Tasks within a project, under the direction of a Stage 2-3 mentors. |
 | **2. Colleague** | ~8 yrs | Implementing | Competent at standard application and troubleshooting in your own discipline. Leading and contributing to standard, predefined-scope projects. Onboarding and training Stage 1. |
 | **3. Expert** | ~10 yrs | Leadership / Mentoring | Defining projects and initiatives (scope, benefit, cost, time). Advanced application and troubleshooting. Leading new-technology pilots and commercialization. Mentoring Stage 1-2 through coaching, 1-on-1s, and shadowing/delegating. Owning Individual Development Plans of others. |
 | **4. Sponsor** | Remainder of career (often blended with Stage 3) | Strategic Vision, Regional/Global Influence | Developing and promoting the 1- and 5-year strategic plan. Driving emerging innovations to commercialization. Promoting regional/global development programs, discipline health, and initiatives that institutionalize knowledge across geography and generations. |
