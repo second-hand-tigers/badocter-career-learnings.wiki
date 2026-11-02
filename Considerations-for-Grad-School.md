@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Considerations for Grad School
 
-This page is short on purpose — grad school is a big enough decision that it deserves its own research, not a lecture slide's worth of advice standing in for it. What follows are the practical points I actually give students weighing it, plus pointers to the parts of my own story elsewhere on this wiki that prove them out rather than just asserting them.
+**This page is short on purpose — grad school is a big enough decision that it deserves its own research, not a lecture slide's worth of advice standing in for it. What follows are the practical points I actually give students weighing it, plus pointers to the parts of my own story elsewhere on this wiki that prove them out rather than just asserting them.**
 
 ## Commit to a Doctoral Program From the Start
 
