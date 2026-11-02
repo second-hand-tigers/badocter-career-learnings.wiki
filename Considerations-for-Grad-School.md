@@ -24,7 +24,7 @@ Regardless of how narrow your actual research topic is, a graduate program build
 - **Communication and Networking (Interpersonal & Business)** — "publish or perish" and "present or perish" are really just marketing by another name, and grad school forces you to practice it constantly, whether or not anyone calls it that. That marketing isn't just aimed at other academics; in engineering, it's also aimed at the industrial partners funding the research. See [No Idea Sells Itself](./Communication-and-Marketing#no-idea-sells-itself) for why that skill doesn't stop mattering once you have a job.  
 - **Analytical skills (Technical)** — the rigor a doctoral program demands generalizes well past the specific problem you studied.
 
-Grad school is, among other things, a multi-year development plan you’re living through in real time.
+Grad school is, among other things, a multi-year development plan you're living through in real time.
 
 ## It's a Myth That a Doctoral Degree Pigeon-Holes Your Career
 
