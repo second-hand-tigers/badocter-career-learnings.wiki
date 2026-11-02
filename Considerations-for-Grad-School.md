@@ -2,15 +2,13 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Considerations for Grad School
 
-**If you’re considering a doctorate, commit from the start: it’s often easier to fund than a master’s, the people paying for your research may become your first employer, and the degree won’t pigeon-hole your career.**
-
-This page is short on purpose — grad school is a big enough decision that it deserves its own research, not a lecture slide's worth of advice standing in for it. What follows are the practical points I actually give students weighing it, plus pointers to the parts of my own story elsewhere on this wiki that prove them out rather than just asserting them.
+**If you're considering a doctorate, commit from the start: it’s often easier to fund than a master's, the people paying for your research may become your first employer, and the degree won’t pigeon-hole your career.**
 
 ## Commit to a Doctoral Program From the Start
 
-If you're considering a doctorate at all, it's easier to get funded for one from the outset than it is to get a master's funded — and the reason comes down to straightforward return on investment. Funding a graduate student means paying for a tuition waiver plus a teaching or research assistantship stipend. What the funder gets back for that money is research output and published papers.
+If you’re considering a doctorate at all, it’s often easier to get funded for one from the outset than it is to get a master’s funded — and the reason comes down to straightforward return on investment. Funding a graduate student means paying for a tuition waiver plus a teaching or research assistantship stipend. What the funder gets back for that money is research output and published papers.
 
-A master's student's time in the program is weighted much more heavily toward coursework than research — there just isn't much time left over for a thesis and published papers once the class load is accounted for. A doctoral student, by contrast, front-loads most of their coursework into the first year to year and a half, then spends the remaining three to four years full-time on research — getting measurably better at it the longer they're in the role. Year for year, a doctoral student returns far more research and publication output per dollar invested than a master's student does, which is exactly why faculty find doctoral funding more attractive. I saw this play out directly with master's students who did get funded during my own time in grad school: their advisors would practically be begging them to stay on for the Ph.D. by the end of their master's work, because the funding math only really pays off once they commit past the master's.  My advisor at Lehigh, Christos Georgakis, had funding for 10 students, with all but 1 or 2 pursuing the Ph.D. from the start, and he was constantly working to convince those 1-2 to continue on for the Ph.D. See [Building Your Network](./Building-Your-Network#grad-school-funders-are-stakeholders) for the full story.
+A master's student's time in the program is weighted much more heavily toward coursework than research — there just isn't much time left over for a thesis and published papers once the class load is accounted for. A doctoral student, by contrast, front-loads most of their coursework into the first year to year and a half, then spends the remaining three to four years full-time on research — getting measurably better at it the longer they're in the role. Year for year, a doctoral student returns far more research and publication output per dollar invested than a master's student does, which is exactly why faculty find doctoral funding more attractive. I saw this play out directly with master's students who did get funded during my own time in grad school: their advisors would practically be begging them to stay on for the Ph.D. by the end of their master's work, because the funding math only really pays off once they commit past the master's.  My advisor at Lehigh, Christos Georgakis, had funding for 10 students, with all but 1 or 2 pursuing the Ph.D. from the start, and he was constantly working to convince the others to continue on for it. [Building Your Network](./Building-Your-Network#grad-school-funders-are-stakeholders) tells the story of how he earned that funding.
 
 ## Know Who Funds Your Professor's Research
 
@@ -20,13 +18,13 @@ Again, this is the actual [network-building story](./Building-Your-Network#grad-
 
 ## Recognize the Universal Skills Graduate Work Develops
 
-Regardless of how narrow your actual research topic is, a graduate program builds skills that transfer far beyond it:
+Regardless of how narrow your actual research topic is, a graduate program builds skills that transfer far beyond it, each tied to the [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework used throughout this wiki:
 
 - **Innovation (Leadership & Technical)** — you're generating genuinely new work, not just executing a known method.
-- **Communication skills and Networking (Interpersonal & Business) ** — "publish or perish" and "present or perish" are really just marketing by another name, and grad school forces you to practice it constantly, whether or not anyone calls it that. And that marketing is not just toward other acedemics, in engineering that marketing is directed to industrial partners funding the research. See [No Idea Sells Itself](./Communication-and-Marketing#no-idea-sells-itself) for why that skill doesn't stop mattering once you have a job.  
+- **Communication and Networking (Interpersonal & Business)** — "publish or perish" and "present or perish" are really just marketing by another name, and grad school forces you to practice it constantly, whether or not anyone calls it that. That marketing isn't just aimed at other academics; in engineering, it's also aimed at the industrial partners funding the research. See [No Idea Sells Itself](./Communication-and-Marketing#no-idea-sells-itself) for why that skill doesn't stop mattering once you have a job.  
 - **Analytical skills (Technical)** — the rigor a doctoral program demands generalizes well past the specific problem you studied.
 
-These map cleanly onto the [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework used everywhere else on this wiki — grad school is, among other things, a multi-year development plan you're living through in real time, whether or not anyone frames it that way for you.
+Grad school is, among other things, a multi-year development plan you’re living through in real time.
 
 ## It's a Myth That a Doctoral Degree Pigeon-Holes Your Career
 
