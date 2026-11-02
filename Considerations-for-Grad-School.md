@@ -4,7 +4,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 **If you're considering a doctorate, commit from the start: it's often easier to fund than a master's, the people paying for your research may become your first employer, and the degree won't pigeon-hole your career.**
 
-I decided on a doctorate while co-oping as an undergrad in the Quantum Chemical's research division, because many of the staff and mentors there had advanced degrees and I wanted their kind of career.  After completing my doctoral work, I spent the first 6 years of my career with ExxonMobil Research and Engineering, but spent the 21 years after that embedded in manufacturing organizations.  The skills I learned in grad school were very bit as valuable and in-demand in manufacturing as they were in R&D, and it took presence of that level of skill in both organizations to successfully drive new technologies to commercialization (see _[From Sliced Bread to Patent](./From-Sliced-Bread-to-Patent)_ for full story).
+I decided on a doctorate while co-oping as an undergrad in Quantum Chemical's research division, because many of the staff and mentors there had advanced degrees and I wanted their kind of career.  After completing my doctoral work, I spent the first 6 years of my career with ExxonMobil Research and Engineering and the 21 years after that embedded in manufacturing sites.  The skills I learned in grad school were every bit as valuable and in-demand in manufacturing as they were in R&D, and it took the presence of that level of skill in both organizations to successfully drive new technologies to commercialization (see _[From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent)_ for the full story).
 
 ## Commit to a Doctoral Program From the Start
 
@@ -32,7 +32,7 @@ Grad school is, among other things, a multi-year development plan you're living 
 
 Over my career, I watched demand for data-analytic skills increase at every level of research and manufacturing, and Ph.D.s show up at manufacturing sites in increasing numbers — not just in research centers and not just in the field of study they started in, which is where the "pigeon-holed" stereotype assumes they stay.
 
-My own [Career Timeline](./Career-Timeline) is the counter-example: a Ph.D. in a genuinely narrow academic subfield — reduced-order dynamic modeling and subspace identification for separation processes — turned into a 27-year career, more than 20 of those years at manufacturing sites (Beaumont, Fawley, Antwerp). The degree didn't lock me into one lab studying one class of problem forever. It was the foundation the rest of the career got built on top of.
+My own [Career Timeline](./Career-Timeline) is the counter-example: a Ph.D. in a genuinely narrow academic subfield — reduced-order dynamic modeling and subspace identification for separation processes — turned into a 27-year career, most of it at manufacturing sites (Beaumont, Fawley, Antwerp). The degree didn't lock me into one lab studying one class of problem forever. It was the foundation the rest of the career got built on top of.
 
 ---
 
