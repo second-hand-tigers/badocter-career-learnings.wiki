@@ -22,7 +22,7 @@ My Lehigh research was jointly funded by Exxon, Air Products, Praxair, and BOC, 
 
 Regardless of how narrow your actual research topic is, a graduate program builds skills that transfer far beyond it, each tied to the [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework used throughout this wiki:
 
-- **Innovation (Leadership & Technical)** — you're generating new subject matter, not just executing a known method.
+- **Innovation (Leadership & Technical)** — you're generating new subject matter and pushing the bleeding edge further, not just executing a known method.
 - **Communication and Networking (Interpersonal & Business)** — "publish or perish" and "present or perish" are really just marketing by another name, and grad school forces you to practice it constantly, whether or not anyone calls it that. That marketing isn't just aimed at other academics; in engineering, it's also aimed at the industrial partners funding the research. See [No Idea Sells Itself](./Communication-and-Marketing#no-idea-sells-itself) for why that skill doesn't stop mattering once you have a job.  
 - **Analytical skills (Technical)** — the rigor a doctoral program demands generalizes well past the specific problem you studied.
 
