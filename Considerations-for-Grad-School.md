@@ -14,7 +14,7 @@ A master's student's time in the program is weighted much more heavily toward co
 
 Whoever is funding your advisor's work is one of the most likely sources of your first job after graduation. Talk and present to them every chance you get — a funded research relationship is a standing, recurring opportunity to build your network before you've even started your career, not just a line on a grant budget.
 
-Again, this is the actual [network-building story](./Building-Your-Network#grad-school-funders-are-stakeholders) already told on this wiki: my Lehigh research was jointly funded by Exxon, Air Products, Praxair, and BOC, with progress presented to that group every six months. One of the Exxon representatives in that room, AC2, later recommended me to his managers, which set up the interview for the job I landed. He became one of my closest mentors for the next 15 years.
+My Lehigh research was jointly funded by Exxon, Air Products, Praxair, and BOC, with progress presented to that group every six months. One of the Air Products representatives helped me secure a co-op job concurrent during grad school to bring more industrial relevance into my research. One of the Exxon representatives in that room, AC2, later recommended me to his managers, which set up the interview for the job I landed. He became one of my closest mentors for the next 15 years. The full story is in [Building Your Network](./Building-Your-Network#grad-school-funders-are-stakeholders).
 
 ## Recognize the Universal Skills Graduate Work Develops
 
