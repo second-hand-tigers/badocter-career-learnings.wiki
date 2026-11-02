@@ -20,7 +20,7 @@ Again, this is the actual [network-building story](./Building-Your-Network#grad-
 
 Regardless of how narrow your actual research topic is, a graduate program builds skills that transfer far beyond it, each tied to the [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework used throughout this wiki:
 
-- **Innovation (Leadership & Technical)** — you're generating genuinely new work, not just executing a known method.
+- **Innovation (Leadership & Technical)** — you're generating new subject matter, not just executing a known method.
 - **Communication and Networking (Interpersonal & Business)** — "publish or perish" and "present or perish" are really just marketing by another name, and grad school forces you to practice it constantly, whether or not anyone calls it that. That marketing isn't just aimed at other academics; in engineering, it's also aimed at the industrial partners funding the research. See [No Idea Sells Itself](./Communication-and-Marketing#no-idea-sells-itself) for why that skill doesn't stop mattering once you have a job.  
 - **Analytical skills (Technical)** — the rigor a doctoral program demands generalizes well past the specific problem you studied.
 
@@ -34,7 +34,7 @@ My own [Career Timeline](./Career-Timeline) is the counter-example: a Ph.D. in a
 
 ---
 
-_Related: [Building Your Network](./Building-Your-Network) · [Communication & Marketing](./Communication-and-Marketing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Career Timeline](./Career-Timeline) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
+_Related: [Cooperative Education](./Cooperative-Education) · [Building Your Network](./Building-Your-Network) · [Communication & Marketing](./Communication-and-Marketing) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Career Timeline](./Career-Timeline) · [Who is Dr. Docter?](./Who-is-Dr-Docter)_
 
 ---
 
