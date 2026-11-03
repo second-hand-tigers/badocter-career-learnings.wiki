@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Building Your Network
 
-**Landing a job — and most of what comes after it — runs through people who already knew you before you needed them to. I neglected networking during an internship at a company funding my research and didn’t get a job offer — and, looking back as a supervisor, I wouldn't have hired me either. In contrast, several relationships I built over years were critical enablers of my 27-year career at ExxonMobil.**
+**Landing a job — and most of what comes after it — runs through people who already knew you before you needed them to. I neglected networking during an internship at a company funding my research and didn't get a job offer — and, looking back as a supervisor, I wouldn't have hired me either. In contrast, several relationships I built over years were critical enablers of my 27-year career at ExxonMobil.**
 
 ## Start Building Your Network Now
 
