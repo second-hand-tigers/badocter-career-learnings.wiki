@@ -6,7 +6,7 @@ Several films and shows, each used to make one career or life lesson stick. Ever
 
 | Film / Show | Links to Pop Culture Career/Life Lessons | Connects To |
 |:---|:---|:---|
-| Secondhand Lions | [The Rest of the Speech](./The-Rest-of-the-Speech) | Mentoring Integration with Stage Development |
+| Secondhand Lions | [The Rest of the Speech](./The-Rest-of-the-Speech) | Mentoring Integration with Stage Development, Extracurriculars, Dread Pirate Roberts Succession Plan |
 | Star Trek: Enterprise | [Challenge Your Preconceptions or They Will Challenge You](./Challenge-Your-Preconceptions-or-They-Will-Challenge-You) | Who is Dr. Docter?, Technical Career Stages |
 | Star Trek: The Original Series | [Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-IDIC) | Mentoring Integration with Stage Development, Technical Career Stages |
 | Star Wars: A New Hope | [Han Shot First!](./Han-Shot-First) | Setting and Accomplishing Development Goals, Challenge Your Preconceptions or They Will Challenge You, Technical Career Stages, Emails Escalate Disputes, Only What You Take With You, From "Sliced Bread" to Patent |
