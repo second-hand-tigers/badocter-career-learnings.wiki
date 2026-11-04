@@ -25,7 +25,7 @@ The entirety of this film is about mentoring, and the need to step up and give m
 
 - The "Second-Hand Tigers" organization name is adapted from the title of the movie. The "Tigers" comes from the tiger logos used extensively by my former employer, ExxonMobil.
 
-It is a mentor's moral responsibility to prepare the next generation to lead, and encourage them to practice leadership that they are capable of and will stretch them. The training guidance given to adult leaders in Girl Scouts was to tie a string around one thumb if the leader did something one or more of the girls were capable of doing or leading. If the leader did it again, the leader tied a string on the other thumb. And if the leader did it yet again, they were to tie the strings together.
+It is a mentor's moral responsibility to prepare the next generation to lead, and encourage them to practice leadership that they are capable of and will stretch them. The Girl Scouts adult leader training I took told leaders to tie a string around one thumb if the leader did something one or more of the girls were capable of doing or leading. If the leader did it again, the leader tied a string on the other thumb. And if the leader did it yet again, they were to tie the strings together.
 
 If what you are doing is not a learning opportunity for you anymore, but is a learning opportunity for someone else, don't rob them of that opportunity.
 
