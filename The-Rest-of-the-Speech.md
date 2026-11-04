@@ -2,6 +2,8 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # The Rest of the Speech
 
+**There is no such thing as the self-made man/woman. Everyone who has become successful has done so with the support and guidance of those that came before them. A majority of the mentor-mentee relationships are not planned; they happen when one side sees an opportunity and takes the initiative to reach out and keep reaching out. Neither mentors or mentees are ever perfect (I initially resisted some of the best performance feedback I was ever given), and both sides make adjustments over time to create the small wins that grow to become the large wins.**
+
 ### Secondhand Lions, film, 2003
 
 _The inspiration behind the name of the Second-Hand Tigers organization_
