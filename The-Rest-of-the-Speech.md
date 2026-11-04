@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # The Rest of the Speech
 
-**"As soon as you understand that you are here because of a lot of help, then you also understand that now is time to help others." -- Arnold Schwarzenegger, University of Houston commencement address on May 12, 2017. Everyone who has become successful has done so with the support and guidance of dozens if not hundreds of mentors. A majority of the mentor-mentee relationships are not planned; they happen when one side sees an opportunity and takes the initiative to reach out and keep reaching out. Neither mentors or mentees are ever perfect (I initially resisted some of the best performance feedback I was ever given), and both sides make adjustments over time to create the small wins that grow to become the large wins.**
+**"As soon as you understand that you are here because of a lot of help, then you also understand that now is time to help others." -- Arnold Schwarzenegger, University of Houston commencement address, May 12, 2017. Everyone who has become successful has done so with the support and guidance of dozens if not hundreds of mentors. Most of those relationships are not planned; they happen when one side sees an opportunity, takes the initiative to reach out, and keeps reaching out. Neither mentors nor mentees are ever perfect (I initially resisted some of the best performance feedback I was ever given), and both sides make adjustments over time to create the small wins that grow into large wins. A mentor’s job is to prepare the next generation to lead, and that includes handing over the opportunities they are ready for.**
 
 ### Secondhand Lions, film, 2003
 
@@ -36,6 +36,7 @@ If what you are doing is not a learning opportunity for you anymore, but is a le
 ### References
 
 - [https://en.wikipedia.org/wiki/Secondhand_Lions](https://en.wikipedia.org/wiki/Secondhand_Lions)
+- [Arnold Schwarzenegger, University of Houston commencement address, May 12, 2017 (Marketplace coverage)](https://www.marketplace.org/story/2017/05/12/schwarzenegger-self-made-man-myth)
 
 ---
 
