@@ -4,7 +4,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 ### Secondhand Lions, film, 2003
 
-_The inspiration behind the name of the Second-Hand Tigers Organization_
+_The inspiration behind the name of the Second-Hand Tigers organization_
 
 Secondhand Lions is a film about two aging veterans (Hub and Garth) who adopt and raise their abandoned nephew (Walter). Midway through the film a group of four punks harass the trio in a diner, and a [fight ensues](https://www.youtube.com/watch?v=gkccqolaVGg).
 
@@ -15,13 +15,15 @@ After the fight scene ends with Hub the clear victor, the film cuts to a scene o
 
 Later in the movie, [Hub gives a part of that speech to Walter](https://www.youtube.com/watch?v=tyfqGETtmpk):
 
-> <br>**HUB:** Sometimes the things that may or may not be true are the things that a man needs to believe in the most. That people are basically good. That honor, courage, and virtue mean everything... That good always triumphs over evil... True or not... those are the things worth believing in. 
+> **HUB:** Sometimes the things that may or may not be true are the things that a man needs to believe in the most. That people are basically good. That honor, courage, and virtue mean everything... That good always triumphs over evil... True or not... those are the things worth believing in. 
 
-Later in the film, Walter asks when he'll hear the rest of the speech; Hub tells him: when he's almost a man — the exchange this page and the organization take their name from.
+Later in the film, Walter asks when he'll hear the rest of the speech; Hub tells him: when he's almost a man.
 
 ### How it relates to my approach to life and career
 
-The entirety of this film is about mentoring, and the need to step up and give mentoring when it is needed. To step forward and be the youth sports coach when no one else will. To position the next generation to be ready to take the reins when it is their time and to trust that they can do it.
+The entirety of this film is about mentoring, and the need to step up and give mentoring when it is needed. To step forward and be the youth sports coach when no one else will. To position the next generation to be ready to take the reins when it is their time and to trust that they can do it.  
+
+- The "Second-Hand Tigers" organization name is adapted from the title of the movie. The "Tigers" comes from the tiger logos used extensively by my former employer, ExxonMobil.
 
 It is a mentor's moral responsibility to prepare the next generation to lead, and encourage them to practice leadership that they are capable of and will stretch them. The training guidance given to adult leaders in Girl Scouts was to tie a string around one thumb if the leader did something one or more of the girls were capable of doing or leading. If the leader did it again, the leader tied a string on the other thumb. And if the leader did it yet again, they were to tie the strings together.
 
