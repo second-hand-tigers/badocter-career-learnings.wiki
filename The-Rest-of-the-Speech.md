@@ -6,7 +6,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 _The inspiration behind the name of the Second-Hand Tigers organization_
 
-Secondhand Lions is a film about two aging veterans (Hub and Garth) who adopt and raise their abandoned nephew (Walter). Midway through the film a group of four punks harass the trio in a diner, and a [fight ensues](https://www.youtube.com/watch?v=gkccqolaVGg).
+Secondhand Lions is a film about two aging veterans (Hub and Garth) who adopt and raise their neglected and abandoned great-nephew (Walter). Midway through the film a group of four punks harass the trio in a diner, and a [fight ensues](https://www.youtube.com/watch?v=gkccqolaVGg).
 
 After the fight scene ends with Hub the clear victor, the film cuts to a scene of Hub, Garth, and Walter pulling up to their house followed by a car with the young men Hub fought. They all get out and it would appear that they made up, albeit noticeably bruised, and after a brief exchange with a visiting relative, Garth asks the young men if they want to stay for dinner. A short while later Garth and Walter are talking in the foreground; Hub is seen in the background talking to the young men.
 
