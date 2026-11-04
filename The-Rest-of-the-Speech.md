@@ -37,7 +37,7 @@ If what you are doing is not a learning opportunity for you anymore, but is a le
 
 ---
 
-_Related: [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development)_
+_Related: [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Extracurriculars](./Extracurriculars) · [Dread Pirate Roberts Succession Plan](./Dread-Pirate-Roberts-Succession-Plan)_
 
 ---
 
