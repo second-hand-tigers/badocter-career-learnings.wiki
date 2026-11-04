@@ -36,7 +36,7 @@ If what you are doing is not a learning opportunity for you anymore, but is a le
 ### References
 
 - [https://en.wikipedia.org/wiki/Secondhand_Lions](https://en.wikipedia.org/wiki/Secondhand_Lions)
-- [Arnold Schwarzenegger, University of Houston commencement address, May 12, 2017 
+- Arnold Schwarzenegger, University of Houston commencement address, May 12, 2017 
   - [YouTube](https://www.youtube.com/watch?v=RJsvR_gSEjg)
   - [Marketplace coverage](https://www.marketplace.org/story/2017/05/12/schwarzenegger-self-made-man-myth)
  
