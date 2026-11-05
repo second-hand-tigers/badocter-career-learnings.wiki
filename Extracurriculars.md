@@ -32,7 +32,7 @@ This example is real and I was a Taekwondo student in my college years, and lead
 - Moeller Marching Band, Trumpet Section Leader
   - Weak.  Only touched functional skill (the "what").  Possibly implies leadership but does not illustrate it in any way - title could just mean I was the best trumpet player in the bunch and did not have any leadership element.
 - Moeller Marching Band, Trumpet Section Leader, instructing freshman class on marching and projecting.  Leading group ensemble and choreography practice through delivering successful performance at the end of 3 weeks.
-  - Strong - the “what” is followed by the “who” (freshman class and team) and the “why” (build their technical expertise and perform on schedule in 3 weeks). Owning delivery on that schedule demonstrates Leadership
+  - Strong - the "what" is followed by the "who" (freshman class and team) and the "why" (build their technical expertise and perform on schedule in 3 weeks). Owning delivery on that schedule demonstrates Leadership.
 
 ## The Low-Quality Activity Trap
 
