@@ -32,7 +32,7 @@ This example is real and I was a Taekwondo student in my college years, and lead
 - Moeller Marching Band, Trumpet Section Leader
   - Weak.  Only touched functional skill (the "what").  Possibly implies leadership but does not illustrate it in any way - title could just mean I was the best trumpet player in the bunch and did not have any leadership element.
 - Moeller Marching Band, Trumpet Section Leader, instructing freshman class on marching and projecting.  Leading group ensemble and choreography practice through delivering successful performance at the end of 3 weeks.
-  - Strong - the "what" is followed by the "who"(freshman class and team) and the "why"(build their technical expertise and perform on schedule in 3 weeks) 
+  - Strong - the “what” is followed by the “who” (freshman class and team) and the “why” (build their technical expertise and perform on schedule in 3 weeks). Owning delivery on that schedule demonstrates Leadership
 
 ## The Low-Quality Activity Trap
 
@@ -53,7 +53,7 @@ One of the keys with Scouting is that the through-line builds toward the Eagle a
 One of my regrets is that when I entered high school, I quit Scouting just short of reaching Eagle in favor of taking up other clubs.  Looking back, I should have dug deeper and spent the couple of months it would have taken to earn the Eagle.  Without that, I felt I could not effectively use my Scouting experience on applications.  That being said, I learned an important lesson about not quitting, though it was not until much later that the lesson finally sank in.   
 
 ## Scouting is also not the only answer
-Many activities and clubs can support a development through-line as rich as that of Scouting.  Sports, band, and theater, if structured well, can more than do it.  My experiences in Taekwondo and band are examples requiring students on the field or stage to operate together at a distance from adult sponsors, although those alone didn't keep me from becoming a lone wolf (see _[Teammates or Competitors?](./Teammates-or-Competitors)_).  With mentoring exercising all four dimensions simultaneously, organizations like **Big Brothers Big Sisters** provide excellent opportunity and demonstrate taking ownership of meeting society's needs.  It is more difficult to list a club where such development is not possible; students and adult sponsors will need to be more proactive to identify and pursue those development opportunities in clubs where no formal structure is built in.
+Many activities and clubs can support a development through-line as rich as that of Scouting.  Sports, band, and theater, if structured well, can more than do it.  My experiences in Taekwondo and band are examples: both required students to operate together at a distance from adult sponsors, although neither one, on its own, broke my lone-wolf habits (see _[Teammates or Competitors?](./Teammates-or-Competitors)_).  With mentoring exercising all four dimensions simultaneously, organizations like **Big Brothers Big Sisters** provide excellent opportunity and demonstrate taking ownership of meeting society's needs.  It is more difficult to list a club where such development is not possible; students and adult sponsors will need to be more proactive to identify and pursue those development opportunities in clubs where no formal structure is built in.
 
 ## What about a part-time job?
 
