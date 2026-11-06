@@ -2,6 +2,8 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Challenge Your Preconceptions or They Will Challenge You
 
+**Innovation, whether a physical invention, a mathematical equation, or a work process, often comes into being only once we realize that the assumptions behind what already exists don't line up with real observations. The impact of that mismatch creates a sense of urgency that drives the search for ways to address the real situation and push past the barriers the old assumptions represent. Critical observation and reflection are the first step — you won't push past a barrier you haven't yet recognized. The same is true of the assumptions we make about people, as Trip and T'Pol discover in Star Trek: Enterprise, and as I found with each move away from Cincinnati.**
+
 ### Star Trek: Enterprise, "Strange New World", television, 2001 (and other episodes through 2005)
 
 At the start of the series, the human chief engineer Trip Tucker and Vulcan science officer T'Pol have a tense working relationship, openly disrespectful on both sides. ([ST:ENT: Broken Bow (pilot) excerpt](https://youtu.be/Vrw03N8LnNs?si=3uCywFbdlEeyHlat))
