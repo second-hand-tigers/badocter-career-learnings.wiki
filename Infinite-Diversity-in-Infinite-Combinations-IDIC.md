@@ -25,7 +25,7 @@ Over the course of my career, when technology and work processes still needed to
 
 ---
 
-_Related: [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Technical Career Stages](./Technical-Career-Stages)_
+_Related: [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Technical Career Stages](./Technical-Career-Stages) · [Challenge Your Preconceptions or They Will Challenge You](./Challenge-Your-Preconceptions-or-They-Will-Challenge-You)_
 
 ---
 
