@@ -6,7 +6,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 At the start of the series, the human chief engineer Trip Tucker and Vulcan science officer T'Pol have a tense working relationship, openly disrespectful on both sides. ([ST:ENT: Broken Bow (pilot) excerpt](https://youtu.be/Vrw03N8LnNs?si=3uCywFbdlEeyHlat))
 
-A few episodes later, their relationship has noticeably improved: they behave as professionals and have already earned a level of mutual trust. On what appears to be a routine mission, the away-team comes under the influence of a hallucinogen in the environment that causes paranoid and agitated behavior during which Trip rants about his distrust of T'Pol and threatens to kill her with his phaser. After the team is rescued and given the antidote, Trip apologizes to T'Pol and then opens up about the prejudices that surfaced during his hallucinations.
+A few episodes later, their relationship has noticeably improved: they behave as professionals and have already earned a level of mutual trust. On what appears to be a routine mission, the away team comes under the influence of a hallucinogen in the environment that causes paranoid and agitated behavior, during which Trip rants about his distrust of T'Pol and threatens to kill her with his phaser. After the team is rescued and given the antidote, Trip apologizes to T'Pol and then opens up about the prejudices that surfaced during his hallucinations.
 
 > **TUCKER:** Challenge your preconceptions or they'll challenge you.
 > <br>**T'POL:** Commander?
