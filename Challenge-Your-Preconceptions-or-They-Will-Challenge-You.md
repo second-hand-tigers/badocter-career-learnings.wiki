@@ -2,10 +2,11 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Challenge Your Preconceptions or They Will Challenge You
 
-### Star Trek: Enterprise, "Strange New World", television, 2001
+### Star Trek: Enterprise, "Strange New World", television, 2001 (and other episodes through 2005)
 
-At the onset of the series, the chief engineer Trip Tucker, a human, and the Vulcan science officer, T'Pol, have a tense, openly and mutually disrespectful working relationship. ([ST:ENT: Broken Bow (pilot) excerpt](https://youtu.be/Vrw03N8LnNs?si=3uCywFbdlEeyHlat))
-A bit later in the season, their relationship has noticeably improved, behaving as professionals and already having earned a level of mutual trust. On an away team mission, all come under the influence of a hallucinogen in the environment that leads to paranoid and agitated behavior, during which Trip rants about his distrust of T'Pol and threatens to kill her. After the team is rescued and given the antidote, Trip apologizes to T'Pol and then delves deeper about the prejudices that surfaced during his hallucinations
+At the start of the series, the human chief engineer Trip Tucker and Vulcan science officer T'Pol have a tense working relationship, openly disrespectful on both sides. ([ST:ENT: Broken Bow (pilot) excerpt](https://youtu.be/Vrw03N8LnNs?si=3uCywFbdlEeyHlat))
+
+A few episodes later, their relationship has noticeably improved: they behave as professionals and have already earned a level of mutual trust. On what appears to be a routine mission, the away-team comes under the influence of a hallucinogen in the environment that causes paranoid and agitated behavior during which Trip rants about his distrust of T'Pol and threatens to kill her with his phaser. After the team is rescued and given the antidote, Trip apologizes to T'Pol and then opens up about the prejudices that surfaced during his hallucinations.
 
 > **TUCKER:** Challenge your preconceptions or they'll challenge you.
 > <br>**T'POL:** Commander?
