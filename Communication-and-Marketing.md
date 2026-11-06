@@ -56,7 +56,7 @@ Part of your job — every career stage, not just senior ones — is advertising
 
 Few things damage a working relationship faster than one person taking credit for work other people did. It's basic human nature to overestimate your own contribution and underestimate everyone else's — which is exactly why crediting contributors takes deliberate effort rather than happening automatically. It's also simply good long-term strategy: people want you on their next team if you have a track record of making your team look good, not just yourself.
 
-For a concrete example, see the twelve inventors listed in [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent#where-it-ended-up-a-patent), along with the Acknowledgements-slide habit described there. Every contribution I'm proudest of on [Who is Dr. Docter?](./Who-is-Dr-Docter) was teamwork in the same way. See [Presentation Deck Structure](./Presentations-and-Public-Speaking#presentation-deck-structure) for details about the acknowledgments slide that should be a part of every project closeout review.
+For a concrete example, see the twelve inventors listed in [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent#where-it-ended-up-a-patent). Every contribution I'm proudest of on [Who is Dr. Docter?](./Who-is-Dr-Docter) was teamwork in the same way. Make it a habit, too: [Presentation Deck Structure](./Presentations-and-Public-Speaking#presentation-deck-structure) covers the acknowledgements slide that belongs in every project closeout review.
 
 ---
 
