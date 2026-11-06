@@ -45,7 +45,7 @@ I grew up in the Greater Cincinnati area, and to many Cincinnati natives, that r
 
 ---
 
-_Related: [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Technical Career Stages](./Technical-Career-Stages)_
+_Related: [Who is Dr. Docter?](./Who-is-Dr-Docter) · [Technical Career Stages](./Technical-Career-Stages) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Infinite Diversity in Infinite Combinations (IDIC)](./Infinite-Diversity-in-Infinite-Combinations-IDIC) · [Teammates or Competitors?](./Teammates-or-Competitors)_
 
 ---
 
