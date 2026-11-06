@@ -15,7 +15,7 @@ Landing a message takes two skills: knowing what to say and to whom (your brand,
 
 ---
 
-_Related: [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [The Renaissance Engineer](./The-Renaissance-Engineer)_
+_Related: [Building Your Network](./Building-Your-Network) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [The Renaissance Engineer](./The-Renaissance-Engineer)_
 
 ---
 
