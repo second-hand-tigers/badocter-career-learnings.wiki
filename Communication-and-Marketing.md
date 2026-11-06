@@ -50,7 +50,7 @@ Part of your job — every career stage, not just senior ones — is advertising
 
 - **Target your audience.** Part of being an expert is translating your area into terms non-experts can act on. Financial impact is understood by almost every stakeholder regardless of their technical background — lead with it when you can.
 - **Skip the jargon meant to sound impressive.** Using pretentious language to sound superior, or to intellectually intimidate, mostly just reads as out of touch.
-- **Report your findings — don't assume they'll surface on their own.** Managers are just as susceptible as anyone to ["what you see is all there is"](./Technical-Career-Stages#blind-spots-and-plateaus) — Daniel Kahneman's WYSIATI, from *Thinking, Fast and Slow*, the same blind-spot idea already discussed on Technical Career Stages — and to plain "out of sight, out of mind." If a value isn't explicitly stated, it gets assumed to be zero, including the value your team created.
+- **Report your findings — don't assume they'll surface on their own.** Managers are just as susceptible as anyone to ["what you see is all there is"](./Technical-Career-Stages#blind-spots-and-plateaus) (Daniel Kahneman's WYSIATI, from *Thinking, Fast and Slow*) and to plain "out of sight, out of mind." If a value isn't explicitly stated, it gets assumed to be zero, including the value your team created.
 
 ## Credit Other Contributors
 
