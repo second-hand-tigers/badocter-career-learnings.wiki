@@ -6,7 +6,7 @@ Landing a message takes two skills: knowing what to say and to whom (your brand,
 
 | Page | Description |
 |---|---|
-| [Communication & Marketing](./Communication-and-Marketing) | Building your brand and network, framing your work, giving credit |
+| [Communication & Marketing](./Communication-and-Marketing) | Building your brand, framing your work, selling your ideas, giving credit |
 | [Presentations and Public Speaking](./Presentations-and-Public-Speaking) | Preparing to deliver, and structuring a deck around what each stakeholder type actually listens for |
 | [Bottom Line Up Front (BLUF)](./Bottom-Line-Up-Front) | The Army's Bottom Line Up Front writing standard — where it comes from, and how it turns into an actual slide deck |
 | [Taming Captain Subtext](./Taming-Captain-Subtext) | Catching ambiguous tone before you hit send — and why a cold-sounding reply may not even be about you |
