@@ -13,19 +13,28 @@ A few episodes later, their relationship has noticeably improved: they behave as
 > <br>**TUCKER:** That's something Mister Velik used to say. Tenth grade biology class. He was a Vulcan scientist who came to teach us about life on other worlds. I'd never seen a Vulcan before...
 > <br>**T'POL:** Perhaps it's not too late to follow his advice.
 
-Their relationship evolves over the show's 4 seasons into one of absolute trust, and by the end they talk to each other like a married couple. In "Terra Prime" — the next-to-last episode of the series — Trip and T'Pol sit together holding hands in private, having just lost their daughter, Elizabeth, to a genetic disorder. ([ST:ENT: "Terra Prime" ending](https://youtu.be/nnXXc8gRw7s?si=_b0rjHIMIZRukhq5&t=163))
+Their relationship evolves over the show's four seasons into one of absolute trust, and by the end they talk to each other like a married couple. In "Terra Prime" — the next-to-last episode of the series — Trip and T'Pol sit together holding hands in private, having just lost their daughter, Elizabeth, to a genetic disorder. ([ST:ENT: "Terra Prime" ending](https://youtu.be/nnXXc8gRw7s?si=_b0rjHIMIZRukhq5&t=163))
 
-The beginning of the series portrays Humans, Vulcans, Andorians, and Tellarites all mutually prejudiced at nearly every interaction. The breaking down of their long-held preconceptions about each other is a major theme of the series, culminating in the four powers coming together to defeat a shared Romulan threat. The series finale, "These Are the Voyages...," culminates in Captain Archer heading into the ceremony to help found the United Federation of Planets.
+The beginning of the series portrays Humans, Vulcans, Andorians, and Tellarites all mutually prejudiced at nearly every interaction. Breaking down their long-held preconceptions about each other is a major theme of the series, and it ends with the four powers coming together to defeat a shared Romulan threat. The series finale, "These Are the Voyages...," closes with Captain Archer heading into the ceremony to help found the United Federation of Planets.
 
 ### How it relates to my approach to life and career
 
-In all of science and engineering, we often have to make simplifying assumptions to make a problem manageable. Many textbooks give guidance on when those assumptions generally hold — and that outside those bounds, they can lead to a completely wrong answer. In practice, we often remember the part about an approach being useful, but forget the part about its applicability. When our mathematical models disagree with the observable data, we have to revisit the assumptions and ferret out what's different, why they didn't hold, and what the alternative is.
+In all of science and engineering, we often have to make simplifying assumptions to make a problem manageable. Many textbooks give guidance on when those assumptions generally hold — and that outside those bounds, they can lead to a completely wrong answer. In practice, we often remember the part about an approach being useful, but forget the part about the underlying assumptions and their impact on applicability. When our mathematical models disagree with observable data, we have to revisit the assumptions and ferret out what's different, why they didn't hold, and explore the alternatives.
 
-The same instinct applies outside of engineering too. I grew up in the Greater Cincinnati area, and to many Cincinnati natives, that really means Cincinnati is greater than every place else — there was Cincinnati, and then there was the third world, starting with Kentucky, Indiana, and Cleveland, the latter being made famous by Cincinnati Bengals Coach Sam Wyche: [You Don't Live in Cleveland](https://youtu.be/SqrBFM3XKbQ?si=xfNP-6waBQSYJ5B4).
-- When I moved to New Jersey to start work with Exxon, some of my relatives thought I was going to be living next to the Sopranos. The reality was I lived up in the hills and had to worry more about bears trying to raid my garbage, not gangland nonsense.
-- Then I moved to Northern Virginia, and the warning was to look out for the riots. The reality was there were multiple groups of protesters every day in DC, and it was peaceful — and I never even saw them because I worked near the beltway.
+The same vulnerability to all four LBIT dimensions, not just the technical one. For example:
+
+- **Leadership** Are my assumptions about new work processes, training, and succession planning going to effectively institutionalize the project's value capture across generations?
+- **Business** Are the economic assumptions I am making representative of long-term outlook justifying a project that may take years to complete? Does the simplified scope of the models used for the project evaluation hold for the more complete value chain of which that model represents one part of many, some of which may beyond the boundary of the manufacturing complex?
+- **Interpersonal** Are my assumptions about who the stakeholders are that I need to engage, how often, and what they need going to achieve the buy-in and momentum needed to drive an initiative from start to finish?
+- **Technical** Are the technical assumptions I am making in the model going to yield answers that match observed data?
+
+Addressing wrong assumptions touches all of these dimensions in _"Star Trek: Enterprise"_ as well, both between Trip and T'Pol as well as relationships between the series' many worlds.  Our relationships, both 1-on-1 and across cultures, also present opportunity to overcome assumptions (ie., prejudices).
+ 
+I grew up in the Greater Cincinnati area, and to many Cincinnati natives, that really means Cincinnati is greater than every place else — there was Cincinnati, and then there was the third world, starting with Kentucky, Indiana, and Cleveland, the latter being made famous by Cincinnati Bengals Coach Sam Wyche: [You Don't Live in Cleveland](https://youtu.be/SqrBFM3XKbQ?si=xfNP-6waBQSYJ5B4).
+- When I moved to New Jersey to start work with Exxon, some of my relatives thought I was going to be living next to the Sopranos (fictional family from organized crime themed TV series). The reality was I lived up in the hills and had to watch out for bears trying to raid my garbage, not gangland nonsense.
+- Then I moved to Northern Virginia, and the warning was to look out for the riots. The reality was there were multiple groups of protesters every day in Washington, DC, and they were overwhelmingly peaceful — and I never even saw them because they were downtown on the capital mall while I worked miles away outside the I-495 beltway.
 - Then I moved to Belgium, and some relatives warned me about Europeans hating all Americans. I never saw that.
-- By the time I moved to the UK, everyone was on the same page: that people are basically good everywhere, and that we are greater when we get past the stereotypes and face society's challenges together.
+- By the time I moved to the UK, my extended family were on the same page: that people are basically good everywhere, and that we are greater when we get past the stereotypes and face society's challenges together.
   
 ---
 
