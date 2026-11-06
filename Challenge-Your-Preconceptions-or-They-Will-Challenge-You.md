@@ -21,20 +21,20 @@ The beginning of the series portrays Humans, Vulcans, Andorians, and Tellarites 
 
 Throughout science and engineering, we often have to make simplifying assumptions to make a problem manageable. Many textbooks give guidance on when those assumptions generally hold, and warn that outside those bounds they can lead to a completely wrong answer. In practice, we often remember that an approach is useful but forget the underlying assumptions and how they limit where it applies. When our mathematical models disagree with observable data, we have to revisit the assumptions, ferret out what's different and why they didn't hold, and explore the alternatives.
 
-The same vulnerability to all four LBIT dimensions, not just the technical one. For example:
+Assumption vulnerability applies to all four [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals) dimensions, not just the technical one. For example:
 
-- **Leadership** Are my assumptions about new work processes, training, and succession planning going to effectively institutionalize the project's value capture across generations?
-- **Business** Are the economic assumptions I am making representative of long-term outlook justifying a project that may take years to complete? Does the simplified scope of the models used for the project evaluation hold for the more complete value chain of which that model represents one part of many, some of which may beyond the boundary of the manufacturing complex?
-- **Interpersonal** Are my assumptions about who the stakeholders are that I need to engage, how often, and what they need going to achieve the buy-in and momentum needed to drive an initiative from start to finish?
-- **Technical** Are the technical assumptions I am making in the model going to yield answers that match observed data?
+- **Leadership:** Are my assumptions about new work processes, training, and succession planning going to effectively institutionalize the project's value capture across generations?
+- **Business:** Do my economic assumptions reflect the long-term outlook well enough to justify a project that may take years to complete? Does the simplified scope of the models used in the project evaluation still hold across the full value chain, where the modeled unit is one part of many and some parts may lie beyond the boundary of the manufacturing complex?
+- **Interpersonal:** Are my assumptions about which stakeholders I need to engage, how often, and what they need going to achieve the buy-in and momentum to drive an initiative from start to finish?
+- **Technical:** Are the technical assumptions I am making in the model going to yield answers that match observed data?
 
-Addressing wrong assumptions touches all of these dimensions in _"Star Trek: Enterprise"_ as well, both between Trip and T'Pol as well as relationships between the series' many worlds.  Our relationships, both 1-on-1 and across cultures, also present opportunity to overcome assumptions (ie., prejudices).
+Addressing wrong assumptions touches all of these dimensions in _Star Trek: Enterprise_ as well, both between Trip and T'Pol and between the series' many worlds. Our own relationships, both one-on-one and across cultures, also present opportunities to overcome assumptions (i.e., prejudices).
  
 I grew up in the Greater Cincinnati area, and to many Cincinnati natives, that really means Cincinnati is greater than every place else — there was Cincinnati, and then there was the third world, starting with Kentucky, Indiana, and especially Cleveland, as Cincinnati Bengals head coach Sam Wyche famously reminded a home crowd: [You Don't Live in Cleveland](https://youtu.be/SqrBFM3XKbQ?si=xfNP-6waBQSYJ5B4).
-- When I moved to New Jersey to start work with Exxon, some of my relatives thought I was going to be living next to the Sopranos (fictional family from organized crime themed TV series). The reality was I lived up in the hills and had to watch out for bears trying to raid my garbage, not gangland nonsense.
-- Then I moved to Northern Virginia, and the warning was to look out for the riots. The reality was there were multiple groups of protesters every day in Washington, DC, and they were overwhelmingly peaceful — and I never even saw them because they were downtown on the capital mall while I worked miles away outside the I-495 beltway.
+- When I moved to New Jersey to start work with Exxon, some of my relatives thought I was going to be living next to the Sopranos (the fictional mob family from the HBO series of the same name). The reality was I lived up in the hills and had to watch out for bears trying to raid my garbage, not gangland nonsense.
+- Then I moved to Northern Virginia, and the warning was to look out for the riots. The reality was there were multiple groups of protesters every day in Washington, DC, and they were overwhelmingly peaceful — and I never even saw them because they were downtown on the National Mall while I worked miles away outside the Capital Beltway (I-495).
 - Then I moved to Belgium, and some relatives warned me about Europeans hating all Americans. I never saw that.
-- By the time I moved to the UK, my extended family were on the same page: that people are basically good everywhere, and that we are greater when we get past the stereotypes and face society's challenges together.
+- By the time I moved to the UK, my extended family was on the same page: that people are basically good everywhere, and that we are greater when we get past the stereotypes and face society's challenges together.
   
 ---
 
