@@ -2,7 +2,15 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Communication & Marketing
 
-Technical skill gets you in the room. What happens after that — framing your work so it lands, making sure the right people actually know what you and your team accomplished, marketing yourself and your ideas without overselling them — is a separate skill set, and it's the Interpersonal and Leadership territory of the [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework that most engineers develop the least deliberately. [Building Your Network](./Building-Your-Network) covers the relationship side of that; this page covers the rest of what I've learned about it, mostly the hard way, across 27 years.
+**Technical skill gets you in the room. What happens after that — framing your work so it lands, making sure the right people know what you and your team accomplished, and marketing your ideas without overselling them — is a separate skill set, and the one most engineers develop the least deliberately.**
+
+Communication & Marketing hit all four [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework dimensions
+
+- What has been already delivered, what is being worked now, and what are the planned next steps (Technical)
+- Why it is important (value delivered, risk reduced), Wins, and Challenges (Business)
+- Engaging and building relationships with those who will 1) fund/resource the work and 2) perform the work (Interpersonal & Leadership)
+
+[Building Your Network](./Building-Your-Network) covers the relationship side of that; this page covers the rest of what I've learned about it, mostly the hard way, across 27 years.
 
 ## Get Your Brand Off to the Right Start
 
