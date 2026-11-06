@@ -4,10 +4,10 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 **Technical skill gets you in the room. What happens after that — framing your work so it lands, making sure the right people know what you and your team accomplished, and marketing your ideas without overselling them — is a separate skill set, and the one most engineers develop the least deliberately.**
 
-Communication & Marketing hit all four [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) framework dimensions
+Communication & Marketing hits all four [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) dimensions:
 
-- What has been already delivered, what is being worked now, and what are the planned next steps (Technical)
-- Why it is important (value delivered, risk reduced), Wins, and Challenges (Business)
+- What has already been delivered, what is being worked on now, and what the planned next steps are (Technical)
+- Why it is important (value delivered, risk reduced), wins, and challenges (Business)
 - Engaging and building relationships with those who will 1) fund/resource the work and 2) perform the work (Interpersonal & Leadership)
 
 [Building Your Network](./Building-Your-Network) covers the relationship side of that; this page covers the rest of what I've learned about it, mostly the hard way, across 27 years.
@@ -40,7 +40,7 @@ That's the whole argument for treating communication as a first-class skill inst
 
 ## Where Programs of Change Fail
 
-John Kotter's classic *Harvard Business Review* [Leading Change: Why Transformation Efforts Fail](https://hbr.org/2007/01/leading-change-why-transformation-efforts-fail) is worth reading directly rather than summarized secondhand — HBR publishes a lot of genuinely useful research on soft skills that engineers don't usually go looking for. His first and most common failure point: not establishing a great enough sense of urgency before launching the plan. When you pitch a change, make the case for why it matters before you present how you'll do it. For a real example, see [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent), where a tool only spread company-wide once two business teams were demanding answers faster than I could deliver them.  In that example, the "how you do it" and built tool came several years before the "why it matters" was effectively framed that catalyzed rapid global rollout.
+John Kotter's classic *Harvard Business Review* [Leading Change: Why Transformation Efforts Fail](https://hbr.org/2007/01/leading-change-why-transformation-efforts-fail) is worth reading directly rather than summarized secondhand — HBR publishes a lot of genuinely useful research on soft skills that engineers don't usually go looking for. His first and most common failure point: not establishing a great enough sense of urgency before launching the plan. When you pitch a change, make the case for why it matters before you present how you'll do it. For a real example, see [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent), where a tool only spread company-wide once two business teams were demanding answers faster than I could deliver them. In that example, the tool (the "how") was built several years before the "why it matters" was framed clearly enough to catalyze a rapid global rollout.
 
 ## No Idea Sells Itself
 
