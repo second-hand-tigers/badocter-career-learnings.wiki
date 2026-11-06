@@ -21,7 +21,7 @@ First impressions carry disproportionate weight, and the order you present infor
 - **Nat** — intelligent, industrious, impulsive, critical, stubborn, envious
 - **Pat** — envious, stubborn, critical, impulsive, industrious, intelligent
 
-Same six words, reversed order. Most people read Nat more favorably than Pat, purely because the positive traits came first — a version of the "halo effect." Structure your own messages so the strong points land first, and stay alert to when your own judgment is being shaped by someone else's halo effect rather than the facts. (Adapted from Solomon Asch's classic experiment, retold in Kahneman's _Thinking, Fast and Slow_.) 
+Same six words, reversed order. Most people read Nat more favorably than Pat, purely because the positive traits came first — a version of the "halo effect." Structure your own messages so the strong points land first, and stay alert to when your own judgment is being shaped by someone else's halo effect rather than the facts. (Adapted from Solomon Asch's classic experiment, retold in Kahneman's _Thinking, Fast and Slow_.)
 
 ## Reference Point Matters
 
@@ -54,15 +54,17 @@ Part of your job — every career stage, not just senior ones — is advertising
 
 ## Credit Other Contributors
 
-Few things damage a working relationship faster than one person taking credit for work other people did. It's basic human nature to overestimate your own contribution and underestimate everyone else's — which is exactly why crediting contributors takes deliberate effort rather than happening automatically. It's also simply good long-term strategy: people want you on their next team if you have a track record of making your team look good, not just yourself. (This is the same team-first framing behind how [Who is Dr. Docter?](./Who-is-Dr-Docter) describes my own proudest contributions — every one of them credited as team work, not individual work.)
+Few things damage a working relationship faster than one person taking credit for work other people did. It's basic human nature to overestimate your own contribution and underestimate everyone else's — which is exactly why crediting contributors takes deliberate effort rather than happening automatically. It's also simply good long-term strategy: people want you on their next team if you have a track record of making your team look good, not just yourself. (This is the same team-first framing behind how [Who is Dr. Docter?](./Who-is-Dr-Docter) describes my own proudest contributions — every one of them credited as teamwork, not individual work.)
+
+For a concrete example, see the twelve inventors listed in [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent#where-it-ended-up-a-patent), along with the Acknowledgements-slide habit described there. Every contribution I'm proudest of on [Who is Dr. Docter?](./Who-is-Dr-Docter) was teamwork in the same way.
 
 ---
 
-As the closing slide of the source lecture puts it: *communication and networking are key enablers for driving technical progress and innovation — ideas do not sell themselves, regardless of their value potential.*
+As I put it on the closing slide of my pre-retirement career development talk: *communication and networking are key enablers for driving technical progress and innovation — ideas do not sell themselves, regardless of their value potential.*
 
 ---
 
-_Related: [Workplace Communication](./Workplace-Communication) · [Building Your Network](./Building-Your-Network) · [Technical Career Stages](./Technical-Career-Stages) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Career Timeline](./Career-Timeline)_
+_Related: [Workplace Communication](./Workplace-Communication) · [Building Your Network](./Building-Your-Network) · [Presentations and Public Speaking](./Presentations-and-Public-Speaking) · [From "Sliced Bread" to Patent](./From-Sliced-Bread-to-Patent) · [Technical Career Stages](./Technical-Career-Stages) · [Setting and Accomplishing Development Goals](./Setting-and-Accomplishing-Development-Goals) · [Mentoring Integration with Stage Development](./Mentoring-Integration-with-Stage-Development) · [Career Timeline](./Career-Timeline)_
 
 ---
 
