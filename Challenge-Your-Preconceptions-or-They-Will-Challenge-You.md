@@ -19,7 +19,7 @@ The beginning of the series portrays Humans, Vulcans, Andorians, and Tellarites 
 
 ### How it relates to my approach to life and career
 
-In all of science and engineering, we often have to make simplifying assumptions to make a problem manageable. Many textbooks give guidance on when those assumptions generally hold — and that outside those bounds, they can lead to a completely wrong answer. In practice, we often remember the part about an approach being useful, but forget the part about the underlying assumptions and their impact on applicability. When our mathematical models disagree with observable data, we have to revisit the assumptions and ferret out what's different, why they didn't hold, and explore the alternatives.
+Throughout science and engineering, we often have to make simplifying assumptions to make a problem manageable. Many textbooks give guidance on when those assumptions generally hold, and warn that outside those bounds they can lead to a completely wrong answer. In practice, we often remember that an approach is useful but forget the underlying assumptions and how they limit where it applies. When our mathematical models disagree with observable data, we have to revisit the assumptions, ferret out what's different and why they didn't hold, and explore the alternatives.
 
 The same vulnerability to all four LBIT dimensions, not just the technical one. For example:
 
