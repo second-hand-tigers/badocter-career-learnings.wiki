@@ -62,7 +62,7 @@ Text-based channels make this harder than it needs to be — no tone of voice, n
 
 ## Takeaway
 
-Taming Captain Subtext is a discipline, not a one-time check: role-play the most annoyed plausible reader, dissect sentence by sentence, and stay alert to any word carrying a negative-connotation reading you didn't intend. Do it before you hit send — after send, the best you can do is manage a reaction, not prevent one.  If you inadvertently initiate a subtext chain reaction, DON'T HIT THE SEND BUTTON AGAIN.  Call them on the phone or stop by their desk and work it out in a way that facilitates all the tone, visual cues, and body language tools to restore civility.  You can still run into subtext problems in a verbal exchange, i.e., what is said versus what is meant, but there are fewer of them than in written form.
+Taming Captain Subtext is a discipline, not a one-time check: role-play the most annoyed plausible reader, dissect sentence by sentence, and stay alert to any word carrying a negative-connotation reading you didn't intend. Do it before you hit send — after send, the best you can do is manage a reaction, not prevent one.  If you inadvertently initiate a subtext chain reaction, DON'T HIT THE SEND BUTTON AGAIN.  Call them on the phone or stop by their desk and work it out in a way that facilitates all the tone, visual cues, and body language tools to restore civility. [Emails Escalate Disputes](./Emails-Escalate-Disputes#workflow) walks through how to set up that conversation. You can still run into subtext problems in a verbal exchange, i.e., what is said versus what is meant, but there are fewer of them than in written form.
 
 ---
 
