@@ -35,7 +35,7 @@ The practical version: if you walked up to someone in person to ask a favor and 
 
 ## Worked example
 
-An invitation was sent to ask for collaboration on a project, and the invitee replied that the work was something they'd like to be a part of, but that they were already too stretched across other commitments. The goal for my follow-up reply: show empathy and foster possible future collaboration -- said with an intended positive and supportive tone.
+An invitation was sent to ask for collaboration on a project, and the invitee replied that the work was something they'd like to be a part of, but that they were already too stretched across other commitments. The goal for my follow-up reply: show empathy and foster possible future collaboration — said with an intended positive and supportive tone.
 
 Each revision pass caught one specific exploitable phrase:
 
@@ -68,10 +68,10 @@ Taming Captain Subtext is a discipline, not a one-time check: role-play the most
 
 ### References
 
-- Daniel Kahneman, *Thinking, Fast and Slow* (2011), Chapter 11, "Anchors"
+- Kahneman, D. (2011). _Thinking, Fast and Slow_. New York: Farrar, Straus and Giroux. Chapter 11, "Anchors."
 - Strack, F. & Mussweiler, T. (1997). ["Explaining the Enigmatic Anchoring Effect: Mechanisms of Selective Accessibility."](https://doi.org/10.1037/0022-3514.73.3.437) _Journal of Personality and Social Psychology_, 73(3), 437-446. The original Gandhi-age study.
 - ["Key Study: Gandhi and the Anchoring Effect."](https://www.themantic-education.com/ibpsych/2020/03/10/key-study-ghandi-and-the-anchoring-effect/) _The IB Psychology Blog_ (Themantic Education), March 10, 2020. A plain-language summary of the Strack and Mussweiler study.
-- Schwarz, N. & Clore, G.L. (1983), ["Mood, Misattribution, and Judgments of Well-Being,"](https://dornsife.usc.edu/norbert-schwarz/wp-content/uploads/sites/231/2023/11/83_jpsp_schwarz___clore_mood.pdf) *Journal of Personality and Social Psychology* — the weather/mood study
+- Schwarz, N. & Clore, G.L. (1983), ["Mood, Misattribution, and Judgments of Well-Being,"](https://dornsife.usc.edu/norbert-schwarz/wp-content/uploads/sites/231/2023/11/83_jpsp_schwarz___clore_mood.pdf) *Journal of Personality and Social Psychology* — the weather/mood study.
 
 ---
 
