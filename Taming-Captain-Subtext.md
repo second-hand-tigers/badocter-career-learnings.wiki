@@ -4,7 +4,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 **"Captain Subtext" may not have the notoriety of Professor Moriarty, but he/she does work to undermine all of your written intentions and a fair number of your verbal ones.  A "Subtext Event" is a common failure mode in written communication: the reader's mind doesn't just parse your words strictly by dictionary definitions, it extrapolates your tone and intent — and fills any gap you leave with a story. Subtext is what the recipient reads between the lines, and you must consider many perspectives other than your own when writing to keep subtext effects in check.** 
 
-The name comes from the BBC sitcom *Coupling*, where Captain Subtext wears a "helmet of truth detection" that reveals what people really mean. 
+The name comes from the BBC sitcom *Coupling*, where Captain Subtext is a character who translates what people say into what they really mean.
 
 Ambiguous tone is an invitation for the reader to auto-complete what you were "really" thinking, and different readers (or the same reader in a different mood, or one already primed by a rough prior exchange) will complete it differently, often toward the least charitable plausible reading.  A bad subtext read by the recipient can quickly spiral into a Chernobyl-level chain reaction when they respond negatively by email and you compound the problem by inserting more negative subtext of your own on your next reply and so forth.
 
