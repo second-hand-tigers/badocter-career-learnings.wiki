@@ -8,7 +8,7 @@ Ambiguous tone is an invitation for the reader to auto-complete what you were "r
 
 This isn't just a hunch — people are reliably overconfident that their intended tone comes through in plain text. In person or on a call, tone of voice and facial expression carry disambiguating signal that text strips out entirely. A misread can be caught and repaired in real time during a live conversation ("wait, that came out wrong"), however, written channels have no such repair loop: the reader forms a reaction, and often acts on it, before the writer even knows there was a misread.
 
-**Taming Captain Subtext** means catching this *before* you hit send — while you're still the only variable involved, with unlimited time to iterate. Once a message is sent, you're no longer taming anything; you're managing a real reaction from a real person, usually with less control and more urgency than you had a moment earlier. That asymmetry — cheap to catch beforehand, expensive to repair afterward — is the whole case for making subtext reviews a habit rather than a one-off.
+**Taming Captain Subtext** means catching this *before* you hit send — while you're still the only variable involved, with unlimited time to iterate. Once a message is sent, you're no longer taming anything; you're managing a real reaction from a real person, usually with less control and more urgency than you had a moment earlier. That asymmetry — cheap to catch beforehand, expensive to repair afterward — is the whole case for making subtext screening prior to sending an email a habit rather than a one-off.
 
 ## The method: two passes
 
