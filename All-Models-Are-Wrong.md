@@ -8,7 +8,7 @@ My first hand's on work with AI was in ~1995 when I took a class on Artificial N
 
 I completed the ANN class and among other things had concluded that the technique used was more accurately described as non-linear regression method, and that "Neural" was a branding term to capture attention rather than an accurate functional description.
 
-My doctoral work "Order Reduction of Nonlinear Dynamic Models by Subspace Identification and Stepwise Regression", utilized many existing techniques that are used widely in Machine Learning (ML) 
+My doctoral work "Order Reduction of Nonlinear Dynamic Models by Subspace Identification and Stepwise Regression", 1999, utilized many existing techniques that are used widely in Machine Learning (ML) 
 
 Thesis piece | Home discipline then | Where it falls now | Modern descendants
 -- | -- | -- | --
@@ -18,7 +18,7 @@ Stepwise regression for nonlinear terms | Classical statistics | Feature selecti
 Training on rigorous simulator data | Model reduction | Surrogate modeling | Neural surrogates, physics-informed machine learning
 Singular Value Decomposition (SVD)-based measurement selection (scoring candidates by content in the unmeasured state space, penalizing content outside the model) | Linear algebra / observability analysis (control theory) | Greedy feature selection and optimal experimental design, with residual-subspace checking for model-order control | Orthogonal matching pursuit, QR-pivoting sensor placement, reconstruction-error novelty detection
 
-I did not invent any of the above techniques, my contribution was on how to use them together to address a specific industrial modeling need.
+I did not invent any of the base techniques in the table above, my contributions were on how to use them together to address a specific industrial modeling.  The existing libraries I leveraged as a grad student were in Matlab, as well as the code for my contributions. Those libraries have long since become available in other platform libraries, most notably Python (e.g., numpy and scipy) often called by current AI LLMs when given mathematical prompts. 
 
 ## Case for Urgency
 
