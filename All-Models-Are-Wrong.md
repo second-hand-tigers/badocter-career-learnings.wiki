@@ -8,6 +8,17 @@ My first hand's on work with AI was in ~1995 when I took a class on Artificial N
 
 I completed the ANN class and among other things had concluded that the technique used was more accurately described as non-linear regression method, and that "Neural" was a branding term to capture attention rather than an accurate functional description.
 
+My doctoral work "Order Reduction of Nonlinear Dynamic Models by Subspace Identification and Stepwise Regression", utilized many existing techniques that are used widely in Machine Learning (ML) 
+
+Thesis piece | Home discipline then | Where it falls now | Modern descendants
+-- | -- | -- | --
+Subspace identification | System identification (control theory) | Learning a linear dynamic model from data; supervised machine learning in all but name | Dynamic mode decomposition, Koopman methods, state-space and recurrent neural networks
+Key set factor analysis | Chemometrics | Unsupervised learning: feature selection built on factor analysis/PCA | Sparse sensor placement, PCA-based feature selection
+Stepwise regression for nonlinear terms | Classical statistics | Feature selection and model-structure selection | LASSO and sparse regression, notably SINDy (sparse identification of nonlinear dynamics, 2016)
+Training on rigorous simulator data
+
+I did not invent any of the above techniques, my contribution was on how to use them together to address a specific industrial modeling need.
+
 ## Case for Urgency
 
 ## Models have Always Been Wrong
