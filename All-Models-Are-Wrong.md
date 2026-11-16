@@ -2,9 +2,13 @@
 
 **Statistician George Box stated "All models are wrong" in 1976 which he extended to the more famous "All models are wrong but some are useful" in 1979.  At that time, Artificial Intelligence (AI) existed only in science fiction. Today, AI exists that exceeds the capabilities depicted in many works of fiction that preceded George, including the original _Star Trek_ series of 1966-69. It is difficult to get through a day without hearing concerns raised in conversation and the media without touching on societal challenge that the rise of AI presents. This page will focus on two concerns: 1) AI models being wrong, and 2) Availability of AI hindering development of Engineers.** 
 
-## My Background and Case for Urgency
+## My Background
 
-My first real involve
+My first hand's on work with AI was in ~1995 when I took a class on Artificial Neural Networks (ANN). For the class final project I chose to create and train a multilayer tan-sigmoid network using a first principals dynamic simulator as the training data source.  I was by no means the first to do this, but it is where I started my journey in what now referred to in the AI space as "surrogate modeling" or "hybrid modeling". 
+
+I completed the ANN class and among other things had concluded that the technique used was more accurately described as non-linear regression method, and that "Neural" was a branding term to capture attention rather than an accurate functional description.
+
+## Case for Urgency
 
 ## Models have Always Been Wrong
 
