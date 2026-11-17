@@ -30,21 +30,19 @@ Process Engineer | Mental Model: textbook knowledge and periodic performance mon
 Board Operator | Mental Model: procedural knowledge and continuous close observation from frequently directly adjusting the process (i.e., feedback control)
 
 ### Model Cross Validation Example 1
-- Binary Distillation Column with fixed setpoints on Bottom Section Tray Temperature (cascade to reboiler steam valve), Reflux Rate, and Tower Top Pressure (partially flooded condenser cascade with to overhead liquid product valve)
-  - Effect of increasing reflux on overhead product purity
-    - Tower 1
-      - Engineer, Operator, MPC, and RTO all indicates overhead product impurity decrease
-      - All four models agree and validation has passed with no follow-ups. This is also how a binary distillation tower should function if everything is working correctly.
-    - Tower 2
-      - MPC is experiencing stability problems and Operator indicate overhead impurity increases, but RTO still says it should decrease. Process engineer indicates unit has been up continuously for 8 years, next maintenance turnaround is 6 months away, and that tower DP has steadily grown over last 6 years according to the long-term unit monitoring trends.
-        - The 4 models do not agree, and each is bringing different clues useful for troubleshooting.
-        - Tower trays may have been fouled or damaged during the last 6 years. Increasing fractionation intensity may be causing flooding
-        - Trays may still be in good condition, but composition of feed to tower may have changed to material with greater tendency to foaming resulting in carryover that contaminates upper trays with more impurity
-    - Tower 3
-      - Operator indicates overhead impurity gets worse and MPC has been less stable since debottlenecking initiative increased unit throughput by 5% last month
-        - Higher throughput at fixed reflux and tray temperature increases reboiler duty enough that operation is now in the flooding or foaming regime
 
-
+Binary Distillation Column with fixed setpoints on Bottom Section Tray Temperature (cascade to reboiler steam valve), Reflux Rate, and Tower Top Pressure (partially flooded condenser cascade with to overhead liquid product valve)
+- Effect of increasing reflux on overhead product purity
+  - Tower 1
+    - Engineer, Operator, MPC, and RTO all indicates overhead product impurity decrease
+    - All four models agree and validation has passed with no follow-ups. This is also how a binary distillation tower should function if everything is working correctly.
+  - Tower 2
+    - MPC is experiencing stability problems and Operator indicates overhead impurity increases, but RTO and Engineer still indicate it should decrease. Engineer raises that unit has been up continuously for 8 years, next maintenance turnaround is 6 months away, and that tower DP has grown over last 6 years according to the long-term unit monitoring trends, and that growth has been accelerating over the last few months.
+      - The 4 models do not agree, and each is bringing different clues useful for troubleshooting.
+      - Tower trays may have accumulated fouling or damage during the last 6 years. Increasing fractionation intensity may be pushing the tower into tray flooding
+  - Tower 3
+    - Operator indicates overhead impurity gets worse and MPC has been less stable since debottlenecking initiative increased unit throughput by 5% last month
+      - Higher throughput at fixed reflux and tray temperature increases reboiler duty enough that operation is now in the flooding or foaming regime
 
 ## Case for Urgency
 
