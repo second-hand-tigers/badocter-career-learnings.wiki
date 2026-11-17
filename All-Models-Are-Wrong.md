@@ -24,22 +24,23 @@ My subsequent industrial career focused on Real Time Optimization (RTO) and Mode
 
 Entity | Model Type
 --|--
-RTO Application | Physics-based: Configured during RTO project to reflect operation in the normal operating window. Does not need to be updated post-validation unless the process changes in such a way that the physics-based model assumptions no longer hold.
-MPC Application| Empirical: identified from plant test data collected during an MPC project.  Does not automatically update if process changes significantly post-project -- requires revamp project.
-Process Engineer | Mental: textbook knowledge and periodic performance monitoring
-Board Operator | Mental: procedural knowledge and continuous close observation from frequently directly adjusting the process (i.e., feedback control)
+RTO Application | Physics-based Model: Configured during RTO project to reflect operation in the normal operating window. Does not need to be updated post-validation unless the process changes in such a way that the physics-based model assumptions no longer hold.
+MPC Application| Empirical Model: identified from plant test data collected during an MPC project.  Does not automatically update if process changes significantly post-project -- requires revamp project.
+Process Engineer | Mental Model: textbook knowledge and periodic performance monitoring
+Board Operator | Mental Model: procedural knowledge and continuous close observation from frequently directly adjusting the process (i.e., feedback control)
 
 - Binary Distillation Column with fixed setpoints on Bottom Section Tray Temperature, Reflux Rate, and Tower Top Pressure
   - Effect of increasing reflux on overhead product purity
     - Tower 1
-      - Engineer Mental Model, Operator Mental Model, MPC Empirical model, RTO physics-based model all indicates overhead product impurity reduces
-      - Validation passed and no followups identified (this is also how a distillation tower should function if everything is working correctly)
+      - Engineer, Operator, MPC, and RTO all indicates overhead product impurity decrease
+      - All four models agree and validation has passed with no follow-ups. This is also how a binary distillation tower should function if everything is working correctly.
     - Tower 2
-      - MPC Empirical model & Operator Mental Model both indicate overhead impurity gets worse. Process engineer indicates unit has been up continuously for 8 years and next maintenance turnaround is 6 months away
+      - MPC is experiencing stability problems and Operator indicate overhead impurity increases, but RTO still says it should decrease. Process engineer indicates unit has been up continuously for 8 years, next maintenance turnaround is 6 months away, and that tower DP has steadily grown over last 6 years according to the long-term unit monitoring trends.
+        - The 4 models do not agree, and each is bringing different clues useful for troubleshooting.
         - Tower trays may have been fouled or damaged during the last 6 years. Increasing fractionation intensity may be causing flooding
         - Trays may still be in good condition, but composition of feed to tower may have changed to material with greater tendency to foaming resulting in carryover that contaminates upper trays with more impurity
     - Tower 3
-      - Operator Mental Model indicate overhead impurity gets worse. MPC has been less stable since debottlenecking initiative increased unit throughput by 5% last month
+      - Operator indicates overhead impurity gets worse and MPC has been less stable since debottlenecking initiative increased unit throughput by 5% last month
         - Higher throughput at fixed reflux and tray temperature increases reboiler duty enough that operation is now in the flooding or foaming regime
 
 
