@@ -24,8 +24,8 @@ My subsequent industrial career focused on Real Time Optimization (RTO) and Mode
 
 Entity | Model Type
 --|--
-RTO Application | Physics-based
-MPC Application| Empirical
+RTO Application | Physics-based: Configured during RTO project to reflect operation in the normal operating window. Does not need to be updated post-validation unless the process changes in such a way that the physics-based model assumptions no longer hold.
+MPC Application| Empirical: identified from plant test data collected during an MPC project.  Does not automatically update if process changes significantly post-project -- requires revamp project.
 Process Engineer | Mental: textbook knowledge and periodic performance monitoring
 Board Operator | Mental: procedural knowledge and continuous close observation from frequently directly adjusting the process (i.e., feedback control)
 
