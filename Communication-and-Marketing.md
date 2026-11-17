@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Communication & Marketing
 
-**Technical work is the bread & butter of an engineer's job, however, it does technical work does not sell itself no matter how much value potential it has. A large part of a technical work product's success depends on marketing your ideas without overselling them and engaging the right people about what you and your team have planned and have accomplished.**
+**Technical work is the bread & butter of an engineer's job, however, technical work does not sell itself no matter how much value potential it has. A large part of a technical work product's success depends on marketing your ideas without overselling them and engaging the right people about what you and your team have planned and have accomplished.**
 
 Communication & Marketing hits all four [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) dimensions:
 
