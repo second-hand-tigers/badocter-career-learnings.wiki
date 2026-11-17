@@ -2,7 +2,7 @@ _[Learning Hub](https://second-hand-tigers.github.io/) › [Career Learnings Dir
 
 # Communication & Marketing
 
-**Technical skill gets you in the room. What happens after that — framing your work so it lands, making sure the right people know what you and your team accomplished, and marketing your ideas without overselling them — is a separate skill set, and the one most engineers develop the least deliberately.**
+**Technical work is the bread & butter of an engineer's job, however, it does technical work does not sell itself no matter how much value potential it has. A large part of a technical work product's success depends on marketing your ideas without overselling them and engaging the right people about what you and your team have planned and have accomplished. **
 
 Communication & Marketing hits all four [Leadership, Business, Interpersonal, and Technical (LBIT)](./Setting-and-Accomplishing-Development-Goals#the-four-development-dimensions) dimensions:
 
