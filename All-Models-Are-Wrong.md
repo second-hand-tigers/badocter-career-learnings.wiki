@@ -18,7 +18,23 @@ Stepwise regression for nonlinear terms | Classical statistics | Feature selecti
 Training on rigorous simulator data | Model reduction | Surrogate modeling | Neural surrogates, physics-informed machine learning
 Singular Value Decomposition (SVD)-based measurement selection (scoring candidates by content in the unmeasured state space, penalizing content outside the model) | Linear algebra / observability analysis (control theory) | Greedy feature selection and optimal experimental design, with residual-subspace checking for model-order control | Orthogonal matching pursuit, QR-pivoting sensor placement, reconstruction-error novelty detection
 
-I did not invent any of the base techniques in the table above, my contributions were on how to use them together to address a specific industrial modeling.  The existing libraries I leveraged as a grad student were in Matlab, as well as the code for my contributions. Those libraries have long since become available in other platform libraries, most notably Python (e.g., numpy and scipy) often called by current AI LLMs when given mathematical prompts. 
+I did not invent any of the base techniques in the table above, my contributions were on how to use them together to address a specific industrial modeling.  The existing libraries I leveraged as a grad student were in Matlab, as well as the code for my contributions. Those libraries have long since become available in other platform libraries, most notably Python (e.g., numpy and scipy) often called by current AI LLMs when given prompts to solve mathematical problems.
+
+My subsequent industrial career focused on Real Time Optimization (RTO) and Model Predicted Control (MPC), the foundations of which are physics-based modeling for RTO and empirical modeling for MPC.  Since RTO solutions are implemented through DMC, a significant part of an RTO model project is cross-validation of the two models. Validation screenings inevitably identified relationships where the two models disagreed that needed to be harmonized for the RTO + MPC application to function correctly. The process unit team had to apply their different perspectives and critical thinking to determine which of the two models was wrong, and sometimes it was both models.  The following examples will define a process team of two, an engineer and a board operator for illustrative purposes, but the team may have many more participants since their are multiple shifts of operators and many engineering disciplines involved in the unit workflows.
+- Binary Distillation Column with fixed setpoints on Bottom Section Tray Temperature, Reflux Rate, and Tower Top Pressure
+  - Effect of increasing reflux on overhead product purity
+    - Tower 1
+      - Engineer Mental Model, Operator Mental Model, MPC Empirical model, RTO physics-based model all indicates overhead product impurity reduces
+      - Validation passed - complete (this is also how a distillation tower should function if everything is working correctly)
+    - Tower 2
+      - MPC Empirical model & Operator Mental Model both indicate overhead impurity gets worse. Process engineer indicates unit has been up continuously for 8 years and next maintenance turnaround is 6 months away
+        - Tower trays may have been fouled or damaged during the last 6 years. Increasing fractionation intensity may be causing flooding
+        - Trays may still be in good condition, but composition of feed to tower may have changed to material with greater tendency to foaming resulting in carryover that contaminates upper trays with more impurity
+    - Tower 3
+      - Operator Mental Model both indicate overhead impurity gets worse. MPC has been less stable since debottlenecking initiative increased unit throughput by 5% last month
+        - Higher throughput at fixed reflux and tray temperature increases reboiler duty enough that operation is now in the flooding or foaming regime
+
+
 
 ## Case for Urgency
 
