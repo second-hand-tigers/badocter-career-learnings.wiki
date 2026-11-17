@@ -30,7 +30,7 @@ Process Engineer | Mental Model: textbook knowledge and periodic performance mon
 Board Operator | Mental Model: procedural knowledge and continuous close observation from frequently directly adjusting the process (i.e., feedback control)
 
 ### Model Cross Validation Example 1
-- Binary Distillation Column with fixed setpoints on Bottom Section Tray Temperature, Reflux Rate, and Tower Top Pressure
+- Binary Distillation Column with fixed setpoints on Bottom Section Tray Temperature (cascade to reboiler steam valve), Reflux Rate, and Tower Top Pressure (partially flooded condenser cascade with to overhead liquid product valve)
   - Effect of increasing reflux on overhead product purity
     - Tower 1
       - Engineer, Operator, MPC, and RTO all indicates overhead product impurity decrease
