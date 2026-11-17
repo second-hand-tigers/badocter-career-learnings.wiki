@@ -29,6 +29,7 @@ MPC Application| Empirical Model: identified from plant test data collected duri
 Process Engineer | Mental Model: textbook knowledge and periodic performance monitoring
 Board Operator | Mental Model: procedural knowledge and continuous close observation from frequently directly adjusting the process (i.e., feedback control)
 
+### Model Cross Validation Example 1
 - Binary Distillation Column with fixed setpoints on Bottom Section Tray Temperature, Reflux Rate, and Tower Top Pressure
   - Effect of increasing reflux on overhead product purity
     - Tower 1
