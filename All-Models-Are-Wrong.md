@@ -6,7 +6,7 @@
 
 My first hand's on work with AI was in ~1995 when I took a class on Artificial Neural Networks (ANN) during grad school. For the class final project I chose to create and train a multilayer tan-sigmoid network using a first principles dynamic simulator as the training data source.  I was by no means the first to do this, but it is where I started my journey in what now referred to in the AI space as "surrogate modeling" or "hybrid modeling". 
 
-I completed the ANN class and among other things concluded that the technique used were more accurately described as non-linear regression, and that "Neural" was a marketing term implying "thought" rather than an accurate functional description.  Once the parameters $w_i$ and "b" have been regressed, calculating the output, $y$, from the inputs, $x_i$, for a group of tan-sigmoid node functions, $y = \text{tansig}\left(\sum_i w_i x_i + b\right)$, has no more aspect of "thought" than a simple linear regression, $y = \sum_i w_i x_i + b$, does.
+I completed the ANN class and among other things concluded that the technique used were more accurately described as non-linear regression, and that "Neural" was a marketing term implying "thought" rather than an accurate functional description.  Once the parameters {$w_i$,$b$} have been regressed (i.e., "trained"), calculating the output, $y$, from the inputs, $x_i$, for a tan-sigmoid node function, $y = \text{tansig}\left(\sum_i w_i x_i + b\right)$, has no more aspect of "thought" than a simple linear regression, $y = \sum_i w_i x_i + b$, does.
 
 My doctoral work "Order Reduction of Nonlinear Dynamic Models by Subspace Identification and Stepwise Regression", 1999, utilized many existing techniques that are used widely in Machine Learning (ML) 
 
